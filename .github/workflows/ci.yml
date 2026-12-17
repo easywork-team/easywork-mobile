@@ -26,11 +26,14 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+          cache: gradle
       - run: npm ci
       - run: npm run typecheck
       - run: npm run lint
       - run: npm test -- --runInBand
       - name: Assemble Android release (debug signing)
         working-directory: android
-        timeout-minutes: 45
-        run: ./gradlew assembleRelease --no-daemon
+        timeout-minutes: 60
+        # One ABI (every current phone) keeps the native build within the job;
+        # release builds for the stores build every ABI.
+        run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a
