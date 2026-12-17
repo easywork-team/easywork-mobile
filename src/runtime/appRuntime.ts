@@ -11,14 +11,8 @@ import { AppRuntime, createRuntime } from './runtime';
 const configuredUrl = __EASYWORK_API_URL__;
 const candidate = configuredUrl || (__DEV__ ? 'http://127.0.0.1:3000' : '');
 export const apiBaseUrl = __DEV__ || /^https:\/\/[^/?#@\s]+(\/[^?#@\s]*)?$/i.test(candidate) ? candidate : '';
-/**
- * A serverless backend whose database scales to zero needs about 15 s to wake
- * on the first request after a quiet period; API Gateway itself gives up at
- * 30 s. Wait that long before reporting a timeout.
- */
-const API_TIMEOUT_MS = 30000;
 
 /** The process-wide runtime, or `null` when this build has no API configured. */
 export const appRuntime: AppRuntime | null = apiBaseUrl
-  ? createRuntime(apiBaseUrl, { refresh: secureStore('refresh', apiBaseUrl), invitation: secureStore('invitation', apiBaseUrl) }, { timeoutMs: API_TIMEOUT_MS })
+  ? createRuntime(apiBaseUrl, { refresh: secureStore('refresh', apiBaseUrl), invitation: secureStore('invitation', apiBaseUrl) })
   : null;

@@ -70,8 +70,6 @@ EASYWORK_API_URL=https://203.0.113.10/easywork
   Android device or emulator, run `adb reverse tcp:3000 tcp:3000` to reach it.
 - Saved sign-ins are stored per server URL, so switching servers never mixes
   accounts.
-- The app waits up to 30 s for an answer. A serverless backend can take about
-  15 s to wake after a quiet period.
 
 Check a server against the app before you build:
 

@@ -2,7 +2,7 @@
 
 The app talks to an EasyWork API server under `/api/v1`. The contract is
 [`api/openapi.json`](../api/openapi.json) (OpenAPI 3). The EasyWork backend
-implements it, on a container or on AWS Lambda, and so can any other server.
+implements it (serverless on AWS: CloudFront, API Gateway, Lambda and DynamoDB), and so can any other server.
 This page records how the app is wired and what it expects beyond the schemas.
 Every screen (employee, manager and owner) reads and writes the API; there are
 no fixtures left in `src/`.
@@ -16,7 +16,7 @@ them.
 
 | Variable | Used for |
 |---|---|
-| `EASYWORK_API_URL` | The URL in front of `/api/v1`: an origin, optionally with a path prefix (`https://api.example.com`, `https://203.0.113.10/easywork`, an API Gateway URL). Development builds default to `http://127.0.0.1:3000` (on an Android device or emulator run `adb reverse tcp:3000 tcp:3000`). Release builds accept only `https://` and show a "not configured" notice otherwise. Requests time out after 30 s, enough for a serverless database to resume. |
+| `EASYWORK_API_URL` | The URL in front of `/api/v1`: an origin, optionally with a path prefix (`https://api.example.com`, `https://203.0.113.10/easywork`, an API Gateway URL). Development builds default to `http://127.0.0.1:3000` (on an Android device or emulator run `adb reverse tcp:3000 tcp:3000`). Release builds accept only `https://` and show a "not configured" notice otherwise. |
 | `EASYWORK_GOOGLE_WEB_CLIENT_ID` | Google OAuth client of type *Web application*. It is the audience of the Google ID token on both platforms, so it must be listed in the backend's `GOOGLE_CLIENT_IDS`. Without it the Google button reports "unavailable". |
 | `EASYWORK_GOOGLE_IOS_CLIENT_ID` | Google OAuth client of type *iOS* (bundle id `com.easywork.mobile`). Required on iOS. |
 | `EASYWORK_APPLE_SERVICE_ID` | Apple Services ID for Sign in with Apple on Android (web flow). Must be in the backend's `APPLE_CLIENT_IDS`. Without it the Apple button is unavailable on Android. |
