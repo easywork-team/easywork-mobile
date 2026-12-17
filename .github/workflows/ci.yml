@@ -32,4 +32,5 @@ jobs:
       - run: npm test -- --runInBand
       - name: Assemble Android release (debug signing)
         working-directory: android
-        run: ./gradlew assembleRelease
+        timeout-minutes: 45
+        run: ./gradlew assembleRelease --no-daemon
