@@ -1,0 +1,3 @@
+/* Location permission texts (Russian); English stays in Info.plist. */
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "EasyWork определяет, когда вы приходите на работу и уходите с неё, чтобы смена начиналась и заканчивалась вовремя, даже когда приложение закрыто. Местоположение используется только в дни ваших смен.";
+"NSLocationWhenInUseUsageDescription" = "EasyWork фиксирует, где вы отмечаете приход, уход и подтверждаете инструктажи, и определяет, когда вы приходите на работу.";

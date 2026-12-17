@@ -1,0 +1,24 @@
+{
+  "name": "EasyWorkApp",
+  "displayName": "EasyWork",
+  "expo": {
+    "name": "EasyWork",
+    "slug": "easywork-mobile",
+    "scheme": "easywork",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "ios": {
+      "bundleIdentifier": "com.easywork.mobile",
+      "buildNumber": "1"
+    },
+    "android": {
+      "package": "com.easywork.mobile",
+      "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "41db0270-6652-4682-8bdf-17ed8e3ed04b"
+      }
+    }
+  }
+}

@@ -1,0 +1,1411 @@
+{
+  "paymentDetails": {
+    "replace": "Изменить IBAN",
+    "saved": "Платёжные данные сохранены.",
+    "current": "Сохранённый IBAN: {{value}}",
+    "none": "IBAN ещё не сохранён."
+  },
+  "accountPreferences": {
+    "logoutTitle": "Выйти?",
+    "logoutMessage": "Для входа на этом устройстве потребуется авторизация."
+  },
+  "selfProfile": {
+    "saved": "Изменения сохранены.",
+    "idOnFile": "Сохранено: {{value}}. Оставьте пустым, чтобы не менять."
+  },
+  "tenantRecords": {
+    "chooseOrganization": "Выберите организацию",
+    "noMembership": "У вас нет активного членства в организации."
+  },
+  "nativeAuth": {
+    "loginCaption": "Email или телефон и пароль",
+    "registerCaption": "Email и пароль (не менее 8 символов)",
+    "invitationStorageError": "Не удалось удалить сохранённое приглашение из защищённого хранилища.",
+    "invitationHandoffError": "Не удалось безопасно сохранить ссылку-приглашение. Откройте её ещё раз перед продолжением.",
+    "requestError": "Не удалось выполнить запрос. Проверьте подключение и повторите попытку.",
+    "restoreError": "Не удалось восстановить сеанс. Войдите снова.",
+    "identifier": "Email или телефон",
+    "password": "Пароль",
+    "loginError": "Неверный email или пароль.",
+    "notConfigured": "Сервис не настроен для этой сборки. Получите у администратора настроенную версию приложения и откройте её.",
+    "logout": "Выйти",
+    "logoutError": "Вы вышли на этом устройстве, но сервер не подтвердил выход."
+  },
+  "common": {
+    "appName": "EasyWork",
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "submit": "Отправить",
+    "back": "Назад",
+    "notProvided": "Не указано",
+    "hour": "ч",
+    "currency": "₾",
+    "email": "Email",
+    "phone": "Телефон",
+    "new": "Новое",
+    "durationHoursMinutes": "{{hours}} ч {{minutes}} мин",
+    "durationHours": "{{count}} ч",
+    "minutesValue": "{{sign}}{{count}} мин",
+    "durationHoursDecimal": "{{count}} ч",
+    "open": "Открыть",
+    "edit": "Редактировать",
+    "close": "Закрыть",
+    "retry": "Повторить",
+    "month": "мес."
+  },
+  "language": {
+    "label": "Язык",
+    "english": "English",
+    "georgian": "ქართული",
+    "selectorHint": "Изменения применяются сразу и сохраняются на этом устройстве.",
+    "russian": "Русский"
+  },
+  "auth": {
+    "loginSubtitle": "Войдите, чтобы управлять сменами, согласованиями, выплатами и приглашениями команды.",
+    "loginTitle": "Войти",
+    "continueGoogle": "Продолжить с Google",
+    "continueApple": "Продолжить с Apple",
+    "cancelledLogin": "Вход отменён. Аккаунт не изменён.",
+    "newToEasyWork": "Впервые в EasyWork?",
+    "createAccount": "Создать аккаунт",
+    "registerTitle": "Создать аккаунт EasyWork",
+    "registerSubtitle": "Создайте аккаунт, чтобы получать смены или подать заявку работодателя.",
+    "signUp": "Зарегистрироваться",
+    "cancelledSignup": "Регистрация отменена.",
+    "alreadyHaveAccount": "Уже есть аккаунт?",
+    "logIn": "Войти",
+    "accountType": "Тип аккаунта",
+    "employeeOnboarding": "Онбординг сотрудника",
+    "companyApplication": "Заявка компании",
+    "review": "Проверка",
+    "invitation": "Приглашение",
+    "loading": "Загрузка",
+    "or": "или",
+    "accountExists": "Аккаунт с этим email уже существует. Войдите.",
+    "passwordTooShort": "Используйте не менее {{count}} символов.",
+    "socialUnavailable": "Вход через Google и Apple в этой версии пока недоступен. Используйте email и пароль."
+  },
+  "navigation": {
+    "home": "Главная",
+    "schedule": "График",
+    "earnings": "Заработок",
+    "briefings": "Инструктажи",
+    "profile": "Профиль",
+    "approvals": "Согласования",
+    "employees": "Сотрудники",
+    "timeOff": "Отгулы",
+    "payroll": "Выплаты",
+    "shiftDetail": "Детали смены",
+    "clockOutConfirmation": "Подтверждение выхода",
+    "selfCorrection": "Корректировка",
+    "swapRequest": "Обмен сменами",
+    "timeOffRequest": "Запрос отгула",
+    "timeOffHistory": "История отгулов",
+    "notifications": "Уведомления",
+    "lateArrivals": "Опоздания",
+    "timesheetDetail": "Детали табеля",
+    "locationDetail": "Детали локации",
+    "payrollSummary": "Зарплатная ведомость",
+    "editRequest": "Запрос корректировки",
+    "employeePayrollDetail": "Детали выплаты",
+    "complaints": "Жалобы",
+    "requests": "Запросы",
+    "confirmShiftAvailability": "Подтверждение смен",
+    "employeePenalties": "Баллы и штрафы",
+    "employee": "Сотрудник",
+    "cashRequest": "Запрос наличных",
+    "managerAssignment": "Назначение менеджера"
+  },
+  "settings": {
+    "settings": "Настройки",
+    "personalData": "Личные данные",
+    "contactInfo": "Контактные данные",
+    "paymentInfo": "Платёжные данные",
+    "actions": "Действия",
+    "management": "Управление",
+    "fullName": "Полное имя",
+    "residence": "Адрес проживания",
+    "passportNumber": "Номер паспорта/ID",
+    "hourlyRate": "Почасовая ставка",
+    "complaints": "Жалобы",
+    "requests": "Запросы (отгул / отпуск)",
+    "rateHistory": "История ставок",
+    "rateHistoryHint": "Открывает детализацию заработка и ставки.",
+    "notifications": "Уведомления",
+    "userManagement": "Управление пользователями",
+    "userManagementHint": "Открывает назначение менеджеров для администрирования владельцем.",
+    "logout": "Выйти",
+    "managerRole": "Менеджер",
+    "ownerRole": "Владелец",
+    "locationsCount": "{{count}} локаций",
+    "accountSettings": "Настройки аккаунта"
+  },
+  "validation": {
+    "requiredFields": "Обязательные поля",
+    "invalidIban": "Неверный формат IBAN. Он должен начинаться с GE и содержать 22 символа.",
+    "invalidPhone": "Введите корректный номер телефона.",
+    "invitationIbanRequired": "Перед принятием приглашения введите корректный грузинский IBAN.",
+    "firstNameRequired": "Имя обязательно.",
+    "lastNameRequired": "Фамилия обязательна.",
+    "validEmailRequired": "Введите корректный email.",
+    "validWorkEmailRequired": "Введите корректный рабочий email.",
+    "validPhoneRequired": "Введите корректный номер телефона.",
+    "residenceRequired": "Адрес проживания обязателен.",
+    "passportRequired": "Идентификационный номер обязателен.",
+    "hourlyRateRequired": "Введите почасовую ставку.",
+    "georgianIbanRequired": "Введите корректный грузинский IBAN, например GE29NB0000000101904917.",
+    "companyNameRequired": "Юридическое название компании обязательно.",
+    "registrationNumberRequired": "Регистрационный номер обязателен.",
+    "companyAddressRequired": "Адрес компании обязателен.",
+    "countryRequired": "Страна обязательна.",
+    "industryRequired": "Сфера деятельности обязательна.",
+    "fullNameRequired": "Введите полное имя.",
+    "required": "Это поле обязательно.",
+    "invalidDate": "Введите корректную дату в формате YYYY-MM-DD.",
+    "dateRangeOrder": "Дата окончания должна быть не раньше даты начала.",
+    "dateTooEarly": "Дата раньше допустимой.",
+    "dateTooLate": "Дата позже допустимой.",
+    "invalidTime": "Введите корректное время в формате HH:mm.",
+    "timeRangeOrder": "Время окончания должно быть позже времени начала.",
+    "invalidDuration": "Введите корректную длительность.",
+    "durationTooSmall": "Длительность меньше допустимой.",
+    "durationTooLarge": "Длительность больше допустимой.",
+    "invalidMoney": "Введите корректную сумму, не более 2 знаков после запятой.",
+    "moneyTooSmall": "Сумма должна быть больше нуля.",
+    "moneyTooLarge": "Сумма больше допустимой.",
+    "integerRequired": "Введите целое число.",
+    "integerTooSmall": "Число меньше допустимого.",
+    "integerTooLarge": "Число больше допустимого.",
+    "invalidEmail": "Введите корректный email.",
+    "notesTooShort": "Введите более подробное примечание.",
+    "notesTooLong": "Примечание слишком длинное."
+  },
+  "invitation": {
+    "alreadyProcessed": "Приглашение уже обработано",
+    "alreadyProcessedBody": "Это приглашение уже {{status}}.",
+    "expired": "Приглашение истекло",
+    "revoked": "Приглашение отозвано",
+    "invalidLink": "Недействительная ссылка приглашения",
+    "requestNewLink": "Если доступ всё ещё нужен, попросите организацию прислать новую ссылку-приглашение.",
+    "detailsUnavailable": "Данные приглашения в приложении пока недоступны.",
+    "authenticateTitle": "Авторизуйтесь, чтобы продолжить",
+    "authenticateBody": "Войдите или создайте аккаунт, чтобы ответить. Приглашение сохранится на устройстве.",
+    "signupEmployee": "Сотрудник",
+    "organization": "Организация",
+    "location": "Локация",
+    "role": "Должность",
+    "offeredRate": "Ставка",
+    "invitedEmail": "Email приглашения",
+    "paymentAccount": "Платёжный аккаунт",
+    "paymentBody": "Укажите грузинский IBAN для выплаты зарплаты.",
+    "paymentIban": "IBAN",
+    "declineSectionTitle": "Отклонить приглашение",
+    "title": "Приглашение организации",
+    "toWorkspace": "Перейти в EasyWork",
+    "acceptInvitation": "Принять приглашение",
+    "declineInvitation": "Отклонить приглашение",
+    "declineComment": "Комментарий (необязательно)",
+    "paymentBodySaved": "Будет использован сохранённый IBAN {{value}}. Чтобы заменить, введите новый.",
+    "status": {
+      "accepted": "принято",
+      "declined": "отклонено",
+      "expired": "истекло",
+      "revoked": "отозвано",
+      "pending": "ожидает ответа"
+    },
+    "acceptedTitle": "Приглашение принято",
+    "declinedTitle": "Приглашение отклонено",
+    "acceptedBody": "Вы присоединились к {{orgName}}. Теперь менеджер может ставить вас в смены.",
+    "declinedBody": "{{orgName}} получит уведомление об отказе.",
+    "offeredSalary": "Предлагаемый месячный оклад"
+  },
+  "onboarding": {
+    "employeeProfile": "Профиль сотрудника",
+    "employeeCaption": "Добавьте данные, необходимые для смен и выплат.",
+    "firstName": "Имя",
+    "lastName": "Фамилия",
+    "phoneNumber": "Номер телефона",
+    "residenceAddress": "Адрес проживания",
+    "passportId": "Паспорт или ID",
+    "paymentIban": "Платёжный IBAN",
+    "createEmployeeProfile": "Создать профиль сотрудника",
+    "companyApplication": "Заявка компании",
+    "companyApplicationCaption": "Доступ работодателя проверяется перед договорами и настройкой выплат.",
+    "contactPerson": "Контактное лицо",
+    "company": "Компания",
+    "workEmail": "Рабочий email",
+    "companyLegalName": "Юридическое название компании",
+    "registrationNumber": "Регистрационный или ID номер",
+    "companyAddress": "Адрес компании",
+    "country": "Страна",
+    "industry": "Сфера деятельности",
+    "approxEmployees": "Примерное число сотрудников",
+    "additionalInfo": "Дополнительная информация",
+    "reviewApplication": "Проверить заявку",
+    "reviewCaption": "Проверьте данные компании перед отправкой в EasyWork.",
+    "address": "Адрес",
+    "notSpecified": "Не указано",
+    "comment": "Комментарий",
+    "editDetails": "Редактировать данные",
+    "applicationUnderReview": "Заявка на рассмотрении",
+    "applicationReceived": "Заявка {{applicationId}} получена. EasyWork проверит данные компании перед открытием доступа работодателя.",
+    "nextSteps": "Следующие шаги",
+    "nextStepsBody": "Оператор EasyWork свяжется с вами по договору и настройке выплат. Инструменты работодателя доступны в веб-версии.",
+    "continueWeb": "Перейти в EasyWork web",
+    "backToMobileLogin": "Вернуться в приложение",
+    "roleQuestion": "Как вы будете использовать EasyWork?",
+    "roleCaption": "Вы вошли как {{email}}.",
+    "employee": "Сотрудник",
+    "employeeRoleBody": "Создайте профиль сотрудника, платёжный аккаунт и мобильный доступ к сменам.",
+    "employer": "Работодатель",
+    "employerRoleBody": "Отправьте заявку компании. Продукт работодателя продолжается в веб-версии.",
+    "skipForNow": "Решить позже",
+    "submitApplication": "Отправить заявку"
+  },
+  "notifications": {
+    "nextPage": "Далее",
+    "markAllRead": "Отметить все прочитанными",
+    "none": "Нет уведомлений",
+    "unreadCount": "{{count}} непрочитанных",
+    "route": {
+      "unauthorized": "Этот раздел недоступен для вашей текущей роли."
+    },
+    "unreadHint": "Отметит как прочитанное и откроет.",
+    "fallbackTitle": "Уведомление",
+    "text": {
+      "invitation": {
+        "accepted": {
+          "title": "Приглашение принято",
+          "body": "{{name}} присоединился к команде"
+        },
+        "declined": {
+          "title": "Приглашение отклонено",
+          "body": "{{name}} отклонил приглашение{{commentSuffix}}"
+        }
+      },
+      "staff_request": {
+        "hire": {
+          "title": "Запрос на найм",
+          "body": "{{requesterName}}: {{subjectName}}"
+        },
+        "dismiss": {
+          "title": "Запрос на увольнение",
+          "body": "{{requesterName}}: {{subjectName}}"
+        },
+        "approved": {
+          "title": "Запрос одобрен",
+          "body": "{{subjectName}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "Запрос отклонён",
+          "body": "{{subjectName}}{{noteSuffix}}"
+        }
+      },
+      "timesheet": {
+        "approved": {
+          "title": "Табель одобрен",
+          "body": "{{slot}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "Табель отклонён",
+          "body": "{{slot}}{{noteSuffix}}"
+        },
+        "edited": {
+          "title": "Табель изменён",
+          "body": "{{day}}: {{clock}}{{noteSuffix}}"
+        },
+        "correction_requested": {
+          "title": "Запрос на корректировку табеля",
+          "body": "{{employeeName}}, {{day}}: {{clock}}{{noteSuffix}}"
+        }
+      },
+      "swap": {
+        "requested": {
+          "title": "Запрос на обмен сменой",
+          "body": "{{requesterName}}: {{slot}} ↔ {{theirTimes}}"
+        },
+        "accepted": {
+          "title": "Коллега согласился на обмен",
+          "body": "{{colleagueName}}: {{day}}"
+        },
+        "declined": {
+          "title": "Коллега отклонил обмен",
+          "body": "{{colleagueName}}: {{day}}"
+        },
+        "awaiting_approval": {
+          "title": "Обмен сменами ждёт решения",
+          "body": "{{requesterName}} ↔ {{receiverName}}, {{day}}"
+        },
+        "approved": {
+          "title": "Обмен сменами одобрен",
+          "body": "{{requesterName}} ↔ {{receiverName}}, {{day}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "Обмен сменами отклонён",
+          "body": "{{requesterName}} ↔ {{receiverName}}, {{day}}{{noteSuffix}}"
+        }
+      },
+      "time_off": {
+        "requested": {
+          "title": "Заявка на отгул",
+          "body": "{{employeeName}}: {{range}}"
+        },
+        "approved": {
+          "title": "Отгул одобрен",
+          "body": "{{range}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "Отгул отклонён",
+          "body": "{{range}}{{noteSuffix}}"
+        }
+      },
+      "shift": {
+        "declined": {
+          "title": "Смена отклонена",
+          "body": "{{employeeName}}: {{slot}}. {{reason}}"
+        },
+        "assigned": {
+          "title": "Новая смена",
+          "body": "{{locationName}}: {{slot}}"
+        },
+        "changed": {
+          "title": "Смена изменена",
+          "body": "{{locationName}}: {{previousSlot}} → {{slot}}"
+        },
+        "cancelled": {
+          "title": "Смена отменена",
+          "body": "{{locationName}}: {{slot}}"
+        }
+      },
+      "schedule": {
+        "published": {
+          "title": "Опубликовано расписание",
+          "body": "{{locationName}}: {{shiftList}}"
+        },
+        "reminder": {
+          "title": "Ваше расписание на неделю",
+          "body": "{{locationName}}: {{shiftList}}"
+        }
+      },
+      "complaint": {
+        "received": {
+          "title": "Новая жалоба",
+          "body": "{{employeeName}}: {{excerpt}}"
+        },
+        "answered": {
+          "title": "Ответ на жалобу",
+          "body": "{{excerpt}}"
+        }
+      },
+      "staff_adjustment": {
+        "penalty": {
+          "title": "Назначен штраф",
+          "body": "−{{money}} — {{comment}}"
+        },
+        "points": {
+          "title": "Начислены баллы",
+          "body": "+{{points}} — {{comment}}"
+        }
+      },
+      "pay_period": {
+        "closed": {
+          "title": "Расчётный период закрыт",
+          "body": "{{range}}: к выплате {{netMoney}}{{automaticSuffix}}"
+        },
+        "auto_close_blocked": {
+          "title": "Расчётный период не закрылся автоматически",
+          "body": "{{range}}: {{reasonList}}"
+        }
+      },
+      "briefing": {
+        "published": {
+          "title": "Новый инструктаж",
+          "body": "{{title}}"
+        },
+        "overdue": {
+          "title": "Инструктаж просрочен",
+          "body": "{{title}}: не прошли — {{missedList}}"
+        },
+        "completed": {
+          "title": "Инструктаж завершён",
+          "body": "{{title}}: все сотрудники прошли инструктаж"
+        }
+      },
+      "cash": {
+        "requested": {
+          "title": "Запрос наличных",
+          "body": "{{employeeName}}: {{money}} — {{comment}}"
+        },
+        "approved": {
+          "title": "Запрос наличных одобрен",
+          "body": "{{money}} — {{comment}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "Запрос наличных отклонён",
+          "body": "{{money}} — {{comment}}{{noteSuffix}}"
+        }
+      },
+      "advance": {
+        "requested": {
+          "title": "Аванс ждёт одобрения",
+          "body": "{{employeeName}}: {{money}} — {{reason}}"
+        },
+        "approved": {
+          "title": "Аванс одобрен",
+          "body": "{{money}} — {{reason}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "Аванс отклонён",
+          "body": "{{money}} — {{reason}}{{noteSuffix}}"
+        },
+        "approved_for_employee": {
+          "title": "Аванс одобрен",
+          "body": "{{employeeName}}: {{money}}{{noteSuffix}}"
+        },
+        "rejected_for_employee": {
+          "title": "Аванс отклонён",
+          "body": "{{employeeName}}: {{money}}{{noteSuffix}}"
+        }
+      },
+      "payroll_adjustment": {
+        "bonus": {
+          "title": "Начислен бонус",
+          "body": "{{signedMoney}} — {{reason}}"
+        },
+        "fine": {
+          "title": "Начислен штраф",
+          "body": "{{signedMoney}} — {{reason}}"
+        },
+        "deduction": {
+          "title": "Удержание из зарплаты",
+          "body": "{{signedMoney}} — {{reason}}"
+        }
+      },
+      "subscription": {
+        "plan_change_requested": {
+          "title": "Запрошена смена тарифа",
+          "body": "{{requesterName}}{{commentColon}}"
+        },
+        "cancellation_requested": {
+          "title": "Запрошена отмена подписки",
+          "body": "{{requesterName}}{{commentColon}}"
+        }
+      },
+      "payroll": {
+        "paid": {
+          "title": "Зарплата выплачена",
+          "body": "{{range}}: выплачено {{netMoney}}"
+        }
+      },
+      "employer_application": {
+        "approved": {
+          "title": "Заявка одобрена",
+          "body": "{{companyName}} создана: добавьте точки и сотрудников"
+        },
+        "rejected": {
+          "title": "Заявка отклонена",
+          "body": "{{companyName}}"
+        }
+      }
+    },
+    "closedAutomaticallySuffix": " (закрыт автоматически)"
+  },
+  "recovery": {
+    "notFound": {
+      "title": "Запись больше недоступна",
+      "description": "Ссылка могла устареть, или запись была удалена."
+    },
+    "unauthorized": {
+      "title": "Доступ недоступен",
+      "description": "Текущая роль не может просматривать этот элемент."
+    },
+    "guidance": {
+      "returnToList": "Вернитесь к списку и откройте элемент снова. Если он не появляется, перейдите на главный экран и продолжите оттуда."
+    },
+    "actions": {
+      "back": "Назад",
+      "home": "Главная",
+      "backA11y": "Вернуться назад или перейти на главную, если предыдущего экрана нет",
+      "homeA11y": "Перейти на главный экран роли {{role}}"
+    },
+    "role": {
+      "manager": "менеджера",
+      "owner": "владельца"
+    }
+  },
+  "employee": {
+    "shift": {
+      "shift": "Смена",
+      "date": "Дата",
+      "time": "Время",
+      "clockIn": "Приход",
+      "clockOut": "Выход",
+      "duration": "Продолжительность",
+      "coverage": "Сотрудники",
+      "total": "Итого",
+      "geofence": "Геозона",
+      "shiftEarnings": "Заработок за смену",
+      "overtimeReview": "Переработка: {{count}} мин. Будет отправлено на проверку.",
+      "managerReviewRequired": "Нужна проверка менеджера",
+      "confirmClockOut": "Подтвердить выход",
+      "confirmShift": "Подтвердить смену",
+      "requestSwap": "Запросить обмен",
+      "declineShift": "Отклонить смену",
+      "correct": "Исправить",
+      "declineReason": "Причина (минимум 10 символов)",
+      "decline": "Отклонить",
+      "confirmedBody": "Смена подтверждена",
+      "declinedBody": "Менеджер уведомлён",
+      "status": {
+        "scheduled": "Не подтверждено",
+        "active": "Активна",
+        "pending_approval": "Ожидает одобрения",
+        "approved": "Одобрено",
+        "rejected": "Отклонено",
+        "auto_applied": "Авто-применено"
+      },
+      "flag": {
+        "auto_clock_in": "Авто-вход",
+        "manual_entry": "Ручной ввод",
+        "overtime": "Переработка",
+        "late_edit": "Позднее изменение",
+        "correction": "Запрос исправления"
+      },
+      "note": "Комментарий",
+      "manual": "Вручную",
+      "response": {
+        "confirmed": "Подтверждена",
+        "declined": "Отклонена"
+      }
+    },
+    "clockOut": {
+      "title": "Подтверждение выхода",
+      "adjustment": "Корректировка выхода (+/-15 мин)",
+      "submitTimesheet": "Отправить табель",
+      "submittedTitle": "Отправлено",
+      "submittedBody": "Табель отправлен и ожидает одобрения менеджера",
+      "confirmBy": "Подтвердите до {{time}}; после этого останутся автоматически применённые часы.",
+      "manualNotice": "Уход фиксируется при отправке. Табель утверждает менеджер.",
+      "earlier": "На 5 минут раньше",
+      "later": "На 5 минут позже"
+    },
+    "selfCorrection": {
+      "title": "Корректировка времени",
+      "autoApplied": "Авто-применено",
+      "actual": "Фактически",
+      "versus": "VS",
+      "bufferDeducted": "Буфер точки вычтен",
+      "geofenceRecorded": "Геозона записана",
+      "availableFor": "Доступно ещё {{duration}}",
+      "managerApprovalAfterWindow": "После закрытия окна потребуется одобрение менеджера.",
+      "windowClosed": "Окно самокорректировки закрыто",
+      "explanation": "Вы не подтвердили выход в течение 2 часов. Система автоматически применила часы с вычетом буфера. Пока окно открыто, можно восстановить полное записанное время без одобрения менеджера.",
+      "restoreFullPeriod": "Восстановить полный период ({{duration}})",
+      "keepAutoApplied": "Оставить авто-применённое время ({{duration}})",
+      "requestManagerCorrection": "Запросить исправление у менеджера",
+      "restoredTitle": "Восстановлено",
+      "restoredBody": "Часы восстановлены до полного периода: {{duration}}"
+    },
+    "timeOff": {
+      "historyTitle": "История отгулов",
+      "requestTitle": "Запрос отгула",
+      "history": "История",
+      "typeLabel": "Тип отгула",
+      "period": "Период",
+      "start": "Начало",
+      "end": "Конец",
+      "datePlaceholder": "ГГГГ-ММ-ДД",
+      "noteOptional": "Комментарий (необязательно)",
+      "submitRequest": "Отправить запрос",
+      "requestSent": "Запрос отправлен",
+      "resubmit": "Отправить повторно",
+      "type": {
+        "vacation": "Отпуск",
+        "sick": "Больничный",
+        "personal": "Личные причины",
+        "day_off": "Выходной"
+      },
+      "status": {
+        "pending": "Ожидает",
+        "approved": "Одобрено",
+        "rejected": "Отклонено",
+        "cancelled": "Отменена"
+      },
+      "cancelTitle": "Отменить заявку?",
+      "cancelBody": "Менеджер больше её не увидит.",
+      "cancelRequest": "Отменить заявку"
+    },
+    "earnings": {
+      "title": "Заработок",
+      "open": "Открыто",
+      "from": "С",
+      "to": "До",
+      "netPay": "К выплате",
+      "accrued": "Начислено",
+      "hoursWorked": "Отработано",
+      "ratePerHour": "Ставка/ч",
+      "breakdown": "Разбивка по категориям",
+      "total": "Итого",
+      "closed": "Закрыт",
+      "periodKind": {
+        "current": "Текущий период",
+        "previous": "Прошлый период",
+        "custom": "Даты"
+      },
+      "chooseRange": "Укажите даты и нажмите «Применить».",
+      "noPreviousPeriod": "Предыдущего расчётного периода ещё нет.",
+      "range": "{{from}} – {{to}}",
+      "noRecord": "За этот период начислений нет.",
+      "projectedPeriodEnd": "Прогноз к концу периода: {{amount}}",
+      "lineCategory": {
+        "base_pay": "Смены",
+        "bonus": "Бонусы",
+        "penalty": "Штрафы",
+        "advance": "Авансы",
+        "tip": "Чаевые",
+        "adjustment": "Удержания"
+      },
+      "pendingTimesheets": "Табели на одобрении (пока не учтены): {{count}}",
+      "paid": "Выплачено",
+      "periodNotFound": "Нет расчётного периода, включающего эту дату.",
+      "monthlySalary": "Оклад/мес.",
+      "salaryForRange": "Оклад за эти даты: {{amount}}",
+      "overtime": "Сверхурочно: {{hours}} ч",
+      "paidOn": "Выплачено {{date}}"
+    },
+    "editRequest": {
+      "title": "Запрос корректировки",
+      "currentAutoApplied": "Текущие данные (авто-применено)",
+      "autoAppliedValue": "Авто-применено: {{duration}}",
+      "requestedTime": "Запрошенное время",
+      "requested": "Запрошено:",
+      "explanationLabel": "Пояснение (минимум 20 символов)",
+      "explanationPlaceholder": "Опишите, почему нужна корректировка...",
+      "submit": "Отправить запрос корректировки",
+      "sent": "Запрос корректировки отправлен менеджеру"
+    },
+    "requests": {
+      "title": "Запросы",
+      "newRequest": "Новый запрос",
+      "vacationLimits": "Ограничения отпуска",
+      "vacationLimitsBody": "Оплата отпуска недоступна в первые 6 месяцев работы.\nНельзя взять все дни отпуска одним блоком.",
+      "sent": "Запрос отправлен менеджеру",
+      "empty": "Запросов нет"
+    },
+    "swap": {
+      "title": "Запрос обмена сменами",
+      "yourRequest": "Ваш запрос обмена",
+      "selectColleague": "Выберите коллегу",
+      "noColleagues": "Нет доступных коллег для этой смены",
+      "sendRequest": "Отправить запрос",
+      "requestSent": "Запрос отправлен коллеге. Ожидаем ответа."
+    },
+    "complaints": {
+      "title": "Жалобы",
+      "fileComplaint": "Подать жалобу",
+      "emptyTitle": "Жалоб нет",
+      "emptyBody": "Вы можете подать жалобу менеджеру выше в иерархии.",
+      "recipient": "Получатель",
+      "recipientHint": "Жалобы можно отправлять только на более высокий уровень иерархии.",
+      "complaintText": "Текст жалобы",
+      "placeholder": "Подробно опишите ситуацию...",
+      "charCount": "{{count}} / минимум 10 символов",
+      "submitted": "Жалоба отправлена",
+      "recipientMeta": "Получатель: {{name}} · {{level}}",
+      "managerResponse": "Ответ менеджера:",
+      "managerLevel": {
+        "manager": "Менеджер",
+        "senior_manager": "Старший менеджер",
+        "director": "Директор"
+      },
+      "status": {
+        "submitted": "Отправлено",
+        "reviewing": "На рассмотрении",
+        "resolved": "Решено",
+        "rejected": "Отклонено"
+      },
+      "noRecipients": "Пока нет менеджера, которому можно отправить жалобу."
+    },
+    "swapReview": {
+      "title": "Запрос обмена от {{name}}",
+      "requesterShift": "Смена",
+      "yourShift": "Ваша смена",
+      "note": "Комментарий",
+      "managerApprovalRequired": "После вашего согласия обмен должен окончательно одобрить менеджер.",
+      "acceptSwap": "Принять обмен",
+      "decline": "Отклонить",
+      "acceptedSnack": "Принято",
+      "declinedSnack": "{{name}} Отклонено",
+      "titleOutgoing": "Ваш запрос обмена: {{name}}",
+      "cancelRequest": "Отозвать запрос",
+      "cancelledSnack": "Запрос обмена отозван.",
+      "status": {
+        "pending_colleague": "Ждёт коллегу",
+        "pending_manager": "Ждёт менеджера",
+        "approved": "Одобрен",
+        "rejected": "Отклонён менеджером",
+        "declined": "Отклонён коллегой",
+        "expired": "Истёк",
+        "cancelled": "Отозван"
+      }
+    },
+    "schedule": {
+      "title": "Мой график",
+      "timeOff": "Время",
+      "confirmBannerTitle": "Доступность на {{range}}",
+      "confirmBannerBody": "Отметьте смены, в которые сможете работать на следующей неделе.",
+      "filter": {
+        "current": "Эта неделя",
+        "next": "Следующий",
+        "past": "История"
+      },
+      "emptyTitle": "График ещё не опубликован",
+      "emptyBody": "Менеджер ещё не опубликовал смены на этот период.",
+      "auto": "Авто",
+      "swap": "Обмен",
+      "preferencesTitle": "Пожелания на {{range}}",
+      "preferencesBody": "Отметьте дни, когда хотите работать.",
+      "preferencesPrompt": "Выберите дни, когда вы доступны для работы:",
+      "submitPreferences": "Отправить",
+      "noteOptional": "Комментарий (необязательно)",
+      "preferencesSent": "Предпочтения отправлены менеджеру"
+    },
+    "availability": {
+      "sentToManager": "Доступность отправлена менеджеру",
+      "changesSaved": "Изменения сохранены",
+      "submitted": "Доступность отправлена",
+      "editMode": "Режим редактирования",
+      "selectedCount": "Выбрано {{count}} из {{max}} смен",
+      "legendTitle": "Статус ячейки:",
+      "status": {
+        "neutral": "Доступно (не выбрано)",
+        "confirmed": "Подтверждено",
+        "occupied": "Уже есть смена или отгул"
+      },
+      "tapHint": "Нажмите на ячейку, чтобы выбрать или очистить её.",
+      "toggleInstruction": "Доступно -> выбрано -> доступно",
+      "submit": "Отправить",
+      "saveChanges": "Сохранить изменения",
+      "maxSelected": "Выбрано максимум смен: {{max}}",
+      "slotLabel": "Смена {{number}}"
+    },
+    "briefings": {
+      "title": "Инструктажи",
+      "pendingCount": "{{count}} ожидают",
+      "briefingsTab": "Инструктажи",
+      "invitationsTab": "Приглашения",
+      "backToList": "До",
+      "trainingVideo": "Обучающее видео",
+      "tapToWatch": "Нажмите, чтобы посмотреть",
+      "gpsDisclosure": "Время подтверждения и, если разрешён доступ к геопозиции, ваше местоположение сохраняются как подтверждение прохождения.",
+      "acknowledge": "Подтвердить ознакомление",
+      "acknowledged": "Ознакомление подтверждено",
+      "completed": "Завершено",
+      "notStarted": "Не начато",
+      "video": "Видео",
+      "openBriefingHint": "Открывает этот инструктаж для подтверждения.",
+      "onboarding": {
+        "title": "ОНБОРДИНГ",
+        "description": "Выполните все шаги, чтобы завершить онбординг компании.",
+        "complete": "Завершить",
+        "completeUnavailable": "Этот шаг откроется после доступности загрузки документов.",
+        "contractInfo": "После проверки документов менеджером готовый договор придёт прямо в приложение.",
+        "step1": {
+          "label": "Приглашение получено",
+          "detail": "SMS/WhatsApp от менеджера"
+        },
+        "step2": {
+          "label": "Личные данные заполнены",
+          "detail": "Полное имя, адрес, контакты"
+        },
+        "step3": {
+          "label": "Загрузите документы",
+          "detail": "Паспорт и другие документы"
+        },
+        "step4": {
+          "label": "Данные отправлены на проверку",
+          "detail": "Ожидайте подтверждения"
+        },
+        "step5": {
+          "label": "Получите договор",
+          "detail": "Готовый договор придёт в приложение"
+        }
+      },
+      "empty": "Вам не назначено инструктажей.",
+      "expired": "Просрочен",
+      "expiredBody": "Срок инструктажа истёк, подтвердить его нельзя.",
+      "dueBy": "Срок: {{date}}",
+      "completedOn": "Пройден {{date}}",
+      "checklist": "ПОДТВЕРДИТЕ КАЖДЫЙ ПУНКТ",
+      "consent": "Я прочитал(а) и понял(а) этот инструктаж."
+    },
+    "points": {
+      "rewardReached": "НАГРАДА ДОСТИГНУТА",
+      "rewardProgress": "ПРОГРЕСС НАГРАДЫ",
+      "periodSummary": "{{from}} {{to}} {{months}} Период",
+      "remainingToReward": "{{count}} До",
+      "pointsForPeriod": "БАЛЛЫ ЗА ПЕРИОД",
+      "noPoints": "Баллы",
+      "auto": "Авто",
+      "myPenalties": "Штрафы",
+      "filter": {
+        "current": "Текущий",
+        "last": "Прошлый месяц",
+        "custom": "Период"
+      },
+      "penaltyCount": "{{count}} Штраф",
+      "noPenalties": "Штрафы",
+      "choosePeriod": "Период",
+      "fromDate": "С Дата",
+      "toDate": "По (ГГГГ-ММ-ДД)",
+      "apply": "Применить",
+      "autoShiftComment": "Авто: выход на смену · {{role}}"
+    },
+    "home": {
+      "greeting": {
+        "morning": "Утро",
+        "afternoon": "День",
+        "evening": "Вечер"
+      },
+      "currentShift": "ТЕКУЩАЯ СМЕНА",
+      "role": "Должность",
+      "todayShift": "Смена сегодня",
+      "coverage": "сотрудников",
+      "startShift": "Начать смену",
+      "startShiftUnavailable": "Отметить приход можно за 12 часов до начала смены.",
+      "noShiftToday": "Сегодня смен нет",
+      "earningsForPeriod": "ЗАРАБОТОК ЗА ПЕРИОД",
+      "forecast": "Прогноз",
+      "pointsAndPenalties": "МОИ БАЛЛЫ И ШТРАФЫ",
+      "pointsThreshold": "{{months}} {{threshold}} Баллы",
+      "penaltyCountShort": "{{count}} Штраф",
+      "allGoalsReached": "Все",
+      "pointsRemaining": "{{count}} Баллы",
+      "pendingBriefings": "вводных инструктажей ожидают вас",
+      "tapToComplete": "Нажмите, чтобы пройти",
+      "swapRequestFrom": "{{name}} Обмен Запрос С",
+      "tapToView": "До",
+      "pendingTimeOffTitle": "Отгул {{start}}-{{end}}: ожидает",
+      "pendingManagerApproval": "Ожидает одобрения менеджера",
+      "clockedIn": "Приход отмечен",
+      "nextShiftAt": "Следующая: {{date}}, {{time}}",
+      "noUpcomingShift": "Предстоящих смен нет.",
+      "onTimeOff": "В этот день у вас одобренный отгул.",
+      "onboardingTitle": "Завершите профиль",
+      "onboardingBody": "Добавьте контакты и IBAN и примите условия выплат, чтобы вас ставили в смены и выплачивали зарплату.",
+      "startShiftHint": "Отмечает приход сейчас.",
+      "unreadNotifications": "Уведомления, непрочитанных: {{count}}"
+    }
+  },
+  "manager": {
+    "cashRequest": {
+      "sent": "Запрос отправлен владельцу",
+      "newRequest": "Запрос",
+      "amountLabel": "Сумма (₾)",
+      "commentLabel": "Комментарий / цель",
+      "submit": "Отправить",
+      "history": "История",
+      "emptyHistory": "История запросов пуста",
+      "status": {
+        "approved": "Одобрено",
+        "rejected": "Отклонено",
+        "pending": "Ожидает"
+      }
+    },
+    "approvals": {
+      "title": "Очередь согласований",
+      "emptyTitle": "Всё в порядке!",
+      "emptyBody": "Нет ожидающих согласований",
+      "approvedSnack": "Одобрено",
+      "rejectedSnack": "Отклонено",
+      "approve": "Одобрить",
+      "reject": "Отклонить",
+      "approveDialogTitle": "Одобрить табель",
+      "rejectDialogTitle": "Отклонить табель",
+      "optionalNote": "Комментарий (необязательно)",
+      "requiredReason": "Причина (обязательно)",
+      "swaps": "ОБМЕНЫ СМЕНАМИ",
+      "approveSwap": "Одобрить обмен",
+      "rejectSwap": "Отклонить обмен",
+      "swapApproved": "Обмен одобрен, смены переназначены.",
+      "swapRejected": "Обмен отклонён."
+    },
+    "timeOff": {
+      "title": "Запрос отгула",
+      "allReviewed": "Все",
+      "approvedSnack": "{{type}} Одобрено",
+      "rejectedSnack": "Отклонено",
+      "pendingCount": "{{count}} Ожидает",
+      "requestedAt": "Запрошено: {{date}}",
+      "requestDetails": "Запрос",
+      "daysCount": "{{count}} Дни",
+      "note": "Комментарий",
+      "rejectDialogTitle": "Отклонить запрос",
+      "coverageDay": "{{date}}: останется {{scheduled}} из {{required}} сотрудников."
+    },
+    "lateArrivals": {
+      "title": "Опоздания",
+      "emptyTitle": "Все вовремя!",
+      "emptyBody": "Сейчас нет опозданий.",
+      "notedSnack": "Отмечено как просмотренное",
+      "scheduled": "Запланировано",
+      "status": "Статус",
+      "call": "Позвонить",
+      "mark": "Отметить",
+      "statusValue": {
+        "not_registered": "Не отметился",
+        "late_clock_in": "Отметился в {{time}}"
+      },
+      "cannotOpen": "Не удалось открыть приложение.",
+      "noPhone": "Телефон не указан."
+    },
+    "home": {
+      "title": "Панель менеджера",
+      "staffNow": "СОТРУДНИКИ СЕЙЧАС",
+      "onShift": "Смена",
+      "scheduled": "Запланировано",
+      "late": "Опаздывают",
+      "lateCount": "{{count}} опозданий",
+      "tapToView": "До",
+      "pendingApprovals": "Ожидают одобрения",
+      "timesheetsToReview": "Табелей на проверку: {{count}}",
+      "timeOffRequests": "Запросы на отгул",
+      "requestsPending": "Ожидающих запросов: {{count}}",
+      "cashRequest": "Запрос наличных",
+      "cashRequestBody": "Запросить наличные у владельца",
+      "todayShifts": "СМЕНЫ СЕГОДНЯ",
+      "allLocations": "Все точки",
+      "cashPending": "Запросов на рассмотрении: {{count}}",
+      "noLocations": "Вы ещё не назначены на точку. Попросите владельца.",
+      "noShiftsToday": "Сегодня смен нет"
+    },
+    "timesheet": {
+      "approvedSnack": "Одобрено",
+      "rejectedSnack": "Отклонено",
+      "shiftData": "Смена",
+      "scheduled": "Запланировано",
+      "earningsImpact": "Вклад в заработок",
+      "earningsFormula": "{{hours}} {{rate}} Заработок",
+      "flagReason": "Причина флага",
+      "confirmOvertimeBeforeApproval": "{{count}} Переработка",
+      "confirmOvertime": "Переработка",
+      "editHours": "Редактировать часы",
+      "flagDescription": {
+        "auto_clock_in": "Авто",
+        "manual_entry": "Вручную",
+        "overtime": "Переработка",
+        "late_edit": "Позднее изменение",
+        "correction": "Корректировка"
+      },
+      "decisionNote": "КОММЕНТАРИЙ К РЕШЕНИЮ",
+      "editHint": "Уход раньше прихода считается следующим днём. Сотрудник получит уведомление.",
+      "editedSnack": "Часы обновлены",
+      "noTimesheet": "Табеля пока нет: сотрудник не отметился.",
+      "notPending": "Этот табель не ждёт решения.",
+      "source": {
+        "geofence": "Геозона",
+        "manual": "Вручную",
+        "correction": "Запрос корректировки",
+        "manager": "Изменено менеджером"
+      }
+    },
+    "employees": {
+      "title": "Сотрудники",
+      "managers": "Менеджеры",
+      "add": "Добавить",
+      "filter": {
+        "today": "Сегодня",
+        "week": "7 дней",
+        "all": "Недавние"
+      },
+      "noShift": "Смена",
+      "addEmployee": "Добавить сотрудника",
+      "requestAddEmployee": "Запросить добавление сотрудника",
+      "ownerInviteHint": "Сотрудник сразу получит приглашение.",
+      "managerInviteHint": "Запрос уйдёт владельцу. После одобрения сотрудник получит приглашение.",
+      "emailAddress": "Email-адрес",
+      "phoneNumber": "Номер телефона",
+      "commentOptional": "Комментарий (необязательно)",
+      "addRequestSent": "Запрос на добавление отправлен владельцу",
+      "candidateName": "Имя и фамилия",
+      "createInvitation": "Создать и отправить",
+      "empty": "Сотрудников пока нет",
+      "invitationCreated": "Приглашение создано. Отправьте ссылку сотруднику.",
+      "inviteMessage": "Вас приглашают в {{organization}} в EasyWork: {{url}}",
+      "location": "Точка",
+      "onboarding": "Профиль не заполнен",
+      "shareFailed": "Не удалось открыть отправку. Ссылка: {{url}}",
+      "hourlyRate": "Ставка, ₾ в час",
+      "hourlyRateInvalid": "Укажите ставку в лари за час, например 12.50",
+      "payType": "Тип оплаты",
+      "payTypes": {
+        "hourly": "Почасовая",
+        "fixed": "Фиксированный оклад"
+      },
+      "monthlySalary": "Месячный оклад (₾)",
+      "monthlySalaryHint": "Начисляется пропорционально дням каждого расчётного периода.",
+      "monthlySalaryInvalid": "Введите оклад больше 0 и не более 1 000 000.",
+      "termsNotAccepted": "Условия не приняты"
+    },
+    "employeeDetail": {
+      "toReward": "До",
+      "monthCount": "{{count}} Месяц",
+      "shifts": "Смены",
+      "approved": "Одобрено",
+      "assignPenalty": "Назначить штраф",
+      "addPoints": "Добавить баллы",
+      "dismissEmployee": "Уволить сотрудника",
+      "dismissRequest": "Запрос на увольнение",
+      "pointsTab": "{{count}} Баллы",
+      "periodSettings": "Настройки периода",
+      "reportingPeriod": "Период",
+      "pointsPerMonth": "Цель: баллов в месяц",
+      "thresholdPreview": "Порог: {{count}} баллов за период",
+      "penaltyAmount": "Сумма штрафа (₾)",
+      "reasonComment": "Причина / комментарий",
+      "assign": "Назначить",
+      "pointsOnlyAdd": "Баллы можно только добавлять. Минимум: 1 балл.",
+      "pointsCount": "Баллы",
+      "add": "Добавить",
+      "ownerDismissHint": "Сотрудник будет уволен немедленно.",
+      "managerDismissHint": "Запрос уйдёт владельцу. Сотрудник будет уволен после одобрения.",
+      "reasonOptional": "Причина (необязательно)",
+      "dismiss": "Уволить",
+      "sendRequest": "Отправить запрос",
+      "penaltyAssigned": "{{amount}} Штраф",
+      "pointsAdded": "{{count}} Баллы",
+      "dismissedSnack": "Сотрудник уволен",
+      "dismissRequestSent": "Запрос на увольнение отправлен владельцу",
+      "inactive": "Уволен",
+      "penaltiesLabel": "Штрафы",
+      "policySaved": "Настройки поощрений сохранены",
+      "policyScope": "Действует для всех сотрудников организации.",
+      "onboardingMissing": "Оформление не завершено, ставить в смены пока нельзя. Не хватает: {{items}}",
+      "gap": {
+        "iban": "IBAN",
+        "terms": "согласия с условиями выплат",
+        "profile": "данных профиля"
+      }
+    }
+  },
+  "owner": {
+    "finance": {
+      "revenue": "Выручка",
+      "expenses": "Расходы",
+      "labor": "Зарплаты",
+      "profit": "Прибыль"
+    },
+    "home": {
+      "title": "Панель владельца",
+      "laborShare": "Доля затрат на персонал",
+      "locations": "Локации",
+      "laborPercent": "{{percent}} Зарплаты",
+      "pendingBriefings": "вводных инструктажей ожидают вас",
+      "tapToView": "До",
+      "briefingsComplete": "Все инструктажи пройдены",
+      "payrollBody": "{{amount}} к выплате · сотрудников: {{count}}",
+      "payrollFlagged": "Записей требуют внимания: {{count}}",
+      "payrollTitle": "Расчётный период {{from}} – {{to}}",
+      "pendingApprovalsAll": "Ждут вашего решения: {{count}}",
+      "pendingApprovalsBody": "Табели {{timesheets}} · кадровые запросы {{requests}} · наличные {{cash}}",
+      "revenueSubtitleMonth": "от выручки · {{month}}",
+      "subtitleOrg": "{{organization}} · Все точки"
+    },
+    "payroll": {
+      "title": "Зарплатная ведомость",
+      "status": {
+        "open": "Открыт",
+        "closed": "Закрыт",
+        "paid": "Выплачен"
+      },
+      "period": "Период",
+      "hoursRate": "{{hours}} ч · {{rate}} ₾/ч",
+      "noIban": "IBAN",
+      "grossAmount": "Брутто: ₾{{amount}}",
+      "totalGross": "Итого брутто",
+      "netPayable": "Нетто",
+      "exportCsv": "Экспорт CSV",
+      "breakdown": "РАЗБИВКА",
+      "bonuses": "Бонусы",
+      "penalties": "Штрафы",
+      "advances": "Авансы",
+      "tips": "Чаевые",
+      "approvedShifts": "ОДОБРЕННЫЕ СМЕНЫ ({{count}})",
+      "bankDetails": "БАНКОВСКИЕ РЕКВИЗИТЫ",
+      "ibanMissing": "IBAN",
+      "adjustments": "Корректировки",
+      "advance": "Аванс",
+      "advanceHint": "Удерживается из выплаты этого периода. Аванс владельца одобряется сразу.",
+      "advanceRecorded": "Аванс ₾{{amount}} записан",
+      "advanceRequested": "Аванс отправлен на одобрение",
+      "attention": "С пометками: {{flagged}} · ждут одобрения табелей: {{pending}}",
+      "bankPayoutNote": "Выплата через банк: экспортируйте CSV и загрузите его в банк.",
+      "closePeriod": "Закрыть период",
+      "closedBy": "Закрыл(а): {{name}}",
+      "closedSnack": "Период закрыт · к выплате ₾{{amount}}",
+      "confirmCloseBody": "Закрытие фиксирует записи и открывает следующий период. Затем экспортируйте CSV для выплаты через банк.",
+      "confirmCloseTitle": "Закрыть расчётный период",
+      "daysLeft": "Осталось дней: {{count}}",
+      "empty": "Нет записей за этот период",
+      "missingIbanCount": "Сотрудников без IBAN: {{count}}. Выплата невозможна, пока они его не добавят.",
+      "moneyItems": "АВАНСЫ, КОРРЕКТИРОВКИ И ЧАЕВЫЕ",
+      "notClosable": "Период пока нельзя закрыть:",
+      "payableEmployeesCount": "Сотрудников: {{count}}",
+      "recordAdvance": "Выдать аванс",
+      "shareFailed": "Не удалось открыть меню «Поделиться».",
+      "recordStatus": {
+        "draft": "Нет начислений",
+        "pending": "Табели на одобрении",
+        "flagged": "Требует внимания",
+        "approved": "Одобрено",
+        "paid": "Выплачено"
+      },
+      "flag": {
+        "overtime": "неподтверждённая переработка",
+        "no_iban": "нет IBAN",
+        "onboarding_incomplete": "профиль не заполнен"
+      },
+      "closureReason": {
+        "flagged_records": "Записей с пометками: {{count}}",
+        "pending_timesheets": "Табелей на одобрении: {{count}}",
+        "missing_iban": "Работали без IBAN: {{count}}",
+        "other": "Другие препятствия: {{count}}"
+      },
+      "adjustmentType": {
+        "bonus": "Бонус",
+        "deduction": "Удержание",
+        "fine": "Штраф",
+        "penalty": "Штраф"
+      },
+      "closedAutomatically": "Закрыт автоматически",
+      "hoursSalary": "{{hours}} ч · оклад {{salary}} ₾/мес.",
+      "salaryRow": "Фиксированный оклад ({{salary}} ₾/мес.)"
+    },
+    "location": {
+      "profitLoss": "Прибыль",
+      "margin": "Маржа: {{percent}}%",
+      "financialReport": "ФИНАНСОВЫЙ ОТЧЁТ",
+      "totalExpenses": "Расходы (всего)",
+      "recommendedRange": "Рекомендуемый диапазон: 25-35% для HoReCa",
+      "managerLine": "Менеджер: {{name}}",
+      "noRevenue": "Выручка за месяц не внесена",
+      "periodLine": "{{from}} – {{to}}",
+      "staffCount": "Сотрудников: {{count}}",
+      "revenueCategory": {
+        "food_sales": "Продажи еды",
+        "drink_sales": "Продажи напитков",
+        "delivery": "Доставка",
+        "banquet": "Банкеты",
+        "other": "Прочая выручка"
+      },
+      "expenseCategory": {
+        "products": "Продукты",
+        "alcohol": "Алкоголь",
+        "rent": "Аренда",
+        "utilities": "Коммунальные",
+        "equipment": "Оборудование",
+        "marketing": "Маркетинг",
+        "other": "Прочие расходы"
+      }
+    },
+    "briefings": {
+      "overallCompletion": "ОБЩЕЕ ВЫПОЛНЕНИЕ",
+      "exportCsv": "Экспорт CSV",
+      "exportCsvHint": "Экспортирует сводку выполнения инструктажей.",
+      "completedEmployees": "Завершили {{completed}} из {{assigned}} сотрудников",
+      "assigned": "Назначено",
+      "completed": "Завершено",
+      "incomplete": "Не завершено",
+      "percentComplete": "{{percent}}% завершено",
+      "overdueCount": "Просрочено: {{count}}",
+      "dueDate": "Срок: {{date}}",
+      "empty": "Нет опубликованных инструктажей",
+      "expired": "Истёк",
+      "hideEmployees": "Скрыть сотрудников",
+      "showEmployees": "Показать сотрудников"
+    },
+    "managerAssignment": {
+      "hint": "Нажмите на локацию, чтобы изменить ответственного менеджера.",
+      "managers": "Менеджеры",
+      "unassigned": "Не назначен",
+      "noLocations": "Локации",
+      "assignManager": "Назначить менеджера",
+      "assignedSnack": "{{manager}} назначен на {{location}}",
+      "clearedSnack": "У точки {{location}} больше нет менеджера",
+      "noManagers": "Менеджеров пока нет. Пригласите их в разделе «Сотрудники»."
+    },
+    "approvals": {
+      "tab": {
+        "timesheets": "Табели",
+        "requests": "Запросы",
+        "cash": "Наличные"
+      },
+      "requestApproved": "Запрос одобрен",
+      "requestRejected": "Запрос отклонён",
+      "cashApproved": "Аванс одобрен",
+      "cashRejected": "Аванс отклонён",
+      "noNewRequests": "Запросы",
+      "noCashRequests": "Нет запросов на аванс",
+      "dismissal": "Увольнение",
+      "hire": "Найм",
+      "fromManager": "{{name}} С Менеджер",
+      "employeeName": "{{name}} Сотрудник",
+      "accept": "Принять",
+      "rejectRequest": "Отклонить запрос",
+      "rejectCash": "Отклонить аванс"
+    }
+  },
+  "accessibility": {
+    "labels": {
+      "notifications": "Уведомления"
+    },
+    "hints": {
+      "openNotifications": "Открывает центр уведомлений",
+      "openShiftDetails": "Открывает детали смены",
+      "returnToRequests": "Возвращает к списку запросов",
+      "openTimesheetDetails": "Открывает детали табеля",
+      "openPayrollDetails": "Открывает детали выплаты",
+      "openEmployeeDetails": "Открывает детали сотрудника",
+      "assignManager": "Открывает назначение менеджера",
+      "openComplaints": "Открывает жалобы",
+      "openRequests": "Открывает запросы",
+      "openPointsPenalties": "Открывает баллы и штрафы"
+    }
+  },
+  "errors": {
+    "generic": "Что-то пошло не так. Попробуйте ещё раз.",
+    "network": "Нет связи с сервером. Проверьте интернет и попробуйте снова.",
+    "contract": "Сервер вернул неожиданный ответ. Обновите приложение или попробуйте позже.",
+    "session": "Сеанс завершён. Войдите снова.",
+    "forbidden": "У вас нет доступа к этому.",
+    "notFound": "Этот элемент больше недоступен.",
+    "validation": "Проверьте отмеченные поля.",
+    "conflict": "Данные уже изменились. Обновите и попробуйте снова.",
+    "rateLimited": "Слишком много попыток. Подождите и попробуйте снова.",
+    "codes": {
+      "invalid_credentials": "Неверный email или пароль.",
+      "account_exists": "Аккаунт с такими данными уже существует.",
+      "provider_not_configured": "Этот способ входа ещё не настроен на сервере.",
+      "already_responded": "Вы уже ответили на эту смену.",
+      "not_clocked_in": "Сначала отметьте приход.",
+      "already_clocked_in": "Приход уже отмечен.",
+      "already_clocked_out": "Уход уже отмечен.",
+      "timesheet_closed": "Эта смена уже завершена.",
+      "outside_shift_window": "Отметка возможна за 12 часов до начала смены и до 12 часов после её окончания.",
+      "submission_window_closed": "Время для подтверждения ухода истекло.",
+      "timesheet_already_submitted": "Этот табель уже отправлен.",
+      "clock_out_before_clock_in": "Уход должен быть позже прихода.",
+      "nothing_to_restore": "Нет автоматически применённой записи для восстановления.",
+      "correction_window_closed": "Окно самостоятельной корректировки закрыто. Запросите корректировку у менеджера.",
+      "timesheet_not_pending": "По этому табелю уже принято решение.",
+      "slot_occupied": "Этот слот уже занят.",
+      "employee_without_location": "Вы ещё не закреплены за точкой.",
+      "already_decided": "По этой заявке уже принято решение.",
+      "shift_not_swappable": "Прошедшие или отработанные смены нельзя обменять.",
+      "swap_not_eligible": "Выберите смену коллеги на вашей точке в тот же день.",
+      "swap_already_pending": "Для одной из смен уже есть активный запрос обмена.",
+      "swap_expired": "Срок запроса обмена истёк.",
+      "swap_not_pending": "Запрос обмена больше не ожидает этого шага.",
+      "briefing_not_active": "Этот инструктаж уже закрыт.",
+      "checklist_incomplete": "Подтвердите все пункты чек-листа.",
+      "recipient_not_allowed": "Выберите своего менеджера или старшего менеджера.",
+      "already_member": "Вы уже состоите в этой организации.",
+      "invitation_not_found": "Ссылка-приглашение недействительна.",
+      "invitation_expired": "Срок приглашения истёк.",
+      "invitation_revoked": "Приглашение отозвано.",
+      "invitation_accepted": "Приглашение уже принято.",
+      "invitation_declined": "Приглашение уже отклонено.",
+      "plan_limit_reached": "Организация достигла лимита тарифа. Попросите владельца сменить тариф.",
+      "idempotency_key_reused": "Запрос изменился при повторе. Попробуйте снова.",
+      "period_not_closable": "В расчётном периоде есть нерешённые вопросы.",
+      "period_closed": "Расчётный период для этой даты закрыт.",
+      "period_already_closed": "Этот период уже закрыт.",
+      "period_not_started": "Период нельзя закрыть до его начала.",
+      "overtime_not_acknowledged": "Подтвердите переработку перед одобрением.",
+      "advance_not_pending": "По этому авансу уже принято решение.",
+      "cash_request_not_pending": "По этому запросу уже принято решение.",
+      "invalid_manager": "Выберите активного менеджера.",
+      "last_owner": "Нельзя удалить последнего владельца.",
+      "already_inactive": "Сотрудник уже уволен.",
+      "swap_stale": "Одна из смен изменилась после запроса.",
+      "rate_limited": "Слишком много попыток. Подождите немного и попробуйте снова.",
+      "session_expired": "Сессия истекла. Войдите снова.",
+      "organization_suspended": "Работа организации приостановлена. Обратитесь к работодателю или в поддержку EasyWork.",
+      "employee_onboarding_incomplete": "Сотрудник ещё не завершил оформление (профиль, IBAN или условия выплат), поэтому его пока нельзя ставить в смены."
+    },
+    "rateLimitedFor": "Слишком много попыток. Попробуйте снова через {{minutes}} мин."
+  },
+  "workspace": {
+    "noMembershipBody": "Откройте ссылку-приглашение от менеджера или подайте заявку работодателя.",
+    "openInvitation": "Открыть сохранённое приглашение",
+    "completeProfile": "Заполнить профиль сотрудника",
+    "applyAsEmployer": "Подать заявку работодателя",
+    "refresh": "Проверить снова",
+    "suspendedTitle": "Организация приостановлена",
+    "suspendedBody": "EasyWork приостановил работу организации «{{organization}}», поэтому расписание и выплаты недоступны. Обратитесь к работодателю или в поддержку EasyWork.",
+    "suspendedBadge": "Приостановлена",
+    "applyAgain": "Подать заявку снова"
+  },
+  "geofence": {
+    "arrivalTitle": "Вы на месте: {{location}}",
+    "arrivalBody": "Начать смену? Если ничего не делать, смена начнётся автоматически через 10 минут со времени прихода.",
+    "startShift": "Начать смену",
+    "autoStartedTitle": "Смена началась: {{location}}",
+    "autoStartedBody": "Время вашего прихода записано как начало смены.",
+    "departureTitle": "Вы ушли: {{location}}",
+    "departureBody": "Подтвердите часы в течение 2 часов. Иначе они будут учтены автоматически за вычетом времени на перерывы и отправлены менеджеру на проверку.",
+    "arrivalRecorded": "Приход отмечен в {{time}}. Начните смену, чтобы подтвердить его.",
+    "onBody": "Автоматическая отметка включена: приход и уход на рабочем месте записываются сами.",
+    "askTitle": "Включите автоматическую отметку",
+    "askBody": "Разрешите доступ к геопозиции «всегда», чтобы приход и уход записывались, даже когда приложение закрыто. Геопозиция используется только в связи с вашими сменами.",
+    "allowLocation": "Разрешить геопозицию",
+    "blockedTitle": "Доступ к геопозиции выключен",
+    "blockedBody": "Приход не определяется. Отмечайте начало и конец смены кнопками: смена будет записана как ручная отметка и проверена менеджером.",
+    "openSettings": "Открыть настройки",
+    "servicesOffTitle": "Геолокация выключена",
+    "servicesOffBody": "Включите геолокацию, чтобы приход определялся. До этого смена записывается как ручная отметка.",
+    "openLocationSettings": "Включить геолокацию"
+  },
+  "pushSetup": {
+    "channelName": "Уведомления EasyWork"
+  },
+  "payoutTerms": {
+    "title": "Условия выплат",
+    "points": {
+      "period": "Зарплата выплачивается за каждый расчётный период после его закрытия.",
+      "amount": "Сумма — часовая ставка × одобренные часы либо фиксированный месячный оклад, пропорционально дням периода.",
+      "iban": "Деньги перечисляются на указанный вами IBAN.",
+      "deductions": "Одобренные авансы, штрафы и удержания вычитаются из выплаты."
+    },
+    "consent": "Я прочитал(а) и принимаю условия выплат",
+    "consentHint": "Обязательно, чтобы работодатель мог ставить вас в смены и платить.",
+    "required": "Примите условия выплат, чтобы продолжить.",
+    "accepted": "Условия выплат приняты.",
+    "reenterIban": "Чтобы принять условия выплат, введите IBAN ещё раз (он хранится в скрытом виде).",
+    "enterIban": "Введите IBAN и примите условия выплат, чтобы завершить оформление.",
+    "acceptAndSave": "Принять условия и сохранить IBAN",
+    "promptTitle": "Примите условия выплат",
+    "promptBody": "Работодатель сможет ставить вас в смены и платить после того, как вы примете условия выплат.",
+    "review": "Посмотреть условия",
+    "summary": "Выплата — после закрытия расчётного периода, на ваш IBAN. Одобренные авансы, штрафы и удержания вычитаются."
+  },
+  "employerApplication": {
+    "status": {
+      "submitted": "На рассмотрении",
+      "approved": "Одобрена",
+      "rejected": "Отклонена"
+    },
+    "body": {
+      "submitted": "Отправлена {{date}}. EasyWork рассмотрит заявку и свяжется с вами.",
+      "approved": "Одобрена {{date}}. Нажмите «Проверить снова», чтобы открыть организацию.",
+      "rejected": "Отклонена {{date}}. Исправьте данные и подайте заявку снова."
+    },
+    "reason": "Причина: {{reason}}"
+  },
+  "laborAlerts": {
+    "title": "Уведомления по Трудовому кодексу",
+    "weekly_hours_exceeded": "Неделя с {{date}}: отработано {{hours}} ч (норма {{limit}} ч)",
+    "short_rest": "{{date}}: отдых перед сменой всего {{hours}} ч (минимум {{limit}} ч)",
+    "note": "Только для информации, на выплату не влияют."
+  }
+}

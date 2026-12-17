@@ -1,0 +1,1411 @@
+{
+  "paymentDetails": {
+    "replace": "Replace IBAN",
+    "saved": "Payment details saved.",
+    "current": "Saved IBAN: {{value}}",
+    "none": "No IBAN saved yet."
+  },
+  "accountPreferences": {
+    "logoutTitle": "Sign out?",
+    "logoutMessage": "You will need to sign in again on this device."
+  },
+  "selfProfile": {
+    "saved": "Changes saved.",
+    "idOnFile": "On file: {{value}}. Leave empty to keep it."
+  },
+  "tenantRecords": {
+    "chooseOrganization": "Choose an organization",
+    "noMembership": "You do not have an active organization membership."
+  },
+  "nativeAuth": {
+    "loginCaption": "Email or phone and password",
+    "registerCaption": "Email and password (at least 8 characters)",
+    "invitationStorageError": "The saved invitation could not be cleared from secure storage.",
+    "invitationHandoffError": "The invitation link could not be saved securely. Open it again before continuing.",
+    "requestError": "The request failed. Check your connection and try again.",
+    "restoreError": "Your session could not be restored. Please sign in again.",
+    "identifier": "Email or phone",
+    "password": "Password",
+    "loginError": "Email or password is incorrect.",
+    "notConfigured": "The service is not configured for this build. Ask your administrator for a configured app version, then reopen it.",
+    "logout": "Sign out",
+    "logoutError": "Signed out on this device, but the server could not confirm sign-out."
+  },
+  "common": {
+    "appName": "EasyWork",
+    "cancel": "Cancel",
+    "save": "Save",
+    "submit": "Submit",
+    "back": "Back",
+    "notProvided": "Not provided",
+    "hour": "h",
+    "currency": "₾",
+    "email": "Email",
+    "phone": "Phone",
+    "new": "New",
+    "durationHoursMinutes": "{{hours}}h {{minutes}}m",
+    "durationHours": "{{count}}h",
+    "minutesValue": "{{sign}}{{count}} min",
+    "durationHoursDecimal": "{{count}}h",
+    "open": "Open",
+    "edit": "Edit",
+    "close": "Close",
+    "retry": "Try again",
+    "month": "month"
+  },
+  "language": {
+    "label": "Language",
+    "english": "English",
+    "georgian": "Georgian",
+    "selectorHint": "Changes apply immediately and are saved on this device.",
+    "russian": "Russian"
+  },
+  "accessibility": {
+    "labels": {
+      "notifications": "Notifications"
+    },
+    "hints": {
+      "openNotifications": "Opens notification center",
+      "openShiftDetails": "Opens shift details",
+      "returnToRequests": "Returns to the requests list",
+      "openTimesheetDetails": "Opens timesheet details",
+      "openPayrollDetails": "Opens payroll details",
+      "openEmployeeDetails": "Opens employee details",
+      "assignManager": "Opens manager assignment",
+      "openComplaints": "Opens complaints",
+      "openRequests": "Opens requests",
+      "openPointsPenalties": "Opens points and penalties"
+    }
+  },
+  "auth": {
+    "loginSubtitle": "Sign in to manage shifts, approvals, payroll, and team invitations.",
+    "loginTitle": "Log in",
+    "continueGoogle": "Continue with Google",
+    "continueApple": "Continue with Apple",
+    "cancelledLogin": "Sign-in was cancelled. No account was changed.",
+    "newToEasyWork": "New to EasyWork?",
+    "createAccount": "Create an account",
+    "registerTitle": "Create EasyWork account",
+    "registerSubtitle": "Create an account to receive shifts or to apply as an employer.",
+    "signUp": "Sign up",
+    "cancelledSignup": "Sign-up was cancelled.",
+    "alreadyHaveAccount": "Already have an account?",
+    "logIn": "Log in",
+    "accountType": "Account type",
+    "employeeOnboarding": "Employee onboarding",
+    "companyApplication": "Company application",
+    "review": "Review",
+    "invitation": "Invitation",
+    "loading": "Loading",
+    "or": "or",
+    "accountExists": "An account with this email already exists. Log in instead.",
+    "passwordTooShort": "Use at least {{count}} characters.",
+    "socialUnavailable": "Google and Apple sign-in are not available in this app version yet. Use your email and password."
+  },
+  "navigation": {
+    "home": "Home",
+    "schedule": "Schedule",
+    "earnings": "Earnings",
+    "briefings": "Briefings",
+    "profile": "Profile",
+    "approvals": "Approvals",
+    "employees": "Employees",
+    "timeOff": "Time off",
+    "payroll": "Payroll",
+    "shiftDetail": "Shift details",
+    "clockOutConfirmation": "Clock-out confirmation",
+    "selfCorrection": "Correction",
+    "swapRequest": "Swap request",
+    "timeOffRequest": "Time-off request",
+    "timeOffHistory": "Time-off history",
+    "notifications": "Notifications",
+    "lateArrivals": "Late arrivals",
+    "timesheetDetail": "Timesheet details",
+    "locationDetail": "Location details",
+    "payrollSummary": "Payroll summary",
+    "editRequest": "Correction request",
+    "employeePayrollDetail": "Payout details",
+    "complaints": "Complaints",
+    "requests": "Requests",
+    "confirmShiftAvailability": "Shift confirmation",
+    "employeePenalties": "Points and penalties",
+    "employee": "Employee",
+    "cashRequest": "Cash request",
+    "managerAssignment": "Manager assignment"
+  },
+  "settings": {
+    "settings": "Settings",
+    "personalData": "Personal data",
+    "contactInfo": "Contact info",
+    "paymentInfo": "Payment info",
+    "actions": "Actions",
+    "management": "Management",
+    "fullName": "Full name",
+    "residence": "Residence",
+    "passportNumber": "Passport number",
+    "hourlyRate": "Hourly rate",
+    "complaints": "Complaints",
+    "requests": "Requests (time off / vacation)",
+    "rateHistory": "Rate history",
+    "rateHistoryHint": "Opens your earnings and rate breakdown.",
+    "notifications": "Notifications",
+    "userManagement": "User management",
+    "userManagementHint": "Opens manager assignment for owner administration.",
+    "logout": "Log out",
+    "managerRole": "Manager",
+    "ownerRole": "Owner",
+    "locationsCount": "{{count}} locations",
+    "accountSettings": "Account settings"
+  },
+  "validation": {
+    "requiredFields": "Required fields",
+    "invalidIban": "Invalid IBAN format. It must start with GE and contain 22 characters.",
+    "invalidPhone": "Enter a valid phone number.",
+    "invitationIbanRequired": "Enter a valid Georgian IBAN before accepting the invitation.",
+    "firstNameRequired": "First name is required.",
+    "lastNameRequired": "Last name is required.",
+    "validEmailRequired": "Enter a valid email address.",
+    "validWorkEmailRequired": "Enter a valid work email.",
+    "validPhoneRequired": "Enter a valid phone number.",
+    "residenceRequired": "Residence address is required.",
+    "passportRequired": "Identification number is required.",
+    "hourlyRateRequired": "Enter an hourly rate.",
+    "georgianIbanRequired": "Enter a valid Georgian IBAN, for example GE29NB0000000101904917.",
+    "companyNameRequired": "Company legal name is required.",
+    "registrationNumberRequired": "Registration number is required.",
+    "companyAddressRequired": "Company address is required.",
+    "countryRequired": "Country is required.",
+    "industryRequired": "Industry is required.",
+    "fullNameRequired": "Enter your full name.",
+    "required": "This field is required.",
+    "invalidDate": "Enter a valid date in YYYY-MM-DD format.",
+    "dateRangeOrder": "End date must be the same as or after the start date.",
+    "dateTooEarly": "Date is earlier than allowed.",
+    "dateTooLate": "Date is later than allowed.",
+    "invalidTime": "Enter a valid time in HH:mm format.",
+    "timeRangeOrder": "End time must be after start time.",
+    "invalidDuration": "Enter a valid duration.",
+    "durationTooSmall": "Duration is shorter than allowed.",
+    "durationTooLarge": "Duration is longer than allowed.",
+    "invalidMoney": "Enter a valid amount with up to 2 decimals.",
+    "moneyTooSmall": "Amount must be greater than zero.",
+    "moneyTooLarge": "Amount is greater than allowed.",
+    "integerRequired": "Enter a whole number.",
+    "integerTooSmall": "Number is smaller than allowed.",
+    "integerTooLarge": "Number is greater than allowed.",
+    "invalidEmail": "Enter a valid email address.",
+    "notesTooShort": "Enter a more detailed note.",
+    "notesTooLong": "Note is too long."
+  },
+  "invitation": {
+    "alreadyProcessed": "Invitation already processed",
+    "alreadyProcessedBody": "This invitation was already {{status}}.",
+    "expired": "Invitation expired",
+    "revoked": "Invitation revoked",
+    "invalidLink": "Invalid invitation link",
+    "requestNewLink": "Ask the organization to send a new invitation link if you still need access.",
+    "detailsUnavailable": "Invitation details are unavailable in this app.",
+    "authenticateTitle": "Authenticate to continue",
+    "authenticateBody": "Log in or create an account to answer. The invitation stays saved on this device.",
+    "signupEmployee": "Sign up as employee",
+    "organization": "Organization",
+    "location": "Location",
+    "role": "Role",
+    "offeredRate": "Offered rate",
+    "invitedEmail": "Invited email",
+    "paymentAccount": "Payment account",
+    "paymentBody": "Enter the Georgian IBAN your salary should be paid to.",
+    "paymentIban": "Payment IBAN",
+    "declineSectionTitle": "Decline this invitation",
+    "title": "Organization invitation",
+    "toWorkspace": "Go to EasyWork",
+    "acceptInvitation": "Accept invitation",
+    "declineInvitation": "Decline invitation",
+    "declineComment": "Comment (optional)",
+    "paymentBodySaved": "Your saved IBAN {{value}} will be used. Enter a new one to replace it.",
+    "status": {
+      "accepted": "accepted",
+      "declined": "declined",
+      "expired": "expired",
+      "revoked": "revoked",
+      "pending": "pending"
+    },
+    "acceptedTitle": "Invitation accepted",
+    "declinedTitle": "Invitation declined",
+    "acceptedBody": "You joined {{orgName}}. Your manager can now schedule you.",
+    "declinedBody": "{{orgName}} has been told that you declined.",
+    "offeredSalary": "Offered monthly salary"
+  },
+  "onboarding": {
+    "employeeProfile": "Employee profile",
+    "employeeCaption": "Add the details required to receive shifts and payments.",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "phoneNumber": "Phone number",
+    "residenceAddress": "Residence address",
+    "passportId": "Passport or ID number",
+    "paymentIban": "Payment IBAN",
+    "createEmployeeProfile": "Create employee profile",
+    "companyApplication": "Company application",
+    "companyApplicationCaption": "Employer access is reviewed before contracts and payment setup begin.",
+    "contactPerson": "Contact person",
+    "company": "Company",
+    "workEmail": "Work email",
+    "companyLegalName": "Company legal name",
+    "registrationNumber": "Registration or ID number",
+    "companyAddress": "Company address",
+    "country": "Country",
+    "industry": "Business type or industry",
+    "approxEmployees": "Approximate employees",
+    "additionalInfo": "Additional information",
+    "reviewApplication": "Review application",
+    "reviewCaption": "Check the company details before sending them to EasyWork.",
+    "address": "Address",
+    "notSpecified": "Not specified",
+    "comment": "Comment",
+    "editDetails": "Edit details",
+    "applicationUnderReview": "Application under review",
+    "applicationReceived": "Application {{applicationId}} was received. EasyWork will review the company details before employer access is enabled.",
+    "nextSteps": "Next steps",
+    "nextStepsBody": "An EasyWork operator will contact you about the contract and payment setup. The employer tools continue on the web.",
+    "continueWeb": "Continue to EasyWork web",
+    "backToMobileLogin": "Back to the app",
+    "roleQuestion": "How will you use EasyWork?",
+    "roleCaption": "Signed in as {{email}}.",
+    "employee": "Employee",
+    "employeeRoleBody": "Create a worker profile, payment account, and mobile shift access.",
+    "employer": "Employer",
+    "employerRoleBody": "Submit a company application. The employer product continues on the web.",
+    "skipForNow": "Decide later",
+    "submitApplication": "Submit application"
+  },
+  "notifications": {
+    "nextPage": "Next",
+    "markAllRead": "Mark all as read",
+    "none": "No notifications",
+    "unreadCount": "{{count}} unread",
+    "route": {
+      "unauthorized": "This destination is not available for your current role."
+    },
+    "unreadHint": "Marks it read and opens it.",
+    "fallbackTitle": "Notification",
+    "text": {
+      "invitation": {
+        "accepted": {
+          "title": "Invitation accepted",
+          "body": "{{name}} joined the team"
+        },
+        "declined": {
+          "title": "Invitation declined",
+          "body": "{{name}} declined the invitation{{commentSuffix}}"
+        }
+      },
+      "staff_request": {
+        "hire": {
+          "title": "Hiring request",
+          "body": "{{requesterName}}: {{subjectName}}"
+        },
+        "dismiss": {
+          "title": "Dismissal request",
+          "body": "{{requesterName}}: {{subjectName}}"
+        },
+        "approved": {
+          "title": "Request approved",
+          "body": "{{subjectName}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "Request rejected",
+          "body": "{{subjectName}}{{noteSuffix}}"
+        }
+      },
+      "timesheet": {
+        "approved": {
+          "title": "Timesheet approved",
+          "body": "{{slot}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "Timesheet rejected",
+          "body": "{{slot}}{{noteSuffix}}"
+        },
+        "edited": {
+          "title": "Timesheet edited",
+          "body": "{{day}}: {{clock}}{{noteSuffix}}"
+        },
+        "correction_requested": {
+          "title": "Timesheet correction requested",
+          "body": "{{employeeName}}, {{day}}: {{clock}}{{noteSuffix}}"
+        }
+      },
+      "swap": {
+        "requested": {
+          "title": "Shift swap request",
+          "body": "{{requesterName}}: {{slot}} ↔ {{theirTimes}}"
+        },
+        "accepted": {
+          "title": "Colleague accepted the swap",
+          "body": "{{colleagueName}}: {{day}}"
+        },
+        "declined": {
+          "title": "Colleague declined the swap",
+          "body": "{{colleagueName}}: {{day}}"
+        },
+        "awaiting_approval": {
+          "title": "Shift swap awaiting approval",
+          "body": "{{requesterName}} ↔ {{receiverName}}, {{day}}"
+        },
+        "approved": {
+          "title": "Shift swap approved",
+          "body": "{{requesterName}} ↔ {{receiverName}}, {{day}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "Shift swap rejected",
+          "body": "{{requesterName}} ↔ {{receiverName}}, {{day}}{{noteSuffix}}"
+        }
+      },
+      "time_off": {
+        "requested": {
+          "title": "Time-off request",
+          "body": "{{employeeName}}: {{range}}"
+        },
+        "approved": {
+          "title": "Time off approved",
+          "body": "{{range}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "Time off rejected",
+          "body": "{{range}}{{noteSuffix}}"
+        }
+      },
+      "shift": {
+        "declined": {
+          "title": "Shift declined",
+          "body": "{{employeeName}}: {{slot}}. {{reason}}"
+        },
+        "assigned": {
+          "title": "New shift",
+          "body": "{{locationName}}: {{slot}}"
+        },
+        "changed": {
+          "title": "Shift changed",
+          "body": "{{locationName}}: {{previousSlot}} → {{slot}}"
+        },
+        "cancelled": {
+          "title": "Shift cancelled",
+          "body": "{{locationName}}: {{slot}}"
+        }
+      },
+      "schedule": {
+        "published": {
+          "title": "Schedule published",
+          "body": "{{locationName}}: {{shiftList}}"
+        },
+        "reminder": {
+          "title": "Your schedule for the week",
+          "body": "{{locationName}}: {{shiftList}}"
+        }
+      },
+      "complaint": {
+        "received": {
+          "title": "New complaint",
+          "body": "{{employeeName}}: {{excerpt}}"
+        },
+        "answered": {
+          "title": "Complaint answered",
+          "body": "{{excerpt}}"
+        }
+      },
+      "staff_adjustment": {
+        "penalty": {
+          "title": "Penalty issued",
+          "body": "−{{money}} — {{comment}}"
+        },
+        "points": {
+          "title": "Points awarded",
+          "body": "+{{points}} — {{comment}}"
+        }
+      },
+      "pay_period": {
+        "closed": {
+          "title": "Pay period closed",
+          "body": "{{range}}: {{netMoney}} to be paid{{automaticSuffix}}"
+        },
+        "auto_close_blocked": {
+          "title": "Pay period could not close automatically",
+          "body": "{{range}}: {{reasonList}}"
+        }
+      },
+      "briefing": {
+        "published": {
+          "title": "New briefing",
+          "body": "{{title}}"
+        },
+        "overdue": {
+          "title": "Briefing overdue",
+          "body": "{{title}}: not completed by {{missedList}}"
+        },
+        "completed": {
+          "title": "Briefing completed",
+          "body": "{{title}}: all employees have completed the briefing"
+        }
+      },
+      "cash": {
+        "requested": {
+          "title": "Cash request",
+          "body": "{{employeeName}}: {{money}} — {{comment}}"
+        },
+        "approved": {
+          "title": "Cash request approved",
+          "body": "{{money}} — {{comment}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "Cash request rejected",
+          "body": "{{money}} — {{comment}}{{noteSuffix}}"
+        }
+      },
+      "advance": {
+        "requested": {
+          "title": "Advance awaiting approval",
+          "body": "{{employeeName}}: {{money}} — {{reason}}"
+        },
+        "approved": {
+          "title": "Advance approved",
+          "body": "{{money}} — {{reason}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "Advance rejected",
+          "body": "{{money}} — {{reason}}{{noteSuffix}}"
+        },
+        "approved_for_employee": {
+          "title": "Advance approved",
+          "body": "{{employeeName}}: {{money}}{{noteSuffix}}"
+        },
+        "rejected_for_employee": {
+          "title": "Advance rejected",
+          "body": "{{employeeName}}: {{money}}{{noteSuffix}}"
+        }
+      },
+      "payroll_adjustment": {
+        "bonus": {
+          "title": "Bonus added",
+          "body": "{{signedMoney}} — {{reason}}"
+        },
+        "fine": {
+          "title": "Fine issued",
+          "body": "{{signedMoney}} — {{reason}}"
+        },
+        "deduction": {
+          "title": "Salary deduction",
+          "body": "{{signedMoney}} — {{reason}}"
+        }
+      },
+      "subscription": {
+        "plan_change_requested": {
+          "title": "Plan change requested",
+          "body": "{{requesterName}}{{commentColon}}"
+        },
+        "cancellation_requested": {
+          "title": "Subscription cancellation requested",
+          "body": "{{requesterName}}{{commentColon}}"
+        }
+      },
+      "payroll": {
+        "paid": {
+          "title": "Salary paid",
+          "body": "{{range}}: {{netMoney}} paid"
+        }
+      },
+      "employer_application": {
+        "approved": {
+          "title": "Application approved",
+          "body": "{{companyName}} is set up: add your locations and staff"
+        },
+        "rejected": {
+          "title": "Application rejected",
+          "body": "{{companyName}}"
+        }
+      }
+    },
+    "closedAutomaticallySuffix": " (closed automatically)"
+  },
+  "recovery": {
+    "notFound": {
+      "title": "Record no longer available",
+      "description": "The link may be outdated, or the record may have been removed."
+    },
+    "unauthorized": {
+      "title": "Access not available",
+      "description": "Your current role cannot view this item."
+    },
+    "guidance": {
+      "returnToList": "Go back to the list and open the item again. If it still does not appear, return home and continue from there."
+    },
+    "actions": {
+      "back": "Back",
+      "home": "Home",
+      "backA11y": "Go back, or go home if there is no previous screen",
+      "homeA11y": "Go to {{role}} home"
+    },
+    "role": {
+      "manager": "manager",
+      "owner": "owner"
+    }
+  },
+  "employee": {
+    "shift": {
+      "shift": "Shift",
+      "date": "Date",
+      "time": "Time",
+      "clockIn": "Clock-in",
+      "clockOut": "Clock-out",
+      "duration": "Duration",
+      "coverage": "Employees",
+      "total": "Total",
+      "geofence": "Geofence",
+      "shiftEarnings": "Shift earnings",
+      "overtimeReview": "Overtime: {{count}} min. It will be marked for review.",
+      "managerReviewRequired": "Requires manager review",
+      "confirmClockOut": "Confirm clock-out",
+      "confirmShift": "Confirm shift",
+      "requestSwap": "Request swap",
+      "declineShift": "Decline shift",
+      "correct": "Correct",
+      "declineReason": "Reason (minimum 10 characters)",
+      "decline": "Decline",
+      "confirmedBody": "Shift confirmed",
+      "declinedBody": "Manager has been notified",
+      "status": {
+        "scheduled": "Unconfirmed",
+        "active": "Active",
+        "pending_approval": "Pending approval",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "auto_applied": "Auto-applied"
+      },
+      "flag": {
+        "auto_clock_in": "Auto clock-in",
+        "manual_entry": "Manual entry",
+        "overtime": "Overtime",
+        "late_edit": "Late edit",
+        "correction": "Correction request"
+      },
+      "note": "Note",
+      "manual": "Manual",
+      "response": {
+        "confirmed": "Confirmed",
+        "declined": "Declined"
+      }
+    },
+    "clockOut": {
+      "title": "Clock-out confirmation",
+      "adjustment": "Clock-out adjustment (+/-15 min)",
+      "submitTimesheet": "Submit timesheet",
+      "submittedTitle": "Submitted",
+      "submittedBody": "Timesheet submitted and waiting for manager approval",
+      "confirmBy": "Confirm by {{time}}; after that the auto-applied hours stand.",
+      "manualNotice": "Your clock-out is recorded when you submit. The manager approves the timesheet.",
+      "earlier": "5 minutes earlier",
+      "later": "5 minutes later"
+    },
+    "selfCorrection": {
+      "title": "Time correction",
+      "autoApplied": "Auto-applied",
+      "actual": "Actual",
+      "versus": "VS",
+      "bufferDeducted": "Location buffer deducted",
+      "geofenceRecorded": "Geofence recorded",
+      "availableFor": "Available for {{duration}} more",
+      "managerApprovalAfterWindow": "Manager approval is required after the window expires.",
+      "windowClosed": "Self-correction window is closed",
+      "explanation": "You did not confirm clock-out within 2 hours. The system auto-applied hours with a buffer deduction. You can restore the full recorded time without manager approval while the window is open.",
+      "restoreFullPeriod": "Restore full period ({{duration}})",
+      "keepAutoApplied": "Keep auto-applied time ({{duration}})",
+      "requestManagerCorrection": "Request manager correction",
+      "restoredTitle": "Restored",
+      "restoredBody": "Hours restored to the full period: {{duration}}"
+    },
+    "timeOff": {
+      "historyTitle": "Time-off history",
+      "requestTitle": "Time-off request",
+      "history": "History",
+      "typeLabel": "Time-off type",
+      "period": "Period",
+      "start": "Start",
+      "end": "End",
+      "datePlaceholder": "YYYY-MM-DD",
+      "noteOptional": "Note (optional)",
+      "submitRequest": "Send request",
+      "requestSent": "Request sent",
+      "resubmit": "Resubmit",
+      "type": {
+        "vacation": "Vacation",
+        "sick": "Sick leave",
+        "personal": "Personal reasons",
+        "day_off": "Day off"
+      },
+      "status": {
+        "pending": "Pending",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "cancelled": "Cancelled"
+      },
+      "cancelTitle": "Cancel this request?",
+      "cancelBody": "Your manager will no longer see it.",
+      "cancelRequest": "Cancel request"
+    },
+    "earnings": {
+      "title": "Earnings",
+      "open": "Open",
+      "from": "From",
+      "to": "To",
+      "netPay": "Net pay",
+      "accrued": "Accrued",
+      "hoursWorked": "Worked",
+      "ratePerHour": "Rate/h",
+      "breakdown": "Breakdown by category",
+      "total": "Total",
+      "closed": "Closed",
+      "periodKind": {
+        "current": "Current period",
+        "previous": "Previous period",
+        "custom": "Dates"
+      },
+      "chooseRange": "Enter dates and tap Apply.",
+      "noPreviousPeriod": "There is no earlier pay period yet.",
+      "range": "{{from}} – {{to}}",
+      "noRecord": "No pay recorded for this period.",
+      "projectedPeriodEnd": "Projected by period end: {{amount}}",
+      "lineCategory": {
+        "base_pay": "Shifts",
+        "bonus": "Bonuses",
+        "penalty": "Penalties",
+        "advance": "Advances",
+        "tip": "Tips",
+        "adjustment": "Deductions"
+      },
+      "pendingTimesheets": "Timesheets waiting for approval (not included yet): {{count}}",
+      "paid": "Paid",
+      "periodNotFound": "No pay period covers this date.",
+      "monthlySalary": "Salary/month",
+      "salaryForRange": "Salary for these dates: {{amount}}",
+      "overtime": "Overtime: {{hours}} h",
+      "paidOn": "Paid on {{date}}"
+    },
+    "editRequest": {
+      "title": "Correction request",
+      "currentAutoApplied": "Current data (auto-applied)",
+      "autoAppliedValue": "Auto-applied: {{duration}}",
+      "requestedTime": "Requested time",
+      "requested": "Requested:",
+      "explanationLabel": "Explanation (minimum 20 characters)",
+      "explanationPlaceholder": "Describe why you are requesting a correction...",
+      "submit": "Send correction request",
+      "sent": "Correction request sent to manager"
+    },
+    "requests": {
+      "title": "Requests",
+      "newRequest": "New request",
+      "vacationLimits": "Vacation limits",
+      "vacationLimitsBody": "Vacation pay is unavailable during the first 6 months of work.\nYou cannot take all vacation days in one block.",
+      "sent": "Request sent to manager",
+      "empty": "No requests"
+    },
+    "swap": {
+      "title": "Shift swap request",
+      "yourRequest": "Your swap request",
+      "selectColleague": "Select colleague",
+      "noColleagues": "No available colleagues for this shift",
+      "sendRequest": "Send request",
+      "requestSent": "Request sent to colleague. Waiting for response."
+    },
+    "complaints": {
+      "title": "Complaints",
+      "fileComplaint": "File complaint",
+      "emptyTitle": "No complaints submitted",
+      "emptyBody": "You can file a complaint to a manager higher in the hierarchy.",
+      "recipient": "Recipient",
+      "recipientHint": "Complaints can only be submitted to a higher hierarchy level.",
+      "complaintText": "Complaint text",
+      "placeholder": "Describe the situation in detail...",
+      "charCount": "{{count}} / minimum 10 characters",
+      "submitted": "Complaint submitted",
+      "recipientMeta": "Recipient: {{name}} · {{level}}",
+      "managerResponse": "Manager response:",
+      "managerLevel": {
+        "manager": "Manager",
+        "senior_manager": "Senior manager",
+        "director": "Director"
+      },
+      "status": {
+        "submitted": "Submitted",
+        "reviewing": "Under review",
+        "resolved": "Resolved",
+        "rejected": "Rejected"
+      },
+      "noRecipients": "There is no manager to send a complaint to yet."
+    },
+    "swapReview": {
+      "title": "Swap request from {{name}}",
+      "requesterShift": "Their shift (requested)",
+      "yourShift": "Your shift",
+      "note": "Note",
+      "managerApprovalRequired": "After you accept, a manager must give final approval for the swap.",
+      "acceptSwap": "Accept swap",
+      "decline": "Decline",
+      "acceptedSnack": "Accepted. Waiting for manager approval.",
+      "declinedSnack": "Request declined. {{name}} was notified.",
+      "titleOutgoing": "Your swap request to {{name}}",
+      "cancelRequest": "Withdraw request",
+      "cancelledSnack": "Swap request withdrawn.",
+      "status": {
+        "pending_colleague": "Waiting for colleague",
+        "pending_manager": "Waiting for manager",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "declined": "Declined",
+        "expired": "Expired",
+        "cancelled": "Withdrawn"
+      }
+    },
+    "schedule": {
+      "title": "My schedule",
+      "timeOff": "Time off",
+      "confirmBannerTitle": "Availability for {{range}}",
+      "confirmBannerBody": "Choose the shifts you can work next week.",
+      "filter": {
+        "current": "This week",
+        "next": "Next",
+        "past": "History"
+      },
+      "emptyTitle": "Schedule has not been published yet",
+      "emptyBody": "Your manager has not published shifts for this period.",
+      "auto": "Auto",
+      "swap": "Swap",
+      "preferencesTitle": "Preferences for {{range}}",
+      "preferencesBody": "Mark the days you want to work.",
+      "preferencesPrompt": "Select the days when you are available to work:",
+      "submitPreferences": "Submit",
+      "noteOptional": "Note (optional)",
+      "preferencesSent": "Preferences sent to manager"
+    },
+    "availability": {
+      "sentToManager": "Availability sent to manager",
+      "changesSaved": "Changes saved",
+      "submitted": "Availability submitted",
+      "editMode": "Edit mode",
+      "selectedCount": "{{count}} of {{max}} shifts selected",
+      "legendTitle": "Cell status:",
+      "status": {
+        "neutral": "Available (not selected)",
+        "confirmed": "Selected",
+        "occupied": "Already scheduled or on leave"
+      },
+      "tapHint": "Tap a cell to select or clear it.",
+      "toggleInstruction": "Available -> Selected -> Available",
+      "submit": "Submit ({{count}}/{{max}} shifts)",
+      "saveChanges": "Save changes",
+      "maxSelected": "Maximum {{max}} shifts selected",
+      "slotLabel": "Shift {{number}}"
+    },
+    "briefings": {
+      "title": "Briefings",
+      "pendingCount": "{{count}} pending",
+      "briefingsTab": "Briefings",
+      "invitationsTab": "Invitations",
+      "backToList": "Back to list",
+      "trainingVideo": "Training video",
+      "tapToWatch": "Tap to watch",
+      "gpsDisclosure": "The time of your acknowledgment and, if location access is allowed, your location are recorded as compliance evidence.",
+      "acknowledge": "Acknowledge briefing",
+      "acknowledged": "Acknowledgement confirmed",
+      "completed": "Completed",
+      "notStarted": "Not started",
+      "video": "Video",
+      "openBriefingHint": "Opens this briefing for acknowledgement.",
+      "onboarding": {
+        "title": "ONBOARDING FLOW",
+        "description": "Complete all steps to finish company onboarding.",
+        "complete": "Complete",
+        "completeUnavailable": "This step unlocks after document upload is available.",
+        "contractInfo": "After the manager reviews your documents, you will receive the completed contract directly in the app.",
+        "step1": {
+          "label": "Invitation received",
+          "detail": "SMS/WhatsApp from manager"
+        },
+        "step2": {
+          "label": "Personal details completed",
+          "detail": "Full name, address, contacts"
+        },
+        "step3": {
+          "label": "Upload documents",
+          "detail": "Passport and other documents"
+        },
+        "step4": {
+          "label": "Details sent for review",
+          "detail": "Wait for confirmation"
+        },
+        "step5": {
+          "label": "Receive contract",
+          "detail": "The completed contract will arrive in the app"
+        }
+      },
+      "empty": "No briefings assigned to you.",
+      "expired": "Expired",
+      "expiredBody": "This briefing has expired and can no longer be acknowledged.",
+      "dueBy": "Due {{date}}",
+      "completedOn": "Completed {{date}}",
+      "checklist": "CONFIRM EACH ITEM",
+      "consent": "I have read and understood this briefing."
+    },
+    "points": {
+      "rewardReached": "REWARD REACHED",
+      "rewardProgress": "REWARD PROGRESS",
+      "periodSummary": "{{from}} - {{to}} · {{months}} mo.",
+      "remainingToReward": "{{count}} points until reward · 1 point for each shift",
+      "pointsForPeriod": "POINTS FOR PERIOD",
+      "noPoints": "No points",
+      "auto": "auto",
+      "myPenalties": "MY PENALTIES",
+      "filter": {
+        "current": "This month",
+        "last": "Last month",
+        "custom": "Period"
+      },
+      "penaltyCount": "{{count}} penalties",
+      "noPenalties": "No penalties for the selected period",
+      "choosePeriod": "Choose period",
+      "fromDate": "From (YYYY-MM-DD)",
+      "toDate": "To (YYYY-MM-DD)",
+      "apply": "Apply",
+      "autoShiftComment": "Auto: shift attendance · {{role}}"
+    },
+    "home": {
+      "greeting": {
+        "morning": "Good morning",
+        "afternoon": "Good afternoon",
+        "evening": "Good evening"
+      },
+      "currentShift": "CURRENT SHIFT",
+      "role": "Role",
+      "todayShift": "Shift today",
+      "coverage": "{{count}} employees",
+      "startShift": "Start shift",
+      "startShiftUnavailable": "Clock-in is accepted from 12 hours before the shift starts.",
+      "noShiftToday": "No shifts today",
+      "earningsForPeriod": "EARNINGS FOR PERIOD",
+      "forecast": "Forecast",
+      "pointsAndPenalties": "MY POINTS AND PENALTIES",
+      "pointsThreshold": "{{months}} mo. · threshold {{threshold}} pts.",
+      "penaltyCountShort": "{{count}} pen.",
+      "allGoalsReached": "All goals reached!",
+      "pointsRemaining": "{{count}} points remaining · tap for details",
+      "pendingBriefings": "{{count}} briefings pending",
+      "tapToComplete": "Tap to complete",
+      "swapRequestFrom": "Swap request from {{name}}",
+      "tapToView": "Tap to view",
+      "pendingTimeOffTitle": "Time off {{start}}-{{end}}: Pending",
+      "pendingManagerApproval": "Waiting for manager approval",
+      "clockedIn": "Clock-in recorded",
+      "nextShiftAt": "Next: {{date}}, {{time}}",
+      "noUpcomingShift": "No upcoming shifts are scheduled.",
+      "onTimeOff": "You have approved time off on this day.",
+      "onboardingTitle": "Finish your profile",
+      "onboardingBody": "Add your contact details and IBAN and accept the payout terms so you can be scheduled and paid.",
+      "startShiftHint": "Records your clock-in now.",
+      "unreadNotifications": "Notifications, {{count}} unread"
+    }
+  },
+  "manager": {
+    "cashRequest": {
+      "sent": "Request sent to owner",
+      "newRequest": "New request",
+      "amountLabel": "Amount (₾)",
+      "commentLabel": "Comment / purpose",
+      "submit": "Send request",
+      "history": "REQUEST HISTORY",
+      "emptyHistory": "Request history is empty",
+      "status": {
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "pending": "Pending"
+      }
+    },
+    "approvals": {
+      "title": "Approval queue",
+      "emptyTitle": "All clear!",
+      "emptyBody": "No approvals pending",
+      "approvedSnack": "Approved",
+      "rejectedSnack": "Rejected. Employee was notified.",
+      "approve": "Approve",
+      "reject": "Reject",
+      "approveDialogTitle": "Approve timesheet",
+      "rejectDialogTitle": "Reject timesheet",
+      "optionalNote": "Note (optional)",
+      "requiredReason": "Reason (required)",
+      "swaps": "SHIFT SWAPS",
+      "approveSwap": "Approve swap",
+      "rejectSwap": "Reject swap",
+      "swapApproved": "Swap approved. Both shifts were reassigned.",
+      "swapRejected": "Swap rejected."
+    },
+    "timeOff": {
+      "title": "Time-off request",
+      "allReviewed": "All requests reviewed",
+      "approvedSnack": "{{type}} request approved",
+      "rejectedSnack": "Request rejected. Employee was notified.",
+      "pendingCount": "{{count}} pending",
+      "requestedAt": "Requested: {{date}}",
+      "requestDetails": "REQUEST DETAILS",
+      "daysCount": "{{count}} days",
+      "note": "NOTE",
+      "rejectDialogTitle": "Reject request",
+      "coverageDay": "{{date}}: {{scheduled}} of {{required}} staff would remain scheduled."
+    },
+    "lateArrivals": {
+      "title": "Late arrivals",
+      "emptyTitle": "Everyone is on time!",
+      "emptyBody": "There are no late arrivals right now.",
+      "notedSnack": "Marked as noted",
+      "scheduled": "Scheduled",
+      "status": "Status",
+      "call": "Call",
+      "mark": "Mark",
+      "statusValue": {
+        "not_registered": "Not checked in",
+        "late_clock_in": "Clocked in at {{time}}"
+      },
+      "cannotOpen": "Could not open the app for this action.",
+      "noPhone": "No phone number on file."
+    },
+    "home": {
+      "title": "Manager dashboard",
+      "staffNow": "STAFF NOW",
+      "onShift": "On shift",
+      "scheduled": "Scheduled",
+      "late": "Late",
+      "lateCount": "{{count}} late arrival",
+      "tapToView": "Tap to view",
+      "pendingApprovals": "Pending approvals",
+      "timesheetsToReview": "{{count}} timesheets to review",
+      "timeOffRequests": "Time-off requests",
+      "requestsPending": "{{count}} requests pending",
+      "cashRequest": "Cash request",
+      "cashRequestBody": "Request cash from the owner",
+      "todayShifts": "TODAY'S SHIFTS",
+      "allLocations": "All locations",
+      "cashPending": "Pending requests: {{count}}",
+      "noLocations": "You are not assigned to a location yet. Ask the owner to assign you.",
+      "noShiftsToday": "No shifts today"
+    },
+    "timesheet": {
+      "approvedSnack": "Timesheet approved",
+      "rejectedSnack": "Timesheet rejected",
+      "shiftData": "SHIFT DATA",
+      "scheduled": "Scheduled",
+      "earningsImpact": "EARNINGS IMPACT",
+      "earningsFormula": "{{hours}}h × ₾{{rate}}/h",
+      "flagReason": "FLAG REASON",
+      "confirmOvertimeBeforeApproval": "Confirm overtime ({{count}} min) before approval.",
+      "confirmOvertime": "Confirm overtime",
+      "editHours": "Edit hours",
+      "flagDescription": {
+        "auto_clock_in": "Auto clock-in - the system recorded clock-in time automatically",
+        "manual_entry": "Manual entry - time was entered manually",
+        "overtime": "Overtime: {{count}} min",
+        "late_edit": "Late edit",
+        "correction": "Correction request from employee"
+      },
+      "decisionNote": "DECISION NOTE",
+      "editHint": "A clock-out at or before the clock-in counts as the next day. The employee is notified.",
+      "editedSnack": "Hours updated",
+      "noTimesheet": "No timesheet yet: the employee has not clocked in.",
+      "notPending": "This timesheet is not waiting for a decision.",
+      "source": {
+        "geofence": "Geofence",
+        "manual": "Manual",
+        "correction": "Correction request",
+        "manager": "Edited by manager"
+      }
+    },
+    "employees": {
+      "title": "Employees",
+      "managers": "Managers",
+      "add": "Add",
+      "filter": {
+        "today": "Today",
+        "week": "Next 7 days",
+        "all": "Recent"
+      },
+      "noShift": "No shift",
+      "addEmployee": "Add employee",
+      "requestAddEmployee": "Request employee addition",
+      "ownerInviteHint": "The employee will receive an invitation immediately.",
+      "managerInviteHint": "The request will go to the owner. After approval, the employee will receive an invitation.",
+      "emailAddress": "Email address",
+      "phoneNumber": "Phone number",
+      "commentOptional": "Comment (optional)",
+      "addRequestSent": "Add request sent to owner",
+      "candidateName": "Full name",
+      "createInvitation": "Create and share",
+      "empty": "No employees yet",
+      "invitationCreated": "Invitation created. Share the link with the employee.",
+      "inviteMessage": "You are invited to join {{organization}} on EasyWork: {{url}}",
+      "location": "Location",
+      "onboarding": "Profile incomplete",
+      "shareFailed": "Could not open sharing. Invitation link: {{url}}",
+      "hourlyRate": "Hourly rate, ₾",
+      "hourlyRateInvalid": "Enter the hourly rate in GEL, e.g. 12.50",
+      "payType": "Pay type",
+      "payTypes": {
+        "hourly": "Hourly",
+        "fixed": "Fixed salary"
+      },
+      "monthlySalary": "Monthly salary (₾)",
+      "monthlySalaryHint": "Prorated by days for each pay period.",
+      "monthlySalaryInvalid": "Enter a monthly salary above 0 and up to 1,000,000.",
+      "termsNotAccepted": "Terms not accepted"
+    },
+    "employeeDetail": {
+      "toReward": "TO REWARD",
+      "monthCount": "{{count}} mo.",
+      "shifts": "Shifts",
+      "approved": "approved",
+      "assignPenalty": "Assign penalty",
+      "addPoints": "Add points",
+      "dismissEmployee": "Dismiss employee",
+      "dismissRequest": "Dismissal request",
+      "pointsTab": "Points ({{count}})",
+      "periodSettings": "Period settings",
+      "reportingPeriod": "Reporting period",
+      "pointsPerMonth": "Target points per month",
+      "thresholdPreview": "Threshold: {{count}} points for the period",
+      "penaltyAmount": "Penalty amount (₾)",
+      "reasonComment": "Reason / comment",
+      "assign": "Assign",
+      "pointsOnlyAdd": "Points can only be added. Minimum: 1 point.",
+      "pointsCount": "Point count",
+      "add": "Add",
+      "ownerDismissHint": "The employee will be dismissed immediately.",
+      "managerDismissHint": "The request will go to the owner. The employee will be dismissed after approval.",
+      "reasonOptional": "Reason (optional)",
+      "dismiss": "Dismiss",
+      "sendRequest": "Send request",
+      "penaltyAssigned": "Penalty ₾{{amount}} assigned",
+      "pointsAdded": "+{{count}} points added",
+      "dismissedSnack": "Employee dismissed",
+      "dismissRequestSent": "Dismissal request sent to owner",
+      "inactive": "Dismissed",
+      "penaltiesLabel": "Penalties",
+      "policySaved": "Reward settings saved",
+      "policyScope": "Applies to every employee of the organization.",
+      "onboardingMissing": "Onboarding, cannot be scheduled yet. Missing: {{items}}",
+      "gap": {
+        "iban": "IBAN",
+        "terms": "payout terms",
+        "profile": "profile details"
+      }
+    }
+  },
+  "owner": {
+    "finance": {
+      "revenue": "Revenue",
+      "expenses": "Expenses",
+      "labor": "Labor",
+      "profit": "Profit"
+    },
+    "home": {
+      "title": "Owner dashboard",
+      "laborShare": "LABOR SHARE",
+      "locations": "LOCATIONS",
+      "laborPercent": "{{percent}}% labor",
+      "pendingBriefings": "{{count}} briefings incomplete",
+      "tapToView": "Tap to view",
+      "briefingsComplete": "All briefings completed",
+      "payrollBody": "{{amount}} net · {{count}} employees",
+      "payrollFlagged": "Records needing attention: {{count}}",
+      "payrollTitle": "Pay period {{from}} – {{to}}",
+      "pendingApprovalsAll": "Waiting for your decision: {{count}}",
+      "pendingApprovalsBody": "Timesheets {{timesheets}} · staff requests {{requests}} · cash {{cash}}",
+      "revenueSubtitleMonth": "of revenue · {{month}}",
+      "subtitleOrg": "{{organization}} · All locations"
+    },
+    "payroll": {
+      "title": "Payroll summary",
+      "status": {
+        "open": "Open",
+        "closed": "Closed",
+        "paid": "Paid"
+      },
+      "period": "PERIOD",
+      "hoursRate": "{{hours}}h · ₾{{rate}}/h",
+      "noIban": "No IBAN",
+      "grossAmount": "gross: ₾{{amount}}",
+      "totalGross": "Total gross",
+      "netPayable": "Net payable",
+      "exportCsv": "Export CSV",
+      "breakdown": "BREAKDOWN",
+      "bonuses": "Bonuses",
+      "penalties": "Penalties",
+      "advances": "Advances",
+      "tips": "Tips",
+      "approvedShifts": "APPROVED SHIFTS ({{count}})",
+      "bankDetails": "BANK DETAILS",
+      "ibanMissing": "IBAN missing",
+      "adjustments": "Adjustments",
+      "advance": "Advance",
+      "advanceHint": "Deducted from this period's pay. An owner's advance is approved at once.",
+      "advanceRecorded": "Advance ₾{{amount}} recorded",
+      "advanceRequested": "Advance sent for approval",
+      "attention": "Flagged: {{flagged}} · waiting for timesheet approval: {{pending}}",
+      "bankPayoutNote": "Payout via bank: export the CSV and upload it to your bank.",
+      "closePeriod": "Close period",
+      "closedBy": "Closed by {{name}}",
+      "closedSnack": "Period closed · ₾{{amount}} to pay",
+      "confirmCloseBody": "Closing freezes the records and opens the next period. Then export the CSV for the bank payout.",
+      "confirmCloseTitle": "Close pay period",
+      "daysLeft": "Days left: {{count}}",
+      "empty": "No payroll records for this period",
+      "missingIbanCount": "Employees without IBAN: {{count}}. They cannot be paid until they add one.",
+      "moneyItems": "ADVANCES, ADJUSTMENTS AND TIPS",
+      "notClosable": "The period cannot be closed yet:",
+      "payableEmployeesCount": "Employees: {{count}}",
+      "recordAdvance": "Record advance",
+      "shareFailed": "Could not open the share sheet.",
+      "recordStatus": {
+        "draft": "No activity",
+        "pending": "Timesheets pending",
+        "flagged": "Needs attention",
+        "approved": "Approved",
+        "paid": "Paid"
+      },
+      "flag": {
+        "overtime": "unacknowledged overtime",
+        "no_iban": "no IBAN",
+        "onboarding_incomplete": "profile incomplete"
+      },
+      "closureReason": {
+        "flagged_records": "Records needing attention: {{count}}",
+        "pending_timesheets": "Timesheets waiting for approval: {{count}}",
+        "missing_iban": "Employees who worked without an IBAN: {{count}}",
+        "other": "Other blockers: {{count}}"
+      },
+      "adjustmentType": {
+        "bonus": "Bonus",
+        "deduction": "Deduction",
+        "fine": "Fine",
+        "penalty": "Penalty"
+      },
+      "closedAutomatically": "Closed automatically",
+      "hoursSalary": "{{hours}}h · fixed ₾{{salary}}/month",
+      "salaryRow": "Fixed salary (₾{{salary}}/month)"
+    },
+    "location": {
+      "profitLoss": "PROFIT AND LOSS",
+      "margin": "Margin: {{percent}}%",
+      "financialReport": "FINANCIAL REPORT",
+      "totalExpenses": "Expenses (total)",
+      "recommendedRange": "Recommended range: 25-35% for HoReCa",
+      "managerLine": "Manager: {{name}}",
+      "noRevenue": "No revenue recorded this month",
+      "periodLine": "{{from}} – {{to}}",
+      "staffCount": "Staff: {{count}}",
+      "revenueCategory": {
+        "food_sales": "Food sales",
+        "drink_sales": "Drink sales",
+        "delivery": "Delivery",
+        "banquet": "Banquets",
+        "other": "Other revenue"
+      },
+      "expenseCategory": {
+        "products": "Products",
+        "alcohol": "Alcohol",
+        "rent": "Rent",
+        "utilities": "Utilities",
+        "equipment": "Equipment",
+        "marketing": "Marketing",
+        "other": "Other expenses"
+      }
+    },
+    "briefings": {
+      "overallCompletion": "OVERALL COMPLETION",
+      "exportCsv": "Export CSV",
+      "exportCsvHint": "Exports the briefing completion summary.",
+      "completedEmployees": "{{completed}} of {{assigned}} employees completed",
+      "assigned": "Assigned",
+      "completed": "Completed",
+      "incomplete": "Incomplete",
+      "percentComplete": "{{percent}}% complete",
+      "overdueCount": "{{count}} overdue",
+      "dueDate": "Due {{date}}",
+      "empty": "No published briefings",
+      "expired": "Expired",
+      "hideEmployees": "Hide employees",
+      "showEmployees": "Show employees"
+    },
+    "managerAssignment": {
+      "hint": "Tap a location to change the responsible manager.",
+      "managers": "MANAGERS",
+      "unassigned": "Unassigned",
+      "noLocations": "No locations",
+      "assignManager": "Assign manager",
+      "assignedSnack": "{{manager}} assigned to {{location}}",
+      "clearedSnack": "{{location}} has no manager now",
+      "noManagers": "No managers yet. Invite one from Employees."
+    },
+    "approvals": {
+      "tab": {
+        "timesheets": "Timesheets",
+        "requests": "Requests",
+        "cash": "Advances"
+      },
+      "requestApproved": "Request approved",
+      "requestRejected": "Request rejected",
+      "cashApproved": "Advance approved",
+      "cashRejected": "Advance rejected",
+      "noNewRequests": "No new requests",
+      "noCashRequests": "No advance requests",
+      "dismissal": "Dismissal",
+      "hire": "Hire",
+      "fromManager": "From: {{name}}",
+      "employeeName": "Employee: {{name}}",
+      "accept": "Accept",
+      "rejectRequest": "Reject request",
+      "rejectCash": "Reject advance"
+    }
+  },
+  "errors": {
+    "generic": "Something went wrong. Try again.",
+    "network": "No connection to the server. Check your internet and try again.",
+    "contract": "The server sent an unexpected response. Update the app or try later.",
+    "session": "Your session has ended. Please sign in again.",
+    "forbidden": "You do not have access to this.",
+    "notFound": "This item is no longer available.",
+    "validation": "Check the highlighted fields.",
+    "conflict": "This was changed in the meantime. Refresh and try again.",
+    "rateLimited": "Too many attempts. Wait a moment and try again.",
+    "codes": {
+      "invalid_credentials": "Email or password is incorrect.",
+      "account_exists": "An account with these details already exists.",
+      "provider_not_configured": "This sign-in method is not set up on the server yet.",
+      "already_responded": "You have already answered this shift.",
+      "not_clocked_in": "Clock in first.",
+      "already_clocked_in": "You are already clocked in.",
+      "already_clocked_out": "Your clock-out is already recorded.",
+      "timesheet_closed": "This shift is already completed.",
+      "outside_shift_window": "Clock-in is accepted from 12 hours before the shift until 12 hours after it ends.",
+      "submission_window_closed": "The clock-out confirmation window has closed.",
+      "timesheet_already_submitted": "This timesheet was already submitted.",
+      "clock_out_before_clock_in": "Clock-out must be after clock-in.",
+      "nothing_to_restore": "There is no auto-applied geofence record to restore.",
+      "correction_window_closed": "The self-correction window has closed. Request a manager correction.",
+      "timesheet_not_pending": "This timesheet was already decided.",
+      "slot_occupied": "This slot is already taken.",
+      "employee_without_location": "You are not assigned to a location yet.",
+      "already_decided": "This request was already decided.",
+      "shift_not_swappable": "Past or worked shifts cannot be swapped.",
+      "swap_not_eligible": "Choose a colleague’s shift at your location on the same day.",
+      "swap_already_pending": "One of these shifts already has a pending swap.",
+      "swap_expired": "This swap request has expired.",
+      "swap_not_pending": "This swap request is no longer waiting for this step.",
+      "briefing_not_active": "This briefing is no longer open.",
+      "checklist_incomplete": "Confirm every checklist item.",
+      "recipient_not_allowed": "Choose your manager or a senior manager.",
+      "already_member": "You are already a member of this organization.",
+      "invitation_not_found": "This invitation link is not valid.",
+      "invitation_expired": "This invitation has expired.",
+      "invitation_revoked": "This invitation was revoked.",
+      "invitation_accepted": "This invitation was already accepted.",
+      "invitation_declined": "This invitation was already declined.",
+      "plan_limit_reached": "The organization has reached its plan limit. Ask the owner to upgrade.",
+      "idempotency_key_reused": "This request changed while being retried. Try again.",
+      "period_not_closable": "The pay period has unresolved items.",
+      "period_closed": "The pay period for this date is closed.",
+      "period_already_closed": "This pay period is already closed.",
+      "period_not_started": "A pay period cannot be closed before it starts.",
+      "overtime_not_acknowledged": "Confirm the overtime before approving.",
+      "advance_not_pending": "This advance was already decided.",
+      "cash_request_not_pending": "This cash request was already decided.",
+      "invalid_manager": "Choose an active manager.",
+      "last_owner": "The last owner cannot be removed.",
+      "already_inactive": "This person was already dismissed.",
+      "swap_stale": "One of the shifts changed since the request was made.",
+      "rate_limited": "Too many attempts. Wait a moment and try again.",
+      "session_expired": "Your session expired. Please sign in again.",
+      "organization_suspended": "This organization is suspended. Contact your employer or EasyWork support.",
+      "employee_onboarding_incomplete": "This employee has not finished onboarding (profile, IBAN or payout terms), so they cannot be scheduled yet."
+    },
+    "rateLimitedFor": "Too many attempts. Try again in {{minutes}} min."
+  },
+  "workspace": {
+    "noMembershipBody": "Open the invitation link your manager sent you, or apply as an employer.",
+    "openInvitation": "Open saved invitation",
+    "completeProfile": "Complete employee profile",
+    "applyAsEmployer": "Apply as an employer",
+    "refresh": "Check again",
+    "suspendedTitle": "Organization suspended",
+    "suspendedBody": "{{organization}} is suspended by EasyWork, so its schedule and pay are not available. Contact your employer or EasyWork support.",
+    "suspendedBadge": "Suspended",
+    "applyAgain": "Apply again"
+  },
+  "geofence": {
+    "arrivalTitle": "You've arrived at {{location}}",
+    "arrivalBody": "Start your shift? If you do nothing, it starts automatically in 10 minutes from your arrival time.",
+    "startShift": "Start shift",
+    "autoStartedTitle": "Shift started at {{location}}",
+    "autoStartedBody": "Your arrival time was recorded as the start of your shift.",
+    "departureTitle": "You've left {{location}}",
+    "departureBody": "Confirm your hours within 2 hours. Otherwise they are applied automatically, minus the break buffer, and sent to your manager for review.",
+    "arrivalRecorded": "Arrival recorded at {{time}}. Start your shift to confirm it.",
+    "onBody": "Automatic clock-in is on: your arrival and departure are recorded at your workplace.",
+    "askTitle": "Turn on automatic clock-in",
+    "askBody": "Allow location access \"all the time\" so your arrival and departure are recorded even when the app is closed. Location is used only around your shifts.",
+    "allowLocation": "Allow location",
+    "blockedTitle": "Location access is off",
+    "blockedBody": "Your arrival is not detected. Clock in and out with the buttons: the shift is then recorded as a manual entry and reviewed by your manager.",
+    "openSettings": "Open settings",
+    "servicesOffTitle": "Location services are off",
+    "servicesOffBody": "Turn on location services so your arrival is detected. Until then, the shift is recorded as a manual entry.",
+    "openLocationSettings": "Turn on location"
+  },
+  "pushSetup": {
+    "channelName": "EasyWork notifications"
+  },
+  "payoutTerms": {
+    "title": "Payout terms",
+    "points": {
+      "period": "You are paid for each pay period after it closes.",
+      "amount": "Your pay is your hourly rate × your approved hours, or a fixed monthly salary prorated by the days of the period.",
+      "iban": "The money is transferred to the IBAN you entered.",
+      "deductions": "Approved advances, fines and deductions are subtracted from the payout."
+    },
+    "consent": "I have read and accept the payout terms",
+    "consentHint": "Required before your employer can schedule and pay you.",
+    "required": "Accept the payout terms to continue.",
+    "accepted": "Payout terms accepted.",
+    "reenterIban": "To accept the payout terms, enter your IBAN again (it is only shown masked).",
+    "enterIban": "Enter your IBAN and accept the payout terms to finish onboarding.",
+    "acceptAndSave": "Accept terms and save IBAN",
+    "promptTitle": "Accept the payout terms",
+    "promptBody": "Your employer can schedule and pay you once you accept the payout terms.",
+    "review": "Review terms",
+    "summary": "Paid after the pay period closes, to your IBAN. Approved advances, fines and deductions are subtracted."
+  },
+  "employerApplication": {
+    "status": {
+      "submitted": "Under review",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "body": {
+      "submitted": "Submitted on {{date}}. EasyWork will review it and contact you.",
+      "approved": "Approved on {{date}}. Tap \"Check again\" to open your organization.",
+      "rejected": "Rejected on {{date}}. You can correct the details and apply again."
+    },
+    "reason": "Reason: {{reason}}"
+  },
+  "laborAlerts": {
+    "title": "Labour Code notices",
+    "weekly_hours_exceeded": "Week of {{date}}: {{hours}} h worked (limit {{limit}} h)",
+    "short_rest": "{{date}}: only {{hours}} h of rest before the shift (minimum {{limit}} h)",
+    "note": "For information only; they do not change your pay."
+  }
+}

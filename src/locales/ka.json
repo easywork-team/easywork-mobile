@@ -1,0 +1,1411 @@
+{
+  "paymentDetails": {
+    "replace": "IBAN-ის შეცვლა",
+    "saved": "გადახდის მონაცემები შენახულია.",
+    "current": "შენახული IBAN: {{value}}",
+    "none": "IBAN ჯერ არ არის შენახული."
+  },
+  "accountPreferences": {
+    "logoutTitle": "გასვლა?",
+    "logoutMessage": "ამ მოწყობილობაზე ხელახლა შესვლა დაგჭირდებათ."
+  },
+  "selfProfile": {
+    "saved": "ცვლილებები შენახულია.",
+    "idOnFile": "შენახულია: {{value}}. შესანარჩუნებლად დატოვეთ ცარიელი."
+  },
+  "tenantRecords": {
+    "chooseOrganization": "აირჩიეთ ორგანიზაცია",
+    "noMembership": "აქტიური ორგანიზაციის წევრობა არ გაქვთ."
+  },
+  "nativeAuth": {
+    "loginCaption": "ელფოსტა ან ტელეფონი და პაროლი",
+    "registerCaption": "ელფოსტა და პაროლი (მინიმუმ 8 სიმბოლო)",
+    "invitationStorageError": "შენახული მოწვევის დაცული საცავიდან წაშლა ვერ მოხერხდა.",
+    "invitationHandoffError": "მოწვევის ბმული დაცულად ვერ შეინახა. გაგრძელებამდე ხელახლა გახსენით ბმული.",
+    "requestError": "მოთხოვნა ვერ შესრულდა. შეამოწმეთ კავშირი და სცადეთ თავიდან.",
+    "restoreError": "სესიის აღდგენა ვერ მოხერხდა. გთხოვთ, ხელახლა შეხვიდეთ.",
+    "identifier": "ელფოსტა ან ტელეფონი",
+    "password": "პაროლი",
+    "loginError": "ელფოსტა ან პაროლი არასწორია.",
+    "notConfigured": "ამ ვერსიისთვის სერვისი არ არის გამართული. სთხოვეთ ადმინისტრატორს გამართული აპის ვერსია და გახსენით ის.",
+    "logout": "გასვლა",
+    "logoutError": "ამ მოწყობილობაზე გამოხვედით, მაგრამ სერვერმა გასვლა ვერ დაადასტურა."
+  },
+  "common": {
+    "appName": "EasyWork",
+    "cancel": "გაუქმება",
+    "save": "შენახვა",
+    "submit": "გაგზავნა",
+    "back": "უკან",
+    "notProvided": "მითითებული არ არის",
+    "hour": "სთ",
+    "currency": "₾",
+    "email": "ელფოსტა",
+    "phone": "ტელეფონი",
+    "new": "ახალი",
+    "durationHoursMinutes": "{{hours}}სთ {{minutes}}წთ",
+    "durationHours": "{{count}}სთ",
+    "minutesValue": "{{sign}}{{count}} წთ",
+    "durationHoursDecimal": "{{count}}სთ",
+    "open": "გახსნა",
+    "edit": "რედაქტირება",
+    "close": "დახურვა",
+    "retry": "ხელახლა ცდა",
+    "month": "თვე"
+  },
+  "language": {
+    "label": "ენა",
+    "english": "ინგლისური",
+    "georgian": "ქართული",
+    "selectorHint": "ცვლილება მაშინვე აისახება და ამ მოწყობილობაზე შეინახება.",
+    "russian": "Русский"
+  },
+  "auth": {
+    "loginSubtitle": "შედით ცვლების, დამტკიცებების, ხელფასებისა და გუნდის მოწვევების სამართავად.",
+    "loginTitle": "შესვლა",
+    "continueGoogle": "Google-ით გაგრძელება",
+    "continueApple": "Apple-ით გაგრძელება",
+    "cancelledLogin": "შესვლა გაუქმდა. ანგარიში არ შეცვლილა.",
+    "newToEasyWork": "ახალი ხართ EasyWork-ში?",
+    "createAccount": "ანგარიშის შექმნა",
+    "registerTitle": "EasyWork ანგარიშის შექმნა",
+    "registerSubtitle": "შექმენით ანგარიში ცვლების მისაღებად ან დამსაქმებლად განაცხადის შესატანად.",
+    "signUp": "რეგისტრაცია",
+    "cancelledSignup": "რეგისტრაცია გაუქმდა.",
+    "alreadyHaveAccount": "უკვე გაქვთ ანგარიში?",
+    "logIn": "შესვლა",
+    "accountType": "ანგარიშის ტიპი",
+    "employeeOnboarding": "თანამშრომლის ონბორდინგი",
+    "companyApplication": "კომპანიის განაცხადი",
+    "review": "გადახედვა",
+    "invitation": "მოწვევა",
+    "loading": "იტვირთება",
+    "or": "ან",
+    "accountExists": "ამ ელფოსტით ანგარიში უკვე არსებობს. შედით სისტემაში.",
+    "passwordTooShort": "გამოიყენეთ მინიმუმ {{count}} სიმბოლო.",
+    "socialUnavailable": "Google-ით და Apple-ით შესვლა ამ ვერსიაში ჯერ მიუწვდომელია. გამოიყენეთ ელფოსტა და პაროლი."
+  },
+  "navigation": {
+    "home": "მთავარი",
+    "schedule": "გრაფიკი",
+    "earnings": "შემოსავალი",
+    "briefings": "ინსტრუქტაჟები",
+    "profile": "პროფილი",
+    "approvals": "დამტკიცებები",
+    "employees": "თანამშრომლები",
+    "timeOff": "დასვენება",
+    "payroll": "ხელფასები",
+    "shiftDetail": "ცვლის დეტალები",
+    "clockOutConfirmation": "გასვლის დადასტურება",
+    "selfCorrection": "კორექტირება",
+    "swapRequest": "ცვლის გაცვლის მოთხოვნა",
+    "timeOffRequest": "დასვენების მოთხოვნა",
+    "timeOffHistory": "დასვენების ისტორია",
+    "notifications": "შეტყობინებები",
+    "lateArrivals": "დაგვიანებები",
+    "timesheetDetail": "ტაბელის დეტალები",
+    "locationDetail": "ლოკაციის დეტალები",
+    "payrollSummary": "ხელფასების შეჯამება",
+    "editRequest": "კორექტირების მოთხოვნა",
+    "employeePayrollDetail": "გადახდის დეტალები",
+    "complaints": "საჩივრები",
+    "requests": "მოთხოვნები",
+    "confirmShiftAvailability": "ცვლის დადასტურება",
+    "employeePenalties": "ქულები და ჯარიმები",
+    "employee": "თანამშრომელი",
+    "cashRequest": "თანხის მოთხოვნა",
+    "managerAssignment": "მენეჯერების მინიჭება"
+  },
+  "settings": {
+    "settings": "პარამეტრები",
+    "personalData": "პირადი მონაცემები",
+    "contactInfo": "საკონტაქტო ინფორმაცია",
+    "paymentInfo": "გადახდის ინფორმაცია",
+    "actions": "მოქმედებები",
+    "management": "მართვა",
+    "fullName": "სრული სახელი",
+    "residence": "საცხოვრებელი ადგილი",
+    "passportNumber": "პასპორტის ნომერი",
+    "hourlyRate": "საათობრივი განაკვეთი",
+    "complaints": "საჩივრები",
+    "requests": "მოთხოვნები (დასვენება / შვებულება)",
+    "rateHistory": "განაკვეთების ისტორია",
+    "rateHistoryHint": "ხსნის თქვენს ანაზღაურებისა და განაკვეთის დეტალებს.",
+    "notifications": "შეტყობინებები",
+    "userManagement": "მომხმარებლების მართვა",
+    "userManagementHint": "ხსნის მენეჯერების მინიჭებას მფლობელის ადმინისტრირებისთვის.",
+    "logout": "გასვლა",
+    "managerRole": "მენეჯერი",
+    "ownerRole": "მფლობელი",
+    "locationsCount": "{{count}} ლოკაცია",
+    "accountSettings": "ანგარიშის პარამეტრები"
+  },
+  "validation": {
+    "requiredFields": "სავალდებულო ველები",
+    "invalidIban": "IBAN-ის არასწორი ფორმატი. უნდა იწყებოდეს GE-ით და შეიცავდეს 22 სიმბოლოს.",
+    "invalidPhone": "შეიყვანეთ სწორი ტელეფონის ნომერი.",
+    "invitationIbanRequired": "მოწვევის მიღებამდე შეიყვანეთ სწორი ქართული IBAN.",
+    "firstNameRequired": "სახელი სავალდებულოა.",
+    "lastNameRequired": "გვარი სავალდებულოა.",
+    "validEmailRequired": "შეიყვანეთ სწორი ელფოსტის მისამართი.",
+    "validWorkEmailRequired": "შეიყვანეთ სწორი სამუშაო ელფოსტა.",
+    "validPhoneRequired": "შეიყვანეთ სწორი ტელეფონის ნომერი.",
+    "residenceRequired": "საცხოვრებელი მისამართი სავალდებულოა.",
+    "passportRequired": "იდენტიფიკაციის ნომერი სავალდებულოა.",
+    "hourlyRateRequired": "შეიყვანეთ საათობრივი განაკვეთი.",
+    "georgianIbanRequired": "შეიყვანეთ სწორი ქართული IBAN, მაგალითად GE29NB0000000101904917.",
+    "companyNameRequired": "კომპანიის იურიდიული სახელი სავალდებულოა.",
+    "registrationNumberRequired": "რეგისტრაციის ნომერი სავალდებულოა.",
+    "companyAddressRequired": "კომპანიის მისამართი სავალდებულოა.",
+    "countryRequired": "ქვეყანა სავალდებულოა.",
+    "industryRequired": "ინდუსტრია სავალდებულოა.",
+    "fullNameRequired": "შეიყვანეთ სრული სახელი.",
+    "required": "ეს ველი სავალდებულოა.",
+    "invalidDate": "შეიყვანეთ სწორი თარიღი ფორმატით YYYY-MM-DD.",
+    "dateRangeOrder": "დასრულების თარიღი უნდა იყოს დაწყების თარიღის შემდეგ ან იგივე.",
+    "dateTooEarly": "თარიღი დაშვებულზე ადრეა.",
+    "dateTooLate": "თარიღი დაშვებულზე გვიანია.",
+    "invalidTime": "შეიყვანეთ სწორი დრო ფორმატით HH:mm.",
+    "timeRangeOrder": "დასრულების დრო უნდა იყოს დაწყების დროზე გვიანი.",
+    "invalidDuration": "შეიყვანეთ სწორი ხანგრძლივობა.",
+    "durationTooSmall": "ხანგრძლივობა დაშვებულზე მოკლეა.",
+    "durationTooLarge": "ხანგრძლივობა დაშვებულზე გრძელია.",
+    "invalidMoney": "შეიყვანეთ სწორი თანხა მაქსიმუმ 2 ათწილადით.",
+    "moneyTooSmall": "თანხა ნულზე მეტი უნდა იყოს.",
+    "moneyTooLarge": "თანხა დაშვებულზე მეტია.",
+    "integerRequired": "შეიყვანეთ მთელი რიცხვი.",
+    "integerTooSmall": "რიცხვი დაშვებულზე ნაკლებია.",
+    "integerTooLarge": "რიცხვი დაშვებულზე მეტია.",
+    "invalidEmail": "შეიყვანეთ სწორი ელფოსტა.",
+    "notesTooShort": "შეიყვანეთ უფრო დეტალური შენიშვნა.",
+    "notesTooLong": "შენიშვნა ძალიან გრძელია."
+  },
+  "invitation": {
+    "alreadyProcessed": "მოწვევა უკვე დამუშავებულია",
+    "alreadyProcessedBody": "ეს მოწვევა უკვე {{status}}.",
+    "expired": "მოწვევას ვადა გაუვიდა",
+    "revoked": "მოწვევა გაუქმებულია",
+    "invalidLink": "მოწვევის ბმული არასწორია",
+    "requestNewLink": "თუ წვდომა კვლავ გჭირდებათ, სთხოვეთ ორგანიზაციას ახალი მოწვევის ბმულის გამოგზავნა.",
+    "detailsUnavailable": "ამ აპში მოწვევის დეტალები მიუწვდომელია.",
+    "authenticateTitle": "გასაგრძელებლად გაიარეთ ავტორიზაცია",
+    "authenticateBody": "საპასუხოდ შედით ან შექმენით ანგარიში. მოწვევა ამ მოწყობილობაზე შენახული რჩება.",
+    "signupEmployee": "თანამშრომლად რეგისტრაცია",
+    "organization": "ორგანიზაცია",
+    "location": "ლოკაცია",
+    "role": "როლი",
+    "offeredRate": "შეთავაზებული განაკვეთი",
+    "invitedEmail": "მოწვეული ელფოსტა",
+    "paymentAccount": "გადახდის ანგარიში",
+    "paymentBody": "შეიყვანეთ ქართული IBAN, რომელზეც ხელფასი ჩაგერიცხებათ.",
+    "paymentIban": "გადახდის IBAN",
+    "declineSectionTitle": "მოწვევის უარყოფა",
+    "title": "ორგანიზაციის მოწვევა",
+    "toWorkspace": "EasyWork-ზე გადასვლა",
+    "acceptInvitation": "მოწვევის მიღება",
+    "declineInvitation": "მოწვევაზე უარი",
+    "declineComment": "კომენტარი (არასავალდებულო)",
+    "paymentBodySaved": "გამოყენებული იქნება შენახული IBAN {{value}}. შესაცვლელად შეიყვანეთ ახალი.",
+    "status": {
+      "accepted": "მიღებულია",
+      "declined": "უარყოფილია",
+      "expired": "ვადაგასულია",
+      "revoked": "გაუქმებულია",
+      "pending": "მოლოდინშია"
+    },
+    "acceptedTitle": "მოწვევა მიღებულია",
+    "declinedTitle": "მოწვევაზე უარი თქვით",
+    "acceptedBody": "შეუერთდით {{orgName}}-ს. მენეჯერს ახლა შეუძლია ცვლებში ჩაგსვათ.",
+    "declinedBody": "{{orgName}}-ს ეცნობა, რომ უარი თქვით.",
+    "offeredSalary": "შემოთავაზებული თვიური ხელფასი"
+  },
+  "onboarding": {
+    "employeeProfile": "თანამშრომლის პროფილი",
+    "employeeCaption": "დაამატეთ ცვლებისა და გადახდებისთვის საჭირო მონაცემები.",
+    "firstName": "სახელი",
+    "lastName": "გვარი",
+    "phoneNumber": "ტელეფონის ნომერი",
+    "residenceAddress": "საცხოვრებელი მისამართი",
+    "passportId": "პასპორტის ან ID ნომერი",
+    "paymentIban": "გადახდის IBAN",
+    "createEmployeeProfile": "თანამშრომლის პროფილის შექმნა",
+    "companyApplication": "კომპანიის განაცხადი",
+    "companyApplicationCaption": "დამსაქმებლის წვდომა კონტრაქტებისა და გადახდის დაყენებამდე მოწმდება.",
+    "contactPerson": "საკონტაქტო პირი",
+    "company": "კომპანია",
+    "workEmail": "სამუშაო ელფოსტა",
+    "companyLegalName": "კომპანიის იურიდიული სახელი",
+    "registrationNumber": "რეგისტრაციის ან ID ნომერი",
+    "companyAddress": "კომპანიის მისამართი",
+    "country": "ქვეყანა",
+    "industry": "ბიზნესის ტიპი ან ინდუსტრია",
+    "approxEmployees": "თანამშრომლების სავარაუდო რაოდენობა",
+    "additionalInfo": "დამატებითი ინფორმაცია",
+    "reviewApplication": "განაცხადის გადახედვა",
+    "reviewCaption": "გაგზავნამდე შეამოწმეთ კომპანიის მონაცემები.",
+    "address": "მისამართი",
+    "notSpecified": "მითითებული არ არის",
+    "comment": "კომენტარი",
+    "editDetails": "დეტალების შეცვლა",
+    "applicationUnderReview": "განაცხადი განხილვაშია",
+    "applicationReceived": "განაცხადი {{applicationId}} მიღებულია. EasyWork გადაამოწმებს კომპანიის მონაცემებს დამსაქმებლის წვდომის ჩართვამდე.",
+    "nextSteps": "შემდეგი ნაბიჯები",
+    "nextStepsBody": "EasyWork-ის ოპერატორი დაგიკავშირდებათ ხელშეკრულებისა და გადახდების თაობაზე. დამსაქმებლის ინსტრუმენტები ვებზეა.",
+    "continueWeb": "EasyWork ვებზე გაგრძელება",
+    "backToMobileLogin": "აპში დაბრუნება",
+    "roleQuestion": "როგორ გამოიყენებთ EasyWork-ს?",
+    "roleCaption": "შესულია როგორც {{email}}.",
+    "employee": "თანამშრომელი",
+    "employeeRoleBody": "შექმენით თანამშრომლის პროფილი, გადახდის ანგარიში და მობილური ცვლების წვდომა.",
+    "employer": "დამსაქმებელი",
+    "employerRoleBody": "გაგზავნეთ კომპანიის განაცხადი. დამსაქმებლის პროდუქტი ვებზე გრძელდება.",
+    "skipForNow": "მოგვიანებით",
+    "submitApplication": "განაცხადის გაგზავნა"
+  },
+  "notifications": {
+    "nextPage": "შემდეგი",
+    "markAllRead": "ყველას წაკითხულად მონიშვნა",
+    "none": "შეტყობინებები არ არის",
+    "unreadCount": "{{count}} წაუკითხავი",
+    "route": {
+      "unauthorized": "ეს დანიშნულება თქვენი მიმდინარე როლისთვის მიუწვდომელია."
+    },
+    "unreadHint": "მონიშნავს წაკითხულად და გახსნის.",
+    "fallbackTitle": "შეტყობინება",
+    "text": {
+      "invitation": {
+        "accepted": {
+          "title": "მოწვევა მიღებულია",
+          "body": "{{name}} შემოუერთდა გუნდს"
+        },
+        "declined": {
+          "title": "მოწვევა უარყოფილია",
+          "body": "{{name}}-მ უარყო მოწვევა{{commentSuffix}}"
+        }
+      },
+      "staff_request": {
+        "hire": {
+          "title": "დაქირავების მოთხოვნა",
+          "body": "{{requesterName}}: {{subjectName}}"
+        },
+        "dismiss": {
+          "title": "გათავისუფლების მოთხოვნა",
+          "body": "{{requesterName}}: {{subjectName}}"
+        },
+        "approved": {
+          "title": "მოთხოვნა დამტკიცდა",
+          "body": "{{subjectName}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "მოთხოვნა უარყოფილია",
+          "body": "{{subjectName}}{{noteSuffix}}"
+        }
+      },
+      "timesheet": {
+        "approved": {
+          "title": "ტაბელი დამტკიცდა",
+          "body": "{{slot}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "ტაბელი უარყოფილია",
+          "body": "{{slot}}{{noteSuffix}}"
+        },
+        "edited": {
+          "title": "ტაბელი შეიცვალა",
+          "body": "{{day}}: {{clock}}{{noteSuffix}}"
+        },
+        "correction_requested": {
+          "title": "ტაბელის შესწორების მოთხოვნა",
+          "body": "{{employeeName}}, {{day}}: {{clock}}{{noteSuffix}}"
+        }
+      },
+      "swap": {
+        "requested": {
+          "title": "ცვლის გაცვლის მოთხოვნა",
+          "body": "{{requesterName}}: {{slot}} ↔ {{theirTimes}}"
+        },
+        "accepted": {
+          "title": "კოლეგა დაეთანხმა გაცვლას",
+          "body": "{{colleagueName}}: {{day}}"
+        },
+        "declined": {
+          "title": "კოლეგამ უარყო გაცვლა",
+          "body": "{{colleagueName}}: {{day}}"
+        },
+        "awaiting_approval": {
+          "title": "ცვლების გაცვლა გადაწყვეტილებას ელოდება",
+          "body": "{{requesterName}} ↔ {{receiverName}}, {{day}}"
+        },
+        "approved": {
+          "title": "ცვლების გაცვლა დამტკიცდა",
+          "body": "{{requesterName}} ↔ {{receiverName}}, {{day}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "ცვლების გაცვლა უარყოფილია",
+          "body": "{{requesterName}} ↔ {{receiverName}}, {{day}}{{noteSuffix}}"
+        }
+      },
+      "time_off": {
+        "requested": {
+          "title": "დასვენების მოთხოვნა",
+          "body": "{{employeeName}}: {{range}}"
+        },
+        "approved": {
+          "title": "დასვენება დამტკიცდა",
+          "body": "{{range}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "დასვენება უარყოფილია",
+          "body": "{{range}}{{noteSuffix}}"
+        }
+      },
+      "shift": {
+        "declined": {
+          "title": "ცვლა უარყოფილია",
+          "body": "{{employeeName}}: {{slot}}. {{reason}}"
+        },
+        "assigned": {
+          "title": "ახალი ცვლა",
+          "body": "{{locationName}}: {{slot}}"
+        },
+        "changed": {
+          "title": "ცვლა შეიცვალა",
+          "body": "{{locationName}}: {{previousSlot}} → {{slot}}"
+        },
+        "cancelled": {
+          "title": "ცვლა გაუქმდა",
+          "body": "{{locationName}}: {{slot}}"
+        }
+      },
+      "schedule": {
+        "published": {
+          "title": "განრიგი გამოქვეყნდა",
+          "body": "{{locationName}}: {{shiftList}}"
+        },
+        "reminder": {
+          "title": "თქვენი კვირის განრიგი",
+          "body": "{{locationName}}: {{shiftList}}"
+        }
+      },
+      "complaint": {
+        "received": {
+          "title": "ახალი საჩივარი",
+          "body": "{{employeeName}}: {{excerpt}}"
+        },
+        "answered": {
+          "title": "პასუხი საჩივარზე",
+          "body": "{{excerpt}}"
+        }
+      },
+      "staff_adjustment": {
+        "penalty": {
+          "title": "დაკისრებულია ჯარიმა",
+          "body": "−{{money}} — {{comment}}"
+        },
+        "points": {
+          "title": "დაგერიცხათ ქულები",
+          "body": "+{{points}} — {{comment}}"
+        }
+      },
+      "pay_period": {
+        "closed": {
+          "title": "საანგარიშო პერიოდი დაიხურა",
+          "body": "{{range}}: გასაცემია {{netMoney}}{{automaticSuffix}}"
+        },
+        "auto_close_blocked": {
+          "title": "საანგარიშო პერიოდი ავტომატურად ვერ დაიხურა",
+          "body": "{{range}}: {{reasonList}}"
+        }
+      },
+      "briefing": {
+        "published": {
+          "title": "ახალი ინსტრუქტაჟი",
+          "body": "{{title}}"
+        },
+        "overdue": {
+          "title": "ინსტრუქტაჟის ვადა გავიდა",
+          "body": "{{title}}: არ გაუვლიათ — {{missedList}}"
+        },
+        "completed": {
+          "title": "ინსტრუქტაჟი დასრულდა",
+          "body": "{{title}}: ყველა თანამშრომელმა გაიარა ინსტრუქტაჟი"
+        }
+      },
+      "cash": {
+        "requested": {
+          "title": "ნაღდი ფულის მოთხოვნა",
+          "body": "{{employeeName}}: {{money}} — {{comment}}"
+        },
+        "approved": {
+          "title": "ნაღდი ფულის მოთხოვნა დამტკიცდა",
+          "body": "{{money}} — {{comment}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "ნაღდი ფულის მოთხოვნა უარყოფილია",
+          "body": "{{money}} — {{comment}}{{noteSuffix}}"
+        }
+      },
+      "advance": {
+        "requested": {
+          "title": "ავანსი დამტკიცებას ელოდება",
+          "body": "{{employeeName}}: {{money}} — {{reason}}"
+        },
+        "approved": {
+          "title": "ავანსი დამტკიცდა",
+          "body": "{{money}} — {{reason}}{{noteSuffix}}"
+        },
+        "rejected": {
+          "title": "ავანსი უარყოფილია",
+          "body": "{{money}} — {{reason}}{{noteSuffix}}"
+        },
+        "approved_for_employee": {
+          "title": "ავანსი დამტკიცდა",
+          "body": "{{employeeName}}: {{money}}{{noteSuffix}}"
+        },
+        "rejected_for_employee": {
+          "title": "ავანსი უარყოფილია",
+          "body": "{{employeeName}}: {{money}}{{noteSuffix}}"
+        }
+      },
+      "payroll_adjustment": {
+        "bonus": {
+          "title": "დაგერიცხათ ბონუსი",
+          "body": "{{signedMoney}} — {{reason}}"
+        },
+        "fine": {
+          "title": "დაგეკისრათ ჯარიმა",
+          "body": "{{signedMoney}} — {{reason}}"
+        },
+        "deduction": {
+          "title": "ხელფასიდან დაკავება",
+          "body": "{{signedMoney}} — {{reason}}"
+        }
+      },
+      "subscription": {
+        "plan_change_requested": {
+          "title": "მოთხოვნილია ტარიფის შეცვლა",
+          "body": "{{requesterName}}{{commentColon}}"
+        },
+        "cancellation_requested": {
+          "title": "მოთხოვნილია გამოწერის გაუქმება",
+          "body": "{{requesterName}}{{commentColon}}"
+        }
+      },
+      "payroll": {
+        "paid": {
+          "title": "ხელფასი გადახდილია",
+          "body": "{{range}}: გადახდილია {{netMoney}}"
+        }
+      },
+      "employer_application": {
+        "approved": {
+          "title": "განაცხადი დამტკიცდა",
+          "body": "{{companyName}} შექმნილია: დაამატეთ ობიექტები და თანამშრომლები"
+        },
+        "rejected": {
+          "title": "განაცხადი უარყოფილია",
+          "body": "{{companyName}}"
+        }
+      }
+    },
+    "closedAutomaticallySuffix": " (ავტომატურად დაიხურა)"
+  },
+  "recovery": {
+    "notFound": {
+      "title": "ჩანაწერი აღარ არის ხელმისაწვდომი",
+      "description": "ბმული შესაძლოა მოძველებულია, ან ჩანაწერი წაშლილია."
+    },
+    "unauthorized": {
+      "title": "წვდომა მიუწვდომელია",
+      "description": "თქვენი მიმდინარე როლი ამ ელემენტის ნახვის უფლებას არ გაძლევთ."
+    },
+    "guidance": {
+      "returnToList": "დაბრუნდით სიაში და ხელახლა გახსენით ელემენტი. თუ ის კვლავ არ გამოჩნდება, დაბრუნდით მთავარ გვერდზე და იქიდან გააგრძელეთ."
+    },
+    "actions": {
+      "back": "უკან",
+      "home": "მთავარი",
+      "backA11y": "დაბრუნება უკან, ან მთავარ გვერდზე გადასვლა, თუ წინა ეკრანი არ არის",
+      "homeA11y": "{{role}} მთავარ გვერდზე გადასვლა"
+    },
+    "role": {
+      "manager": "მენეჯერის",
+      "owner": "მფლობელის"
+    }
+  },
+  "employee": {
+    "shift": {
+      "shift": "ცვლა",
+      "date": "თარიღი",
+      "time": "დრო",
+      "clockIn": "შემოსვლა",
+      "clockOut": "გასვლა",
+      "duration": "ხანგრძლივობა",
+      "coverage": "თანამშრომლები",
+      "total": "ჯამი",
+      "geofence": "გეოზონა",
+      "shiftEarnings": "ცვლის ანაზღაურება",
+      "overtimeReview": "ზეგანაკვეთი: {{count}} წთ. მოინიშნება გადამოწმებისთვის.",
+      "managerReviewRequired": "საჭიროა მენეჯერის გადამოწმება",
+      "confirmClockOut": "გასვლის დადასტურება",
+      "confirmShift": "ცვლის დადასტურება",
+      "requestSwap": "გაცვლის მოთხოვნა",
+      "declineShift": "ცვლის უარყოფა",
+      "correct": "კორექტირება",
+      "declineReason": "მიზეზი (მინიმუმ 10 სიმბოლო)",
+      "decline": "უარყოფა",
+      "confirmedBody": "ცვლა დადასტურდა",
+      "declinedBody": "მენეჯერი შეტყობინებულია",
+      "status": {
+        "scheduled": "დაუდასტურებელი",
+        "active": "აქტიური",
+        "pending_approval": "დამტკიცების მოლოდინში",
+        "approved": "დამტკიცებული",
+        "rejected": "უარყოფილი",
+        "auto_applied": "ავტომატურად გამოყენებული"
+      },
+      "flag": {
+        "auto_clock_in": "ავტომატური შემოსვლა",
+        "manual_entry": "ხელით შეყვანა",
+        "overtime": "ზეგანაკვეთი",
+        "late_edit": "გვიანი ცვლილება",
+        "correction": "კორექტირების მოთხოვნა"
+      },
+      "note": "შენიშვნა",
+      "manual": "ხელით",
+      "response": {
+        "confirmed": "დადასტურებული",
+        "declined": "უარყოფილი"
+      }
+    },
+    "clockOut": {
+      "title": "გასვლის დადასტურება",
+      "adjustment": "გასვლის დროის კორექტირება (+/-15 წთ)",
+      "submitTimesheet": "ტაბელის გაგზავნა",
+      "submittedTitle": "გაგზავნილია",
+      "submittedBody": "ტაბელი გაგზავნილია და მენეჯერის დამტკიცებას ელოდება",
+      "confirmBy": "დაადასტურეთ {{time}}-მდე; შემდეგ ავტომატური საათები დარჩება.",
+      "manualNotice": "გასვლა დაფიქსირდება გაგზავნისას. ტაბელს მენეჯერი ამტკიცებს.",
+      "earlier": "5 წუთით ადრე",
+      "later": "5 წუთით გვიან"
+    },
+    "selfCorrection": {
+      "title": "საათების კორექტირება",
+      "autoApplied": "ავტომატურად გამოყენებული",
+      "actual": "ფაქტობრივი",
+      "versus": "VS",
+      "bufferDeducted": "ლოკაციის ბუფერი გამოკლებულია",
+      "geofenceRecorded": "გეოზონა დაფიქსირდა",
+      "availableFor": "ხელმისაწვდომია კიდევ {{duration}}",
+      "managerApprovalAfterWindow": "ფანჯრის ამოწურვის შემდეგ საჭიროა მენეჯერის დამტკიცება.",
+      "windowClosed": "თვითკორექტირების ფანჯარა დახურულია",
+      "explanation": "გასვლა 2 საათის განმავლობაში არ დაადასტურეთ. სისტემამ საათები ბუფერის გამოკლებით ავტომატურად გამოიყენა. ფანჯრის გახსნისას სრული დაფიქსირებული დროის აღდგენა მენეჯერის დამტკიცების გარეშე შეგიძლიათ.",
+      "restoreFullPeriod": "სრული პერიოდის აღდგენა ({{duration}})",
+      "keepAutoApplied": "ავტომატურად გამოყენებულის დატოვება ({{duration}})",
+      "requestManagerCorrection": "მენეჯერის კორექტირების მოთხოვნა",
+      "restoredTitle": "აღდგენილია",
+      "restoredBody": "საათები სრულ პერიოდამდე აღდგა: {{duration}}"
+    },
+    "timeOff": {
+      "historyTitle": "დასვენების ისტორია",
+      "requestTitle": "დასვენების მოთხოვნა",
+      "history": "ისტორია",
+      "typeLabel": "დასვენების ტიპი",
+      "period": "პერიოდი",
+      "start": "დაწყება",
+      "end": "დასასრული",
+      "datePlaceholder": "YYYY-MM-DD",
+      "noteOptional": "შენიშვნა (არასავალდებულო)",
+      "submitRequest": "მოთხოვნის გაგზავნა",
+      "requestSent": "მოთხოვნა გაიგზავნა",
+      "resubmit": "ხელახლა გაგზავნა",
+      "type": {
+        "vacation": "შვებულება",
+        "sick": "ბიულეტენი",
+        "personal": "პირადი მიზეზები",
+        "day_off": "დასვენების დღე"
+      },
+      "status": {
+        "pending": "მოლოდინში",
+        "approved": "დამტკიცებული",
+        "rejected": "უარყოფილი",
+        "cancelled": "გაუქმებული"
+      },
+      "cancelTitle": "გავაუქმოთ მოთხოვნა?",
+      "cancelBody": "მენეჯერი მას აღარ დაინახავს.",
+      "cancelRequest": "მოთხოვნის გაუქმება"
+    },
+    "earnings": {
+      "title": "შემოსავალი",
+      "open": "ღიაა",
+      "from": "დან",
+      "to": "მდე",
+      "netPay": "ჩასარიცხი",
+      "accrued": "დარიცხულია",
+      "hoursWorked": "ნამუშევარი",
+      "ratePerHour": "განაკვეთი/სთ",
+      "breakdown": "კატეგორიების მიხედვით",
+      "total": "ჯამი",
+      "closed": "დახურული",
+      "periodKind": {
+        "current": "მიმდინარე პერიოდი",
+        "previous": "წინა პერიოდი",
+        "custom": "თარიღები"
+      },
+      "chooseRange": "მიუთითეთ თარიღები და დააჭირეთ „გამოყენებას“.",
+      "noPreviousPeriod": "წინა სახელფასო პერიოდი ჯერ არ არის.",
+      "range": "{{from}} – {{to}}",
+      "noRecord": "ამ პერიოდში ანაზღაურება არ არის.",
+      "projectedPeriodEnd": "პროგნოზი პერიოდის ბოლოსთვის: {{amount}}",
+      "lineCategory": {
+        "base_pay": "ცვლები",
+        "bonus": "ბონუსები",
+        "penalty": "ჯარიმები",
+        "advance": "ავანსები",
+        "tip": "თიფები",
+        "adjustment": "დაკავებები"
+      },
+      "pendingTimesheets": "დასამტკიცებელი ტაბელები (ჯერ არ არის გათვალისწინებული): {{count}}",
+      "paid": "გადახდილია",
+      "periodNotFound": "ამ თარიღს საანგარიშო პერიოდი არ მოიცავს.",
+      "monthlySalary": "ხელფასი/თვე",
+      "salaryForRange": "ხელფასი ამ თარიღებისთვის: {{amount}}",
+      "overtime": "ზეგანაკვეთური: {{hours}} სთ",
+      "paidOn": "გადახდილია {{date}}"
+    },
+    "editRequest": {
+      "title": "კორექტირების მოთხოვნა",
+      "currentAutoApplied": "მიმდინარე მონაცემები (ავტომატურად გამოყენებული)",
+      "autoAppliedValue": "ავტომატურად გამოყენებული: {{duration}}",
+      "requestedTime": "მოთხოვნილი დრო",
+      "requested": "მოთხოვნილია:",
+      "explanationLabel": "განმარტება (მინიმუმ 20 სიმბოლო)",
+      "explanationPlaceholder": "აღწერეთ კორექტირების მოთხოვნის მიზეზი...",
+      "submit": "კორექტირების მოთხოვნის გაგზავნა",
+      "sent": "კორექტირების მოთხოვნა მენეჯერს გაეგზავნა"
+    },
+    "requests": {
+      "title": "მოთხოვნები",
+      "newRequest": "ახალი მოთხოვნა",
+      "vacationLimits": "შვებულების შეზღუდვები",
+      "vacationLimitsBody": "შვებულების ანაზღაურება მუშაობის პირველ 6 თვეში მიუწვდომელია.\nყველა შვებულების დღის ერთ ბლოკად აღება არ შეიძლება.",
+      "sent": "მოთხოვნა მენეჯერს გაეგზავნა",
+      "empty": "მოთხოვნები არ არის"
+    },
+    "swap": {
+      "title": "ცვლების გაცვლის მოთხოვნა",
+      "yourRequest": "თქვენი გაცვლის მოთხოვნა",
+      "selectColleague": "აირჩიეთ კოლეგა",
+      "noColleagues": "ამ ცვლისთვის ხელმისაწვდომი კოლეგები არ არიან",
+      "sendRequest": "მოთხოვნის გაგზავნა",
+      "requestSent": "მოთხოვნა კოლეგას გაეგზავნა. ველოდებით პასუხს."
+    },
+    "complaints": {
+      "title": "საჩივრები",
+      "fileComplaint": "საჩივრის გაგზავნა",
+      "emptyTitle": "გაგზავნილი საჩივრები არ არის",
+      "emptyBody": "შეგიძლიათ საჩივარი გაუგზავნოთ იერარქიაში უფრო მაღლა მდგომ მენეჯერს.",
+      "recipient": "მიმღები",
+      "recipientHint": "საჩივარი იგზავნება მხოლოდ იერარქიის უფრო მაღალ დონეზე.",
+      "complaintText": "საჩივრის ტექსტი",
+      "placeholder": "დეტალურად აღწერეთ სიტუაცია...",
+      "charCount": "{{count}} / მინიმუმ 10 სიმბოლო",
+      "submitted": "საჩივარი გაგზავნილია",
+      "recipientMeta": "მიმღები: {{name}} · {{level}}",
+      "managerResponse": "მენეჯერის პასუხი:",
+      "managerLevel": {
+        "manager": "მენეჯერი",
+        "senior_manager": "უფროსი მენეჯერი",
+        "director": "დირექტორი"
+      },
+      "status": {
+        "submitted": "გაგზავნილი",
+        "reviewing": "განხილვაშია",
+        "resolved": "მოგვარებულია",
+        "rejected": "უარყოფილია"
+      },
+      "noRecipients": "საჩივრის გასაგზავნი მენეჯერი ჯერ არ არის."
+    },
+    "swapReview": {
+      "title": "ცვლის გაცვლის მოთხოვნა: {{name}}",
+      "requesterShift": "მისი ცვლა (მოთხოვნილი)",
+      "yourShift": "თქვენი ცვლა",
+      "note": "შენიშვნა",
+      "managerApprovalRequired": "დათანხმების შემდეგ გაცვლა საბოლოოდ მენეჯერმა უნდა დაამტკიცოს.",
+      "acceptSwap": "გაცვლის მიღება",
+      "decline": "უარყოფა",
+      "acceptedSnack": "მიღებულია. ელოდება მენეჯერის დამტკიცებას.",
+      "declinedSnack": "მოთხოვნა უარყოფილია. {{name}} შეტყობინებულია.",
+      "titleOutgoing": "გაცვლის მოთხოვნა: {{name}}",
+      "cancelRequest": "მოთხოვნის გაწვევა",
+      "cancelledSnack": "გაცვლის მოთხოვნა გაწვეულია.",
+      "status": {
+        "pending_colleague": "ელოდება კოლეგას",
+        "pending_manager": "ელოდება მენეჯერს",
+        "approved": "დამტკიცებული",
+        "rejected": "უარყოფილი",
+        "declined": "უარყოფილი კოლეგის მიერ",
+        "expired": "ვადაგასული",
+        "cancelled": "გაწვეული"
+      }
+    },
+    "schedule": {
+      "title": "ჩემი გრაფიკი",
+      "timeOff": "დასვენება",
+      "confirmBannerTitle": "ხელმისაწვდომობა: {{range}}",
+      "confirmBannerBody": "აირჩიეთ ცვლები, რომლებზეც შემდეგ კვირას შეძლებთ მუშაობას.",
+      "filter": {
+        "current": "ეს კვირა",
+        "next": "შემდეგი",
+        "past": "ისტორია"
+      },
+      "emptyTitle": "გრაფიკი ჯერ გამოქვეყნებული არ არის",
+      "emptyBody": "მენეჯერს ამ პერიოდის ცვლები ჯერ არ გამოუქვეყნებია.",
+      "auto": "ავტო",
+      "swap": "გაცვლა",
+      "preferencesTitle": "სურვილები: {{range}}",
+      "preferencesBody": "მონიშნეთ დღეები, როცა მუშაობა გსურთ.",
+      "preferencesPrompt": "აირჩიეთ დღეები, როცა მზად ხართ სამუშაოდ:",
+      "submitPreferences": "გაგზავნა",
+      "noteOptional": "შენიშვნა (არასავალდებულო)",
+      "preferencesSent": "სურვილები მენეჯერს გაეგზავნა"
+    },
+    "availability": {
+      "sentToManager": "ხელმისაწვდომობა მენეჯერს გაეგზავნა",
+      "changesSaved": "ცვლილებები შენახულია",
+      "submitted": "ხელმისაწვდომობა გაგზავნილია",
+      "editMode": "რედაქტირების რეჟიმი",
+      "selectedCount": "არჩეულია {{count}} / {{max}} ცვლა",
+      "legendTitle": "უჯრების სტატუსი:",
+      "status": {
+        "neutral": "ხელმისაწვდომია (არ არის არჩეული)",
+        "confirmed": "არჩეულია",
+        "occupied": "უკვე დაგეგმილია ან დასვენებაა"
+      },
+      "tapHint": "შეეხეთ უჯრას ასარჩევად ან მოსახსნელად.",
+      "toggleInstruction": "ხელმისაწვდომია -> არჩეულია -> ხელმისაწვდომია",
+      "submit": "გაგზავნა ({{count}}/{{max}} ცვლა)",
+      "saveChanges": "ცვლილებების შენახვა",
+      "maxSelected": "არჩეულია მაქსიმუმ {{max}} ცვლა",
+      "slotLabel": "ცვლა {{number}}"
+    },
+    "briefings": {
+      "title": "ინსტრუქტაჟები",
+      "pendingCount": "{{count}} ელოდება",
+      "briefingsTab": "ინსტრუქტაჟები",
+      "invitationsTab": "მოწვევები",
+      "backToList": "სიაში დაბრუნება",
+      "trainingVideo": "სასწავლო ვიდეო",
+      "tapToWatch": "სანახავად შეეხეთ",
+      "gpsDisclosure": "დადასტურების დრო და, თუ მდებარეობაზე წვდომა დაშვებულია, თქვენი მდებარეობა ინახება შესაბამისობის მტკიცებულებად.",
+      "acknowledge": "გაცნობის დადასტურება",
+      "acknowledged": "გაცნობა დადასტურებულია",
+      "completed": "დასრულებულია",
+      "notStarted": "არ დაწყებულა",
+      "video": "ვიდეო",
+      "openBriefingHint": "ხსნის ამ ინსტრუქტაჟს დასადასტურებლად.",
+      "onboarding": {
+        "title": "ონბორდინგის პროცესი",
+        "description": "დაასრულეთ ყველა ნაბიჯი კომპანიაში გაფორმების დასასრულებლად.",
+        "complete": "შესრულება",
+        "completeUnavailable": "ეს ნაბიჯი ხელმისაწვდომი გახდება დოკუმენტების ატვირთვის შემდეგ.",
+        "contractInfo": "მენეჯერის მიერ დოკუმენტების შემოწმების შემდეგ შევსებულ ხელშეკრულებას პირდაპირ აპში მიიღებთ.",
+        "step1": {
+          "label": "მოწვევა მიღებულია",
+          "detail": "SMS/WhatsApp მენეჯერისგან"
+        },
+        "step2": {
+          "label": "პირადი მონაცემები შევსებულია",
+          "detail": "სახელი, მისამართი, კონტაქტები"
+        },
+        "step3": {
+          "label": "დოკუმენტების ატვირთვა",
+          "detail": "პასპორტი და სხვა დოკუმენტები"
+        },
+        "step4": {
+          "label": "მონაცემები გაგზავნილია შესამოწმებლად",
+          "detail": "დაელოდეთ დადასტურებას"
+        },
+        "step5": {
+          "label": "ხელშეკრულების მიღება",
+          "detail": "შევსებული ხელშეკრულება აპში მოვა"
+        }
+      },
+      "empty": "თქვენთვის ინსტრუქტაჟი არ არის.",
+      "expired": "ვადაგასული",
+      "expiredBody": "ინსტრუქტაჟს ვადა გაუვიდა და მისი დადასტურება შეუძლებელია.",
+      "dueBy": "ვადა: {{date}}",
+      "completedOn": "დასრულდა {{date}}",
+      "checklist": "დაადასტურეთ თითოეული პუნქტი",
+      "consent": "წავიკითხე და გავიგე ეს ინსტრუქტაჟი."
+    },
+    "points": {
+      "rewardReached": "ჯილდო მიღწეულია",
+      "rewardProgress": "ჯილდოს პროგრესი",
+      "periodSummary": "{{from}} - {{to}} · {{months}} თვე",
+      "remainingToReward": "ჯილდომდე დარჩენილია {{count}} ქულა · თითო ცვლაზე 1 ქულა",
+      "pointsForPeriod": "ქულები პერიოდისთვის",
+      "noPoints": "ქულები არ არის",
+      "auto": "ავტო",
+      "myPenalties": "ჩემი ჯარიმები",
+      "filter": {
+        "current": "ეს თვე",
+        "last": "წინა თვე",
+        "custom": "პერიოდი"
+      },
+      "penaltyCount": "{{count}} ჯარიმა",
+      "noPenalties": "არჩეულ პერიოდში ჯარიმები არ არის",
+      "choosePeriod": "პერიოდის არჩევა",
+      "fromDate": "დან (YYYY-MM-DD)",
+      "toDate": "მდე (YYYY-MM-DD)",
+      "apply": "გამოყენება",
+      "autoShiftComment": "ავტო: ცვლაზე დასწრება · {{role}}"
+    },
+    "home": {
+      "greeting": {
+        "morning": "დილა მშვიდობისა",
+        "afternoon": "შუადღე მშვიდობისა",
+        "evening": "საღამო მშვიდობისა"
+      },
+      "currentShift": "მიმდინარე ცვლა",
+      "role": "როლი",
+      "todayShift": "დღევანდელი ცვლა",
+      "coverage": "{{count}} თანამშრომელი",
+      "startShift": "ცვლის დაწყება",
+      "startShiftUnavailable": "ცვლის დაწყება შესაძლებელია დაწყებამდე 12 საათით ადრე.",
+      "noShiftToday": "დღეს ცვლები არ არის",
+      "earningsForPeriod": "შემოსავალი პერიოდისთვის",
+      "forecast": "პროგნოზი",
+      "pointsAndPenalties": "ჩემი ქულები და ჯარიმები",
+      "pointsThreshold": "{{months}} თვე · ზღვარი {{threshold}} ქულა",
+      "penaltyCountShort": "{{count}} ჯარ.",
+      "allGoalsReached": "ყველა მიზანი მიღწეულია!",
+      "pointsRemaining": "დარჩენილია {{count}} ქულა · დეტალებისთვის შეეხეთ",
+      "pendingBriefings": "{{count}} ინსტრუქტაჟი ელოდება",
+      "tapToComplete": "გასავლელად შეეხეთ",
+      "swapRequestFrom": "გაცვლის მოთხოვნა: {{name}}",
+      "tapToView": "სანახავად შეეხეთ",
+      "pendingTimeOffTitle": "დასვენება {{start}}-{{end}}: ელოდება",
+      "pendingManagerApproval": "ელოდება მენეჯერის დამტკიცებას",
+      "clockedIn": "ცვლის დაწყება დაფიქსირდა",
+      "nextShiftAt": "შემდეგი: {{date}}, {{time}}",
+      "noUpcomingShift": "მომავალი ცვლები არ არის დაგეგმილი.",
+      "onTimeOff": "ამ დღეს დამტკიცებული დასვენება გაქვთ.",
+      "onboardingTitle": "დაასრულეთ პროფილი",
+      "onboardingBody": "დაამატეთ საკონტაქტო მონაცემები და IBAN და დაეთანხმეთ ანაზღაურების პირობებს, რომ ცვლებში ჩაგსვან და ხელფასი მიიღოთ.",
+      "startShiftHint": "ახლა აფიქსირებს ცვლის დაწყებას.",
+      "unreadNotifications": "შეტყობინებები, {{count}} წაუკითხავი"
+    }
+  },
+  "manager": {
+    "cashRequest": {
+      "sent": "მოთხოვნა მფლობელს გაეგზავნა",
+      "newRequest": "ახალი მოთხოვნა",
+      "amountLabel": "თანხა (₾)",
+      "commentLabel": "კომენტარი / დანიშნულება",
+      "submit": "მოთხოვნის გაგზავნა",
+      "history": "მოთხოვნების ისტორია",
+      "emptyHistory": "მოთხოვნების ისტორია ცარიელია",
+      "status": {
+        "approved": "დამტკიცებულია",
+        "rejected": "უარყოფილია",
+        "pending": "ელოდება"
+      }
+    },
+    "approvals": {
+      "title": "დამტკიცებების რიგი",
+      "emptyTitle": "ყველაფერი წესრიგშია!",
+      "emptyBody": "დასამტკიცებელი არაფერია",
+      "approvedSnack": "დამტკიცებულია",
+      "rejectedSnack": "უარყოფილია. თანამშრომელი შეტყობინებულია.",
+      "approve": "დამტკიცება",
+      "reject": "უარყოფა",
+      "approveDialogTitle": "ტაბელის დამტკიცება",
+      "rejectDialogTitle": "ტაბელის უარყოფა",
+      "optionalNote": "შენიშვნა (არასავალდებულო)",
+      "requiredReason": "მიზეზი (სავალდებულო)",
+      "swaps": "ცვლების გაცვლა",
+      "approveSwap": "გაცვლის დამტკიცება",
+      "rejectSwap": "გაცვლის უარყოფა",
+      "swapApproved": "გაცვლა დამტკიცდა, ცვლები გადანაწილდა.",
+      "swapRejected": "გაცვლა უარყოფილია."
+    },
+    "timeOff": {
+      "title": "დასვენების მოთხოვნა",
+      "allReviewed": "ყველა მოთხოვნა განხილულია",
+      "approvedSnack": "{{type}} მოთხოვნა დამტკიცებულია",
+      "rejectedSnack": "მოთხოვნა უარყოფილია. თანამშრომელი შეტყობინებულია.",
+      "pendingCount": "{{count}} ელოდება",
+      "requestedAt": "მოთხოვნილია: {{date}}",
+      "requestDetails": "მოთხოვნის დეტალები",
+      "daysCount": "{{count}} დღე",
+      "note": "შენიშვნა",
+      "rejectDialogTitle": "მოთხოვნის უარყოფა",
+      "coverageDay": "{{date}}: დარჩება {{scheduled}} / {{required}} თანამშრომელი."
+    },
+    "lateArrivals": {
+      "title": "დაგვიანებები",
+      "emptyTitle": "ყველა დროულადაა!",
+      "emptyBody": "ამჟამად დაგვიანებები არ არის.",
+      "notedSnack": "მონიშნულია როგორც ნანახი",
+      "scheduled": "დაგეგმილი",
+      "status": "სტატუსი",
+      "call": "დარეკვა",
+      "mark": "მონიშვნა",
+      "statusValue": {
+        "not_registered": "არ დარეგისტრირებულა",
+        "late_clock_in": "შემოვიდა {{time}}-ზე"
+      },
+      "cannotOpen": "აპლიკაცია ვერ გაიხსნა.",
+      "noPhone": "ტელეფონი მითითებული არ არის."
+    },
+    "home": {
+      "title": "მენეჯერის პანელი",
+      "staffNow": "თანამშრომლები ახლა",
+      "onShift": "ცვლაზეა",
+      "scheduled": "გრაფიკით",
+      "late": "აგვიანებს",
+      "lateCount": "{{count}} დაგვიანება",
+      "tapToView": "სანახავად შეეხეთ",
+      "pendingApprovals": "ელოდება დამტკიცებას",
+      "timesheetsToReview": "{{count}} ტაბელი შესამოწმებელია",
+      "timeOffRequests": "დასვენების მოთხოვნები",
+      "requestsPending": "{{count}} მოთხოვნა ელოდება",
+      "cashRequest": "თანხის მოთხოვნა",
+      "cashRequestBody": "მოითხოვეთ ნაღდი თანხა მფლობელისგან",
+      "todayShifts": "დღევანდელი ცვლები",
+      "allLocations": "ყველა ლოკაცია",
+      "cashPending": "განსახილველი მოთხოვნები: {{count}}",
+      "noLocations": "ჯერ არ ხართ ლოკაციაზე დანიშნული. მიმართეთ მფლობელს.",
+      "noShiftsToday": "დღეს ცვლები არ არის"
+    },
+    "timesheet": {
+      "approvedSnack": "ტაბელი დამტკიცებულია",
+      "rejectedSnack": "ტაბელი უარყოფილია",
+      "shiftData": "ცვლის მონაცემები",
+      "scheduled": "დაგეგმილი",
+      "earningsImpact": "გავლენა შემოსავალზე",
+      "earningsFormula": "{{hours}}სთ × ₾{{rate}}/სთ",
+      "flagReason": "ნიშნის მიზეზი",
+      "confirmOvertimeBeforeApproval": "დამტკიცებამდე დაადასტურეთ ზეგანაკვეთი ({{count}} წთ).",
+      "confirmOvertime": "ზეგანაკვეთის დადასტურება",
+      "editHours": "საათების შეცვლა",
+      "flagDescription": {
+        "auto_clock_in": "ავტომატური შემოსვლა - სისტემამ შემოსვლის დრო ავტომატურად დააფიქსირა",
+        "manual_entry": "ხელით შეყვანა - დრო ხელით შეიყვანეს",
+        "overtime": "ზეგანაკვეთი: {{count}} წთ",
+        "late_edit": "გვიანი ცვლილება",
+        "correction": "თანამშრომლის შესწორების მოთხოვნა"
+      },
+      "decisionNote": "გადაწყვეტილების კომენტარი",
+      "editHint": "გასვლა შემოსვლამდე ითვლება მომდევნო დღედ. თანამშრომელი მიიღებს შეტყობინებას.",
+      "editedSnack": "საათები განახლდა",
+      "noTimesheet": "ტაბელი ჯერ არ არის: თანამშრომელი არ შემოსულა.",
+      "notPending": "ეს ტაბელი გადაწყვეტილებას არ ელოდება.",
+      "source": {
+        "geofence": "გეოზონა",
+        "manual": "ხელით",
+        "correction": "კორექტირების მოთხოვნა",
+        "manager": "შეცვლილია მენეჯერის მიერ"
+      }
+    },
+    "employees": {
+      "title": "თანამშრომლები",
+      "managers": "მენეჯერები",
+      "add": "დამატება",
+      "filter": {
+        "today": "დღეს",
+        "week": "7 დღე",
+        "all": "ბოლო"
+      },
+      "noShift": "ცვლა არ არის",
+      "addEmployee": "თანამშრომლის დამატება",
+      "requestAddEmployee": "თანამშრომლის დამატების მოთხოვნა",
+      "ownerInviteHint": "თანამშრომელს მოწვევა დაუყოვნებლივ გაეგზავნება.",
+      "managerInviteHint": "მოთხოვნა მფლობელთან წავა. დამტკიცების შემდეგ თანამშრომელი მოწვევას მიიღებს.",
+      "emailAddress": "ელფოსტის მისამართი",
+      "phoneNumber": "ტელეფონის ნომერი",
+      "commentOptional": "კომენტარი (არასავალდებულო)",
+      "addRequestSent": "დამატების მოთხოვნა მფლობელს გაეგზავნა",
+      "candidateName": "სახელი და გვარი",
+      "createInvitation": "შექმნა და გაზიარება",
+      "empty": "თანამშრომლები ჯერ არ არიან",
+      "invitationCreated": "მოწვევა შეიქმნა. გაუზიარეთ ბმული თანამშრომელს.",
+      "inviteMessage": "თქვენ მოგიწვიეს {{organization}}-ში EasyWork-ზე: {{url}}",
+      "location": "ლოკაცია",
+      "onboarding": "პროფილი შეუვსებელია",
+      "shareFailed": "გაზიარება ვერ გაიხსნა. ბმული: {{url}}",
+      "hourlyRate": "საათობრივი განაკვეთი, ₾",
+      "hourlyRateInvalid": "მიუთითეთ საათობრივი განაკვეთი ლარში, მაგ. 12.50",
+      "payType": "ანაზღაურების ტიპი",
+      "payTypes": {
+        "hourly": "საათობრივი",
+        "fixed": "ფიქსირებული ხელფასი"
+      },
+      "monthlySalary": "თვიური ხელფასი (₾)",
+      "monthlySalaryHint": "ყოველ საანგარიშო პერიოდში დღეების პროპორციულად ერიცხება.",
+      "monthlySalaryInvalid": "შეიყვანეთ ხელფასი 0-ზე მეტი და არაუმეტეს 1 000 000-ისა.",
+      "termsNotAccepted": "პირობები არ არის მიღებული"
+    },
+    "employeeDetail": {
+      "toReward": "ჯილდომდე",
+      "monthCount": "{{count}} თვე",
+      "shifts": "ცვლები",
+      "approved": "დამტკიცებული",
+      "assignPenalty": "ჯარიმის დანიშვნა",
+      "addPoints": "ქულების დამატება",
+      "dismissEmployee": "თანამშრომლის გათავისუფლება",
+      "dismissRequest": "გათავისუფლების მოთხოვნა",
+      "pointsTab": "ქულები ({{count}})",
+      "periodSettings": "პერიოდის პარამეტრები",
+      "reportingPeriod": "საანგარიშო პერიოდი",
+      "pointsPerMonth": "სამიზნე ქულები თვეში",
+      "thresholdPreview": "ზღვარი: {{count}} ქულა პერიოდისთვის",
+      "penaltyAmount": "ჯარიმის თანხა (₾)",
+      "reasonComment": "მიზეზი / კომენტარი",
+      "assign": "დანიშვნა",
+      "pointsOnlyAdd": "ქულების მხოლოდ დამატება შეიძლება. მინიმუმი: 1 ქულა.",
+      "pointsCount": "ქულების რაოდენობა",
+      "add": "დამატება",
+      "ownerDismissHint": "თანამშრომელი დაუყოვნებლივ გათავისუფლდება.",
+      "managerDismissHint": "მოთხოვნა მფლობელთან წავა. თანამშრომელი დამტკიცების შემდეგ გათავისუფლდება.",
+      "reasonOptional": "მიზეზი (არასავალდებულო)",
+      "dismiss": "გათავისუფლება",
+      "sendRequest": "მოთხოვნის გაგზავნა",
+      "penaltyAssigned": "ჯარიმა ₾{{amount}} დანიშნულია",
+      "pointsAdded": "+{{count}} ქულა დამატებულია",
+      "dismissedSnack": "თანამშრომელი გათავისუფლებულია",
+      "dismissRequestSent": "გათავისუფლების მოთხოვნა მფლობელს გაეგზავნა",
+      "inactive": "გათავისუფლებული",
+      "penaltiesLabel": "ჯარიმები",
+      "policySaved": "წახალისების პარამეტრები შენახულია",
+      "policyScope": "ვრცელდება ორგანიზაციის ყველა თანამშრომელზე.",
+      "onboardingMissing": "რეგისტრაცია დაუსრულებელია, ცვლაში ჯერ ვერ ჩაისმება. აკლია: {{items}}",
+      "gap": {
+        "iban": "IBAN",
+        "terms": "ანაზღაურების პირობებზე თანხმობა",
+        "profile": "პროფილის მონაცემები"
+      }
+    }
+  },
+  "owner": {
+    "finance": {
+      "revenue": "შემოსავალი",
+      "expenses": "ხარჯები",
+      "labor": "ხელფასები",
+      "profit": "მოგება"
+    },
+    "home": {
+      "title": "მფლობელის პანელი",
+      "laborShare": "ხელფასების წილი",
+      "locations": "ლოკაციები",
+      "laborPercent": "{{percent}}% ხელფასები",
+      "pendingBriefings": "{{count}} ინსტრუქტაჟი დაუსრულებელია",
+      "tapToView": "სანახავად შეეხეთ",
+      "briefingsComplete": "ყველა ინსტრუქტაჟი გავლილია",
+      "payrollBody": "{{amount}} ასანაზღაურებელი · თანამშრომელი: {{count}}",
+      "payrollFlagged": "ყურადღების საჭიროების ჩანაწერები: {{count}}",
+      "payrollTitle": "სახელფასო პერიოდი {{from}} – {{to}}",
+      "pendingApprovalsAll": "თქვენს გადაწყვეტილებას ელოდება: {{count}}",
+      "pendingApprovalsBody": "ტაბელები {{timesheets}} · საკადრო მოთხოვნები {{requests}} · ნაღდი {{cash}}",
+      "revenueSubtitleMonth": "შემოსავლიდან · {{month}}",
+      "subtitleOrg": "{{organization}} · ყველა ლოკაცია"
+    },
+    "payroll": {
+      "title": "სახელფასო უწყისი",
+      "status": {
+        "open": "ღია",
+        "closed": "დახურული",
+        "paid": "გადახდილი"
+      },
+      "period": "პერიოდი",
+      "hoursRate": "{{hours}}სთ · ₾{{rate}}/სთ",
+      "noIban": "IBAN არ არის",
+      "grossAmount": "ბრუტო: ₾{{amount}}",
+      "totalGross": "სულ ბრუტო",
+      "netPayable": "გადასახდელი",
+      "exportCsv": "CSV ექსპორტი",
+      "breakdown": "ჩაშლა",
+      "bonuses": "ბონუსები",
+      "penalties": "ჯარიმები",
+      "advances": "ავანსები",
+      "tips": "ჩაი",
+      "approvedShifts": "დამტკიცებული ცვლები ({{count}})",
+      "bankDetails": "საბანკო მონაცემები",
+      "ibanMissing": "IBAN არ არის მითითებული",
+      "adjustments": "კორექტირებები",
+      "advance": "ავანსი",
+      "advanceHint": "იქვითება ამ პერიოდის ანაზღაურებიდან. მფლობელის ავანსი დაუყოვნებლივ მტკიცდება.",
+      "advanceRecorded": "ავანსი ₾{{amount}} ჩაიწერა",
+      "advanceRequested": "ავანსი გაიგზავნა დასამტკიცებლად",
+      "attention": "მონიშნული: {{flagged}} · ტაბელის დამტკიცებას ელოდება: {{pending}}",
+      "bankPayoutNote": "ანაზღაურება ბანკის მეშვეობით: გამოიტანეთ CSV და ატვირთეთ ბანკში.",
+      "closePeriod": "პერიოდის დახურვა",
+      "closedBy": "დახურა: {{name}}",
+      "closedSnack": "პერიოდი დაიხურა · ასანაზღაურებელი ₾{{amount}}",
+      "confirmCloseBody": "დახურვა აფიქსირებს ჩანაწერებს და ხსნის შემდეგ პერიოდს. შემდეგ გამოიტანეთ CSV ბანკისთვის.",
+      "confirmCloseTitle": "სახელფასო პერიოდის დახურვა",
+      "daysLeft": "დარჩენილი დღეები: {{count}}",
+      "empty": "ამ პერიოდში ჩანაწერები არ არის",
+      "missingIbanCount": "IBAN-ის გარეშე: {{count}}. ანაზღაურება შეუძლებელია IBAN-ის დამატებამდე.",
+      "moneyItems": "ავანსები, კორექტირებები და თიფები",
+      "notClosable": "პერიოდის დახურვა ჯერ შეუძლებელია:",
+      "payableEmployeesCount": "თანამშრომელი: {{count}}",
+      "recordAdvance": "ავანსის გაცემა",
+      "shareFailed": "გაზიარება ვერ გაიხსნა.",
+      "recordStatus": {
+        "draft": "აქტივობა არ არის",
+        "pending": "ტაბელები განხილვაშია",
+        "flagged": "საჭიროებს ყურადღებას",
+        "approved": "დამტკიცებული",
+        "paid": "გადახდილია"
+      },
+      "flag": {
+        "overtime": "დაუდასტურებელი ზეგანაკვეთური",
+        "no_iban": "IBAN არ არის",
+        "onboarding_incomplete": "პროფილი შეუვსებელია"
+      },
+      "closureReason": {
+        "flagged_records": "მონიშნული ჩანაწერები: {{count}}",
+        "pending_timesheets": "დასამტკიცებელი ტაბელები: {{count}}",
+        "missing_iban": "IBAN-ის გარეშე მომუშავე: {{count}}",
+        "other": "სხვა დაბრკოლებები: {{count}}"
+      },
+      "adjustmentType": {
+        "bonus": "ბონუსი",
+        "deduction": "დაკავება",
+        "fine": "ჯარიმა",
+        "penalty": "ჯარიმა"
+      },
+      "closedAutomatically": "ავტომატურად დაიხურა",
+      "hoursSalary": "{{hours}}სთ · ფიქსირებული ₾{{salary}}/თვე",
+      "salaryRow": "ფიქსირებული ხელფასი (₾{{salary}}/თვე)"
+    },
+    "location": {
+      "profitLoss": "მოგება და ზარალი",
+      "margin": "მარჟა: {{percent}}%",
+      "financialReport": "ფინანსური ანგარიში",
+      "totalExpenses": "ხარჯები (სულ)",
+      "recommendedRange": "რეკომენდებული დიაპაზონი: 25-35% HoReCa-სთვის",
+      "managerLine": "მენეჯერი: {{name}}",
+      "noRevenue": "ამ თვეში შემოსავალი არ არის",
+      "periodLine": "{{from}} – {{to}}",
+      "staffCount": "თანამშრომელი: {{count}}",
+      "revenueCategory": {
+        "food_sales": "საკვების გაყიდვა",
+        "drink_sales": "სასმელების გაყიდვა",
+        "delivery": "მიტანა",
+        "banquet": "ბანკეტები",
+        "other": "სხვა შემოსავალი"
+      },
+      "expenseCategory": {
+        "products": "პროდუქტები",
+        "alcohol": "ალკოჰოლი",
+        "rent": "იჯარა",
+        "utilities": "კომუნალური",
+        "equipment": "აღჭურვილობა",
+        "marketing": "მარკეტინგი",
+        "other": "სხვა ხარჯები"
+      }
+    },
+    "briefings": {
+      "overallCompletion": "საერთო დასრულება",
+      "exportCsv": "CSV ექსპორტი",
+      "exportCsvHint": "ინსტრუქტაჟების შესრულების შეჯამების CSV-ში ექსპორტი.",
+      "completedEmployees": "{{completed}} / {{assigned}} თანამშრომელმა დაასრულა",
+      "assigned": "დანიშნულია",
+      "completed": "დასრულებულია",
+      "incomplete": "დაუსრულებელია",
+      "percentComplete": "{{percent}}% დასრულებულია",
+      "overdueCount": "{{count}} ვადაგადაცილებულია",
+      "dueDate": "ვადა: {{date}}",
+      "empty": "გამოქვეყნებული ინსტრუქტაჟები არ არის",
+      "expired": "ვადაგასული",
+      "hideEmployees": "თანამშრომლების დამალვა",
+      "showEmployees": "თანამშრომლების ჩვენება"
+    },
+    "managerAssignment": {
+      "hint": "შეეხეთ ლოკაციას პასუხისმგებელი მენეჯერის შესაცვლელად.",
+      "managers": "მენეჯერები",
+      "unassigned": "არ არის დანიშნული",
+      "noLocations": "ლოკაციები არ არის",
+      "assignManager": "მენეჯერის დანიშვნა",
+      "assignedSnack": "{{manager}} დაინიშნა ლოკაციაზე {{location}}",
+      "clearedSnack": "{{location}}-ს აღარ ჰყავს მენეჯერი",
+      "noManagers": "მენეჯერები ჯერ არ არიან."
+    },
+    "approvals": {
+      "tab": {
+        "timesheets": "ტაბელები",
+        "requests": "მოთხოვნები",
+        "cash": "ავანსები"
+      },
+      "requestApproved": "მოთხოვნა დამტკიცებულია",
+      "requestRejected": "მოთხოვნა უარყოფილია",
+      "cashApproved": "ავანსი დამტკიცებულია",
+      "cashRejected": "ავანსი უარყოფილია",
+      "noNewRequests": "ახალი მოთხოვნები არ არის",
+      "noCashRequests": "ავანსის მოთხოვნები არ არის",
+      "dismissal": "გათავისუფლება",
+      "hire": "აყვანა",
+      "fromManager": "ვისგან: {{name}}",
+      "employeeName": "თანამშრომელი: {{name}}",
+      "accept": "მიღება",
+      "rejectRequest": "მოთხოვნის უარყოფა",
+      "rejectCash": "ავანსის უარყოფა"
+    }
+  },
+  "accessibility": {
+    "labels": {
+      "notifications": "შეტყობინებები"
+    },
+    "hints": {
+      "openNotifications": "ხსნის შეტყობინებების ცენტრს",
+      "openShiftDetails": "ხსნის ცვლის დეტალებს",
+      "returnToRequests": "აბრუნებს მოთხოვნების სიაში",
+      "openTimesheetDetails": "ხსნის აღრიცხვის დეტალებს",
+      "openPayrollDetails": "ხსნის ხელფასის დეტალებს",
+      "openEmployeeDetails": "ხსნის თანამშრომლის დეტალებს",
+      "assignManager": "ხსნის მენეჯერის მინიჭებას",
+      "openComplaints": "ხსნის საჩივრებს",
+      "openRequests": "ხსნის მოთხოვნებს",
+      "openPointsPenalties": "ხსნის ქულებს და ჯარიმებს"
+    }
+  },
+  "errors": {
+    "generic": "რაღაც შეცდომა მოხდა. სცადეთ ხელახლა.",
+    "network": "სერვერთან კავშირი არ არის. შეამოწმეთ ინტერნეტი და სცადეთ ხელახლა.",
+    "contract": "სერვერმა მოულოდნელი პასუხი გამოგზავნა. განაახლეთ აპი ან სცადეთ მოგვიანებით.",
+    "session": "სესია დასრულდა. გთხოვთ, ხელახლა შეხვიდეთ.",
+    "forbidden": "ამაზე წვდომა არ გაქვთ.",
+    "notFound": "ეს ელემენტი აღარ არის ხელმისაწვდომი.",
+    "validation": "შეამოწმეთ მონიშნული ველები.",
+    "conflict": "ეს უკვე შეიცვალა. განაახლეთ და სცადეთ ხელახლა.",
+    "rateLimited": "ძალიან ბევრი მცდელობა. მოიცადეთ და სცადეთ ხელახლა.",
+    "codes": {
+      "invalid_credentials": "ელფოსტა ან პაროლი არასწორია.",
+      "account_exists": "ამ მონაცემებით ანგარიში უკვე არსებობს.",
+      "provider_not_configured": "შესვლის ეს მეთოდი სერვერზე ჯერ არ არის გამართული.",
+      "already_responded": "ამ ცვლაზე უკვე უპასუხეთ.",
+      "not_clocked_in": "ჯერ დაიწყეთ ცვლა.",
+      "already_clocked_in": "ცვლა უკვე დაწყებულია.",
+      "already_clocked_out": "გასვლა უკვე დაფიქსირებულია.",
+      "timesheet_closed": "ეს ცვლა უკვე დასრულებულია.",
+      "outside_shift_window": "ცვლის დაწყება შესაძლებელია ცვლამდე 12 საათით ადრე და დასრულებიდან 12 საათამდე.",
+      "submission_window_closed": "გასვლის დადასტურების ვადა ამოიწურა.",
+      "timesheet_already_submitted": "ეს ტაბელი უკვე გაგზავნილია.",
+      "clock_out_before_clock_in": "გასვლა უნდა იყოს შესვლის შემდეგ.",
+      "nothing_to_restore": "აღსადგენი ავტომატური ჩანაწერი არ არის.",
+      "correction_window_closed": "თვითკორექციის ვადა ამოიწურა. მოითხოვეთ მენეჯერის კორექცია.",
+      "timesheet_not_pending": "ამ ტაბელზე გადაწყვეტილება უკვე მიღებულია.",
+      "slot_occupied": "ეს სლოტი უკვე დაკავებულია.",
+      "employee_without_location": "ჯერ არ ხართ მიმაგრებული ლოკაციაზე.",
+      "already_decided": "ამ მოთხოვნაზე უკვე მიღებულია გადაწყვეტილება.",
+      "shift_not_swappable": "წარსული ან ნამუშევარი ცვლის გაცვლა შეუძლებელია.",
+      "swap_not_eligible": "აირჩიეთ კოლეგის ცვლა თქვენს ლოკაციაზე იმავე დღეს.",
+      "swap_already_pending": "ერთ-ერთ ამ ცვლაზე გაცვლის მოთხოვნა უკვე მიმდინარეობს.",
+      "swap_expired": "გაცვლის მოთხოვნას ვადა გაუვიდა.",
+      "swap_not_pending": "გაცვლის მოთხოვნა ამ ეტაპზე აღარ ელოდება.",
+      "briefing_not_active": "ეს ინსტრუქტაჟი აღარ არის ღია.",
+      "checklist_incomplete": "დაადასტურეთ ყველა პუნქტი.",
+      "recipient_not_allowed": "აირჩიეთ თქვენი მენეჯერი ან უფროსი მენეჯერი.",
+      "already_member": "უკვე ხართ ამ ორგანიზაციის წევრი.",
+      "invitation_not_found": "მოწვევის ბმული არასწორია.",
+      "invitation_expired": "მოწვევას ვადა გაუვიდა.",
+      "invitation_revoked": "მოწვევა გაუქმებულია.",
+      "invitation_accepted": "მოწვევა უკვე მიღებულია.",
+      "invitation_declined": "მოწვევა უკვე უარყოფილია.",
+      "plan_limit_reached": "ორგანიზაციამ ტარიფის ლიმიტს მიაღწია. სთხოვეთ მფლობელს განახლება.",
+      "idempotency_key_reused": "მოთხოვნა განმეორებისას შეიცვალა. სცადეთ ხელახლა.",
+      "period_not_closable": "სახელფასო პერიოდში გადაუწყვეტელი საკითხებია.",
+      "period_closed": "ამ თარიღის სახელფასო პერიოდი დახურულია.",
+      "period_already_closed": "ეს პერიოდი უკვე დახურულია.",
+      "period_not_started": "პერიოდის დახურვა დაწყებამდე შეუძლებელია.",
+      "overtime_not_acknowledged": "დამტკიცებამდე დაადასტურეთ ზეგანაკვეთური.",
+      "advance_not_pending": "ამ ავანსზე გადაწყვეტილება უკვე მიღებულია.",
+      "cash_request_not_pending": "ამ მოთხოვნაზე გადაწყვეტილება უკვე მიღებულია.",
+      "invalid_manager": "აირჩიეთ აქტიური მენეჯერი.",
+      "last_owner": "ბოლო მფლობელის წაშლა შეუძლებელია.",
+      "already_inactive": "თანამშრომელი უკვე გათავისუფლებულია.",
+      "swap_stale": "ერთ-ერთი ცვლა შეიცვალა მოთხოვნის შემდეგ.",
+      "rate_limited": "ძალიან ბევრი მცდელობა. მოიცადეთ და სცადეთ ხელახლა.",
+      "session_expired": "სესიის ვადა ამოიწურა. გთხოვთ, ხელახლა შეხვიდეთ.",
+      "organization_suspended": "ორგანიზაცია შეჩერებულია. დაუკავშირდით დამსაქმებელს ან EasyWork-ის მხარდაჭერას.",
+      "employee_onboarding_incomplete": "თანამშრომელს ჯერ არ დაუსრულებია რეგისტრაცია (პროფილი, IBAN ან ანაზღაურების პირობები), ამიტომ ცვლაში ჯერ ვერ ჩაისმება."
+    },
+    "rateLimitedFor": "ძალიან ბევრი მცდელობა. სცადეთ ხელახლა {{minutes}} წუთში."
+  },
+  "workspace": {
+    "noMembershipBody": "გახსენით მენეჯერის გამოგზავნილი მოწვევის ბმული, ან შეიტანეთ განაცხადი დამსაქმებლად.",
+    "openInvitation": "შენახული მოწვევის გახსნა",
+    "completeProfile": "თანამშრომლის პროფილის შევსება",
+    "applyAsEmployer": "დამსაქმებლად განაცხადი",
+    "refresh": "ხელახლა შემოწმება",
+    "suspendedTitle": "ორგანიზაცია შეჩერებულია",
+    "suspendedBody": "EasyWork-მა შეაჩერა „{{organization}}“, ამიტომ განრიგი და ანაზღაურება მიუწვდომელია. დაუკავშირდით დამსაქმებელს ან EasyWork-ის მხარდაჭერას.",
+    "suspendedBadge": "შეჩერებულია",
+    "applyAgain": "ხელახლა განაცხადის გაგზავნა"
+  },
+  "geofence": {
+    "arrivalTitle": "თქვენ მოხვედით: {{location}}",
+    "arrivalBody": "დავიწყოთ ცვლა? თუ არაფერს გააკეთებთ, ცვლა ავტომატურად დაიწყება 10 წუთში, მოსვლის დროით.",
+    "startShift": "ცვლის დაწყება",
+    "autoStartedTitle": "ცვლა დაიწყო: {{location}}",
+    "autoStartedBody": "თქვენი მოსვლის დრო ჩაიწერა ცვლის დაწყებად.",
+    "departureTitle": "თქვენ წახვედით: {{location}}",
+    "departureBody": "დაადასტურეთ საათები 2 საათის განმავლობაში. წინააღმდეგ შემთხვევაში ისინი ავტომატურად აისახება შესვენების დროის გამოკლებით და მენეჯერს გადაეგზავნება შესამოწმებლად.",
+    "arrivalRecorded": "მოსვლა დაფიქსირდა {{time}}-ზე. დასადასტურებლად დაიწყეთ ცვლა.",
+    "onBody": "ავტომატური აღრიცხვა ჩართულია: სამსახურში მოსვლა და წასვლა თავისით იწერება.",
+    "askTitle": "ჩართეთ ავტომატური აღრიცხვა",
+    "askBody": "მიეცით მდებარეობაზე წვდომა „ყოველთვის“, რომ მოსვლა და წასვლა ჩაიწეროს მაშინაც, როცა აპი დახურულია. მდებარეობა მხოლოდ თქვენს ცვლებთან დაკავშირებით გამოიყენება.",
+    "allowLocation": "მდებარეობის დაშვება",
+    "blockedTitle": "მდებარეობაზე წვდომა გამორთულია",
+    "blockedBody": "მოსვლა ვერ დგინდება. ცვლის დაწყება და დასრულება ღილაკებით მონიშნეთ: ცვლა ჩაიწერება ხელით შეყვანილად და მას მენეჯერი გადაამოწმებს.",
+    "openSettings": "პარამეტრების გახსნა",
+    "servicesOffTitle": "მდებარეობის სერვისები გამორთულია",
+    "servicesOffBody": "ჩართეთ მდებარეობის სერვისები, რომ მოსვლა დადგინდეს. მანამდე ცვლა ხელით შეყვანილად იწერება.",
+    "openLocationSettings": "მდებარეობის ჩართვა"
+  },
+  "pushSetup": {
+    "channelName": "EasyWork-ის შეტყობინებები"
+  },
+  "payoutTerms": {
+    "title": "ანაზღაურების პირობები",
+    "points": {
+      "period": "ხელფასი გეძლევათ ყოველი საანგარიშო პერიოდისთვის მისი დახურვის შემდეგ.",
+      "amount": "თანხა არის საათობრივი განაკვეთი × დამტკიცებული საათები, ან ფიქსირებული თვიური ხელფასი, პერიოდის დღეების პროპორციულად.",
+      "iban": "თანხა ირიცხება თქვენ მიერ მითითებულ IBAN-ზე.",
+      "deductions": "დამტკიცებული ავანსები, ჯარიმები და დაქვითვები აკლდება ანაზღაურებას."
+    },
+    "consent": "წავიკითხე და ვეთანხმები ანაზღაურების პირობებს",
+    "consentHint": "აუცილებელია, რომ დამსაქმებელმა ცვლებში ჩაგსვათ და ხელფასი გადაგიხადოთ.",
+    "required": "გასაგრძელებლად დაეთანხმეთ ანაზღაურების პირობებს.",
+    "accepted": "ანაზღაურების პირობები მიღებულია.",
+    "reenterIban": "პირობების მისაღებად კიდევ ერთხელ შეიყვანეთ IBAN (ის მხოლოდ დაფარული სახით ჩანს).",
+    "enterIban": "რეგისტრაციის დასასრულებლად შეიყვანეთ IBAN და დაეთანხმეთ ანაზღაურების პირობებს.",
+    "acceptAndSave": "პირობების მიღება და IBAN-ის შენახვა",
+    "promptTitle": "დაეთანხმეთ ანაზღაურების პირობებს",
+    "promptBody": "დამსაქმებელი შეძლებს ცვლებში ჩაგსვათ და ხელფასი გადაგიხადოთ, როცა პირობებს დაეთანხმებით.",
+    "review": "პირობების ნახვა",
+    "summary": "ანაზღაურება — საანგარიშო პერიოდის დახურვის შემდეგ, თქვენს IBAN-ზე. დამტკიცებული ავანსები, ჯარიმები და დაქვითვები აკლდება."
+  },
+  "employerApplication": {
+    "status": {
+      "submitted": "განხილვაშია",
+      "approved": "დამტკიცებულია",
+      "rejected": "უარყოფილია"
+    },
+    "body": {
+      "submitted": "გაგზავნილია {{date}}. EasyWork განიხილავს განაცხადს და დაგიკავშირდებათ.",
+      "approved": "დამტკიცდა {{date}}. ორგანიზაციის გასახსნელად დააჭირეთ „ხელახლა შემოწმებას“.",
+      "rejected": "უარყოფილია {{date}}. შეასწორეთ მონაცემები და კვლავ გაგზავნეთ განაცხადი."
+    },
+    "reason": "მიზეზი: {{reason}}"
+  },
+  "laborAlerts": {
+    "title": "შრომის კოდექსის შეტყობინებები",
+    "weekly_hours_exceeded": "{{date}}-დან დაწყებული კვირა: ნამუშევარია {{hours}} სთ (ლიმიტი {{limit}} სთ)",
+    "short_rest": "{{date}}: ცვლამდე დასვენება მხოლოდ {{hours}} სთ (მინიმუმ {{limit}} სთ)",
+    "note": "მხოლოდ საინფორმაციოა, ანაზღაურებაზე გავლენას არ ახდენს."
+  }
+}
